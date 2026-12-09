@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-15T20:03:35.453Z",
+  "savedAt": "2026-12-09T09:36:04.007Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -25,11 +25,11 @@
     },
     "stats": [
       {
-        "value": 98.43,
+        "value": 96.1,
         "suffix": "%",
-        "decimals": 2,
-        "label": "Peak model accuracy",
-        "detail": "Brain tumor MRI classification"
+        "decimals": 1,
+        "label": "Tumor classification accuracy",
+        "detail": "Brain MRI, duplicate-free test"
       },
       {
         "value": 97.69,
@@ -328,17 +328,17 @@
         "period": "Jun 2025 – Aug 2025",
         "tools": "TensorFlow, PyTorch",
         "bullets": [
-          "Designed and trained CNN architectures for medical image analysis, reaching 98.43% accuracy in tumor classification.",
-          "Curated and preprocessed a dataset of 2,867 high-resolution MRI images with robust augmentation to eliminate overfitting.",
+          "Designed and trained CNN models for brain tumor classification and segmentation on MRI.",
+          "Curated and preprocessed 2,867 MRI images; later rebuilt the evaluation without train/test duplicates, reaching 96.1% accuracy (Basira).",
           "Enhanced clinical image analysis performance by benchmarking precision and recall against standard medical datasets."
         ],
-        "summary": "Deep learning for medical image analysis — the brain tumour MRI system.",
+        "summary": "Deep learning for medical image analysis: the brain tumor MRI system that grew into Basira.",
         "problem": "Tumour classification on MRI needed to be accurate and robust, from a limited set of clinical images.",
         "approach": "I designed and trained CNN architectures for medical image analysis, curated and preprocessed 2,867 high-resolution MRI images with robust augmentation, and benchmarked precision and recall against standard medical datasets.",
         "results": [
-          "98.43% tumour-classification accuracy",
+          "96.1% tumor-classification accuracy on a duplicate-free test",
           "2,867 MRI images curated and preprocessed",
-          "Overfitting prevented through robust augmentation"
+          "Grew into the Basira project and a conference paper"
         ]
       },
       {
@@ -403,43 +403,44 @@
         ]
       },
       {
-        "title": "Brain Tumor MRI Analysis System",
-        "period": "Jun 2025 – Aug 2025",
+        "title": "Basira: Brain Tumor Classification and Segmentation from MRI",
+        "period": "Jun 2025 – Nov 2026",
         "image": "/assets/uploads/mri-tumor-marked-d049375d.png",
         "tags": [
           "PyTorch",
-          "Medical Imaging",
-          "Segmentation",
-          "Attention"
+          "EfficientNetV2",
+          "U-Net",
+          "ONNX",
+          "Medical Imaging"
         ],
-        "repo": "",
+        "repo": "https://github.com/readaloush/basira",
         "report": "",
-        "link": "",
+        "link": "https://readaloush.github.io/basira/",
         "bullets": [
-          "Developed an end-to-end deep learning platform for automated tumor classification and lesion segmentation.",
-          "Attained a peak accuracy of 98.43% on 2,867 clinical MRI scans using PyTorch and spatial attention.",
-          "Implemented OpenCV image processing filters to enhance soft-tissue contrast before model training."
+          "Classifies brain MRI slices into glioma, meningioma, pituitary tumor and no tumor, and outlines the tumor with a U-Net.",
+          "96.1% accuracy on the Kaggle test after removing near-duplicate images between training and test sets; a three-model ensemble misses only 3 of 1,200 tumors.",
+          "Tumor outlines reach a Dice score of 0.86, and both models run in the browser, so the image never leaves the device."
         ],
-        "summary": "A deep learning platform that classifies brain tumours and outlines the lesion on MRI scans.",
+        "summary": "A deep learning system that classifies brain tumors on MRI and outlines the tumor, running entirely in the browser.",
         "role": "Computer vision developer",
         "status": "Completed",
         "duration": "3 months",
         "problem": "Reading MRI scans for tumours is slow, specialised work. The aim was an end-to-end system that classifies tumours automatically and marks the lesion region, accurately enough to serve as a reliable second opinion.",
-        "approach": "I curated and preprocessed 2,867 high-resolution clinical MRI scans, enhanced soft-tissue contrast with OpenCV filters, and trained CNN models in PyTorch with spatial attention for tumour classification and lesion segmentation. Performance was benchmarked on precision and recall against standard medical datasets.",
+        "approach": "I screened public brain MRI datasets for near-identical images with perceptual hashing (pHash) and pixel correlation, removed every training image that resembles a test image, and chose model settings on a separate dataset so the test set was used only once. EfficientNetV2-S classifiers and a U-Net segmentation model were trained in PyTorch and exported to ONNX to run in the browser.",
         "challenges": [
           {
-            "problem": "With a few thousand images, a deep model can memorise the training set instead of learning from it.",
-            "solution": "Applied robust data augmentation during training to prevent overfitting."
+            "problem": "Many test images had near-identical copies in the training set, which makes accuracy look higher than it is.",
+            "solution": "Found them with pHash and pixel correlation and removed them from training before any model was trained."
           },
           {
-            "problem": "Soft-tissue boundaries have low contrast in raw MRI scans.",
-            "solution": "Added OpenCV image-processing filters that enhance contrast before training."
+            "problem": "For a screening aid, missing a tumor is worse than a false alarm.",
+            "solution": "Averaged three models and added a confidence threshold for the no-tumor class, cutting missed tumors to 3 of 1,200."
           }
         ],
         "results": [
-          "98.43% peak tumour-classification accuracy",
-          "Trained and evaluated on 2,867 clinical MRI scans",
-          "Precision and recall benchmarked against standard medical datasets"
+          "96.1% tumor-classification accuracy on a duplicate-free test",
+          "Only 3 of 1,200 tumors missed by the three-model ensemble",
+          "0.86 Dice score for tumor outlines, running in the browser"
         ]
       },
       {
@@ -704,10 +705,50 @@
     "certificates": [],
     "translations": {
       "tr": {
-        "Master's Student in Computer Engineering": "Bilgisayar Mühendisliği Yüksek Lisans Öğrencisi"
+        "Master's Student in Computer Engineering": "Bilgisayar Mühendisliği Yüksek Lisans Öğrencisi",
+        "Tumor classification accuracy": "Tümör sınıflandırma doğruluğu",
+        "Brain MRI, duplicate-free test": "Beyin MR, kopyalardan arındırılmış test",
+        "Basira: Brain Tumor Classification and Segmentation from MRI": "Basira: MR Görüntülerinden Beyin Tümörü Sınıflandırma ve Bölütleme",
+        "A deep learning system that classifies brain tumors on MRI and outlines the tumor, running entirely in the browser.": "MR görüntülerinde beyin tümörünü sınıflandıran ve sınırlarını çizen, tamamen tarayıcıda çalışan bir derin öğrenme sistemi.",
+        "Classifies brain MRI slices into glioma, meningioma, pituitary tumor and no tumor, and outlines the tumor with a U-Net.": "Beyin MR kesitlerini glioma, menenjiyom, hipofiz tümörü ve tümör yok olarak sınıflandırır ve tümörün sınırlarını U-Net ile çizer.",
+        "96.1% accuracy on the Kaggle test after removing near-duplicate images between training and test sets; a three-model ensemble misses only 3 of 1,200 tumors.": "Eğitim ve test setleri arasındaki neredeyse aynı görüntüler çıkarıldıktan sonra Kaggle testinde %96,1 doğruluk; üç modelli topluluk 1.200 tümörden yalnızca 3'ünü kaçırır.",
+        "Tumor outlines reach a Dice score of 0.86, and both models run in the browser, so the image never leaves the device.": "Tümör çizimleri 0,86 Dice skoruna ulaşır; iki model de tarayıcıda çalıştığı için görüntü cihazdan çıkmaz.",
+        "I screened public brain MRI datasets for near-identical images with perceptual hashing (pHash) and pixel correlation, removed every training image that resembles a test image, and chose model settings on a separate dataset so the test set was used only once. EfficientNetV2-S classifiers and a U-Net segmentation model were trained in PyTorch and exported to ONNX to run in the browser.": "Herkese açık beyin MR veri setlerini algısal özetleme (pHash) ve piksel korelasyonu ile neredeyse aynı görüntüler için taradım, test görüntülerine benzeyen bütün eğitim görüntülerini çıkardım ve model ayarlarını ayrı bir veri setinde seçerek test setini yalnızca bir kez kullandım. EfficientNetV2-S sınıflandırıcıları ve U-Net bölütleme modeli PyTorch ile eğitildi, tarayıcıda çalışması için ONNX biçimine aktarıldı.",
+        "Many test images had near-identical copies in the training set, which makes accuracy look higher than it is.": "Birçok test görüntüsünün eğitim setinde neredeyse aynı bir kopyası vardı; bu durum doğruluğu olduğundan yüksek gösterir.",
+        "Found them with pHash and pixel correlation and removed them from training before any model was trained.": "Bunları pHash ve piksel korelasyonu ile bulup herhangi bir model eğitilmeden önce eğitimden çıkardım.",
+        "For a screening aid, missing a tumor is worse than a false alarm.": "Bir tarama yardımcısı için bir tümörü kaçırmak, yanlış alarmdan daha kötüdür.",
+        "Averaged three models and added a confidence threshold for the no-tumor class, cutting missed tumors to 3 of 1,200.": "Üç modelin ortalamasını aldım ve “tümör yok” sınıfı için bir güven eşiği ekledim; kaçan tümörler 1.200'de 3'e indi.",
+        "96.1% tumor-classification accuracy on a duplicate-free test": "Kopyalardan arındırılmış testte %96,1 tümör sınıflandırma doğruluğu",
+        "Only 3 of 1,200 tumors missed by the three-model ensemble": "Üç modelli topluluk 1.200 tümörden yalnızca 3'ünü kaçırır",
+        "0.86 Dice score for tumor outlines, running in the browser": "Tümör çiziminde 0,86 Dice skoru, tarayıcıda çalışır",
+        "Deep learning for medical image analysis: the brain tumor MRI system that grew into Basira.": "Tıbbi görüntü analizi için derin öğrenme: daha sonra Basira projesine dönüşen beyin tümörü MR sistemi.",
+        "Designed and trained CNN models for brain tumor classification and segmentation on MRI.": "MR görüntülerinde beyin tümörü sınıflandırma ve bölütleme için CNN modelleri tasarlayıp eğittim.",
+        "Curated and preprocessed 2,867 MRI images; later rebuilt the evaluation without train/test duplicates, reaching 96.1% accuracy (Basira).": "2.867 MR görüntüsünü düzenleyip ön işledim; sonra değerlendirmeyi eğitim ve test kopyaları olmadan yeniden kurarak %96,1 doğruluğa ulaştım (Basira).",
+        "2,867 MRI images curated and preprocessed": "2.867 MR görüntüsü düzenlendi ve ön işlendi",
+        "Grew into the Basira project and a conference paper": "Basira projesine ve bir konferans bildirisine dönüştü"
       },
       "ar": {
-        "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب"
+        "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
+        "Tumor classification accuracy": "دقة تصنيف الأورام",
+        "Brain MRI, duplicate-free test": "رنين الدماغ، اختبار خالٍ من الصور المكررة",
+        "Basira: Brain Tumor Classification and Segmentation from MRI": "بصيرة: تصنيف أورام الدماغ وتحديدها من صور الرنين المغناطيسي",
+        "A deep learning system that classifies brain tumors on MRI and outlines the tumor, running entirely in the browser.": "نظام تعلّم عميق يصنّف أورام الدماغ في صور الرنين ويرسم حدود الورم، ويعمل بالكامل داخل المتصفح.",
+        "Classifies brain MRI slices into glioma, meningioma, pituitary tumor and no tumor, and outlines the tumor with a U-Net.": "يصنّف مقاطع رنين الدماغ إلى ورم دبقي وورم سحائي وورم نخامي ولا ورم، ويرسم حدود الورم باستخدام U-Net.",
+        "96.1% accuracy on the Kaggle test after removing near-duplicate images between training and test sets; a three-model ensemble misses only 3 of 1,200 tumors.": "دقة 96.1% على اختبار Kaggle بعد إزالة الصور شبه المتطابقة بين مجموعتي التدريب والاختبار؛ ومجموعة النماذج الثلاثة لا تُفوّت إلا 3 أورام من 1,200.",
+        "Tumor outlines reach a Dice score of 0.86, and both models run in the browser, so the image never leaves the device.": "تبلغ دقة رسم حدود الورم 0.86 بمقياس Dice، ويعمل النموذجان داخل المتصفح فلا تغادر الصورة الجهاز.",
+        "I screened public brain MRI datasets for near-identical images with perceptual hashing (pHash) and pixel correlation, removed every training image that resembles a test image, and chose model settings on a separate dataset so the test set was used only once. EfficientNetV2-S classifiers and a U-Net segmentation model were trained in PyTorch and exported to ONNX to run in the browser.": "فحصتُ مجموعات بيانات رنين الدماغ المفتوحة بحثاً عن الصور شبه المتطابقة باستخدام التجزئة الإدراكية (pHash) وارتباط البكسلات، وأزلتُ كل صورة تدريب تشبه صورة اختبار، واخترتُ إعدادات النموذج على مجموعة بيانات منفصلة بحيث استُخدمت مجموعة الاختبار مرة واحدة فقط. دُرّبت مصنّفات EfficientNetV2-S ونموذج التقسيم U-Net باستخدام PyTorch ثم صُدّرت إلى ONNX لتعمل داخل المتصفح.",
+        "Many test images had near-identical copies in the training set, which makes accuracy look higher than it is.": "كان لكثير من صور الاختبار نسخ شبه متطابقة في مجموعة التدريب، مما يجعل الدقة تبدو أعلى من حقيقتها.",
+        "Found them with pHash and pixel correlation and removed them from training before any model was trained.": "عثرتُ عليها باستخدام pHash وارتباط البكسلات وأزلتُها من التدريب قبل تدريب أي نموذج.",
+        "For a screening aid, missing a tumor is worse than a false alarm.": "في أداة مساعدة للفحص، تفويت ورم أسوأ من إنذار خاطئ.",
+        "Averaged three models and added a confidence threshold for the no-tumor class, cutting missed tumors to 3 of 1,200.": "حسبتُ متوسط ثلاثة نماذج وأضفتُ عتبة ثقة لفئة «لا ورم»، فانخفضت الأورام الفائتة إلى 3 من 1,200.",
+        "96.1% tumor-classification accuracy on a duplicate-free test": "دقة 96.1% في تصنيف الأورام على اختبار خالٍ من الصور المكررة",
+        "Only 3 of 1,200 tumors missed by the three-model ensemble": "مجموعة النماذج الثلاثة لا تُفوّت إلا 3 أورام من 1,200",
+        "0.86 Dice score for tumor outlines, running in the browser": "0.86 بمقياس Dice لرسم حدود الورم، ويعمل داخل المتصفح",
+        "Deep learning for medical image analysis: the brain tumor MRI system that grew into Basira.": "التعلّم العميق لتحليل الصور الطبية: نظام رنين أورام الدماغ الذي تطوّر لاحقاً إلى مشروع بصيرة.",
+        "Designed and trained CNN models for brain tumor classification and segmentation on MRI.": "صمّمتُ ودرّبتُ نماذج CNN لتصنيف أورام الدماغ وتحديدها في صور الرنين المغناطيسي.",
+        "Curated and preprocessed 2,867 MRI images; later rebuilt the evaluation without train/test duplicates, reaching 96.1% accuracy (Basira).": "نظّمتُ 2,867 صورة رنين وعالجتُها مسبقاً، ثم أعدتُ بناء التقييم دون تكرار بين التدريب والاختبار فبلغتُ دقة 96.1% (بصيرة).",
+        "2,867 MRI images curated and preprocessed": "تنظيم 2,867 صورة رنين ومعالجتها مسبقاً",
+        "Grew into the Basira project and a conference paper": "تطوّر إلى مشروع بصيرة وورقة مؤتمر"
       }
     }
   }

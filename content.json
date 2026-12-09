@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-09T09:44:42.383Z",
+  "savedAt": "2026-12-09T09:45:12.573Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -803,7 +803,8 @@
         "Brain tumor classification on MRI had to be accurate on a limited set of public images, and its accuracy had to be measured honestly.": "MR görüntülerinde beyin tümörü sınıflandırmasının sınırlı sayıda açık görüntüyle doğru çalışması ve doğruluğunun dürüstçe ölçülmesi gerekiyordu.",
         "I designed and trained CNN models in PyTorch for brain tumor classification and segmentation, curated and preprocessed 2,867 MRI images, and later rebuilt the evaluation so that no test image had a near-identical copy in the training set. The final model reached 96.1% accuracy and grew into the Basira project and a conference paper.": "Beyin tümörü sınıflandırma ve bölütleme için PyTorch ile CNN modelleri tasarlayıp eğittim, 2.867 MR görüntüsünü düzenleyip ön işledim ve daha sonra değerlendirmeyi hiçbir test görüntüsünün eğitim setinde neredeyse aynı kopyası kalmayacak şekilde yeniden kurdum. Son model %96,1 doğruluğa ulaştı ve Basira projesine ve bir konferans bildirisine dönüştü.",
         "Found that many public test images have near-identical copies in the training data, and built a duplicate-free evaluation with pHash and pixel correlation.": "Birçok açık test görüntüsünün eğitim verisinde neredeyse aynı kopyası olduğunu buldum ve pHash ile piksel korelasyonu kullanarak kopyalardan arındırılmış bir değerlendirme kurdum.",
-        "Of the reader's 19 errors, 12 are labelling errors in the dataset by my reading of the images; the labels were not corrected and the reported number was not changed": "Okuyucunun 19 hatasından 12'si, görüntülere bakarak yaptığım incelemeye göre veri setindeki etiket hatalarıdır; etiketler düzeltilmedi ve raporlanan sayı değiştirilmedi"
+        "Of the reader's 19 errors, 12 are labelling errors in the dataset by my reading of the images; the labels were not corrected and the reported number was not changed": "Okuyucunun 19 hatasından 12'si, görüntülere bakarak yaptığım incelemeye göre veri setindeki etiket hatalarıdır; etiketler düzeltilmedi ve raporlanan sayı değiştirilmedi",
+        "View project": "Projeyi aç"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -904,7 +905,8 @@
         "Brain tumor classification on MRI had to be accurate on a limited set of public images, and its accuracy had to be measured honestly.": "كان يجب أن يكون تصنيف أورام الدماغ في صور الرنين دقيقاً باستخدام عدد محدود من الصور المفتوحة، وأن تُقاس دقته بأمانة.",
         "I designed and trained CNN models in PyTorch for brain tumor classification and segmentation, curated and preprocessed 2,867 MRI images, and later rebuilt the evaluation so that no test image had a near-identical copy in the training set. The final model reached 96.1% accuracy and grew into the Basira project and a conference paper.": "صمّمتُ ودرّبتُ نماذج CNN باستخدام PyTorch لتصنيف أورام الدماغ وتحديدها، ونظّمتُ 2,867 صورة رنين وعالجتُها مسبقاً، ثم أعدتُ بناء التقييم بحيث لا يكون لأي صورة اختبار نسخة شبه مطابقة في مجموعة التدريب. بلغ النموذج النهائي دقة 96.1% وتطوّر إلى مشروع بصيرة وورقة مؤتمر.",
         "Found that many public test images have near-identical copies in the training data, and built a duplicate-free evaluation with pHash and pixel correlation.": "اكتشفتُ أن كثيراً من صور الاختبار المفتوحة لها نسخ شبه مطابقة في بيانات التدريب، وبنيتُ تقييماً خالياً من التكرار باستخدام pHash وارتباط البكسلات.",
-        "Of the reader's 19 errors, 12 are labelling errors in the dataset by my reading of the images; the labels were not corrected and the reported number was not changed": "من أخطاء القارئ الـ19، هناك 12 خطأ في تسميات مجموعة البيانات بحسب فحصي للصور؛ ولم تُصحَّح التسميات ولم يُغيَّر الرقم المُعلن"
+        "Of the reader's 19 errors, 12 are labelling errors in the dataset by my reading of the images; the labels were not corrected and the reported number was not changed": "من أخطاء القارئ الـ19، هناك 12 خطأ في تسميات مجموعة البيانات بحسب فحصي للصور؛ ولم تُصحَّح التسميات ولم يُغيَّر الرقم المُعلن",
+        "View project": "فتح المشروع"
       }
     }
   }

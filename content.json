@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-09T09:45:12.573Z",
+  "savedAt": "2026-12-16T09:15:56.869Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -54,6 +54,27 @@
       }
     ],
     "announcements": [
+      {
+        "id": "a-2026-12-11-iccar",
+        "title": "Two papers presented at ICCAR 2026",
+        "body": "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers will be published in the conference proceedings.",
+        "date": "2026-12-11",
+        "tag": "Publication",
+        "link": "",
+        "image": "/assets/uploads/iccar2026-basira-certificate-cf9d4fd0.jpg",
+        "files": [
+          {
+            "label": "Certificate: Basira paper",
+            "url": "/assets/uploads/iccar2026-basira-certificate-da8c0c29.pdf"
+          },
+          {
+            "label": "Certificate: Sadr paper",
+            "url": "/assets/uploads/iccar2026-sadr-certificate-a5b887a2.pdf"
+          }
+        ],
+        "pinned": false,
+        "published": true
+      },
       {
         "id": "a-2026-09-01",
         "title": "Master's programme has started",
@@ -407,6 +428,7 @@
         "period": "Jun 2025 – Nov 2026",
         "image": "/assets/uploads/mri-tumor-marked-d049375d.png",
         "tags": [
+          "ICCAR 2026",
           "PyTorch",
           "EfficientNetV2",
           "U-Net",
@@ -702,7 +724,24 @@
         "Read Alallos"
       ]
     },
-    "certificates": [],
+    "certificates": [
+      {
+        "title": "Brain Tumor Classification and Segmentation from MRI Images with Deep Learning",
+        "issuer": "ICCAR 2026, All Sciences Academy",
+        "date": "Dec 2026",
+        "url": "",
+        "image": "/assets/uploads/iccar2026-basira-certificate-cf9d4fd0.jpg",
+        "pdf": "/assets/uploads/iccar2026-basira-certificate-da8c0c29.pdf"
+      },
+      {
+        "title": "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning",
+        "issuer": "ICCAR 2026, All Sciences Academy",
+        "date": "Dec 2026",
+        "url": "",
+        "image": "/assets/uploads/iccar2026-sadr-certificate-fd154b20.jpg",
+        "pdf": "/assets/uploads/iccar2026-sadr-certificate-a5b887a2.pdf"
+      }
+    ],
     "translations": {
       "tr": {
         "Master's Student in Computer Engineering": "Bilgisayar Mühendisliği Yüksek Lisans Öğrencisi",
@@ -804,7 +843,15 @@
         "I designed and trained CNN models in PyTorch for brain tumor classification and segmentation, curated and preprocessed 2,867 MRI images, and later rebuilt the evaluation so that no test image had a near-identical copy in the training set. The final model reached 96.1% accuracy and grew into the Basira project and a conference paper.": "Beyin tümörü sınıflandırma ve bölütleme için PyTorch ile CNN modelleri tasarlayıp eğittim, 2.867 MR görüntüsünü düzenleyip ön işledim ve daha sonra değerlendirmeyi hiçbir test görüntüsünün eğitim setinde neredeyse aynı kopyası kalmayacak şekilde yeniden kurdum. Son model %96,1 doğruluğa ulaştı ve Basira projesine ve bir konferans bildirisine dönüştü.",
         "Found that many public test images have near-identical copies in the training data, and built a duplicate-free evaluation with pHash and pixel correlation.": "Birçok açık test görüntüsünün eğitim verisinde neredeyse aynı kopyası olduğunu buldum ve pHash ile piksel korelasyonu kullanarak kopyalardan arındırılmış bir değerlendirme kurdum.",
         "Of the reader's 19 errors, 12 are labelling errors in the dataset by my reading of the images; the labels were not corrected and the reported number was not changed": "Okuyucunun 19 hatasından 12'si, görüntülere bakarak yaptığım incelemeye göre veri setindeki etiket hatalarıdır; etiketler düzeltilmedi ve raporlanan sayı değiştirilmedi",
-        "View project": "Projeyi aç"
+        "View project": "Projeyi aç",
+        "Two papers presented at ICCAR 2026": "ICCAR 2026'da iki bildiri sunuldu",
+        "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers will be published in the conference proceedings.": "Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte yazdığımız, MR görüntülerinde beyin tümörü tespiti (Basira) ve göğüs röntgenlerinde COVID-19, pnömoni ve tüberküloz tespiti (Sadr) konulu bildirilerimiz, 10-11 Aralık 2026'da Konya'da düzenlenen 9. Uluslararası Çağdaş Akademik Araştırmalar Konferansı'nda (ICCAR 2026) sunuldu. Tam metinler konferansın bildiri kitabında yayımlanacak.",
+        "Publication": "Yayın",
+        "Certificate: Basira paper": "Sertifika: Basira bildirisi",
+        "Certificate: Sadr paper": "Sertifika: Sadr bildirisi",
+        "Brain Tumor Classification and Segmentation from MRI Images with Deep Learning": "Derin Öğrenme ile MR Görüntülerinden Beyin Tümörü Sınıflandırma ve Bölütleme",
+        "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning": "Derin Öğrenme ile Göğüs Röntgeni Görüntülerinden COVID-19, Pnömoni ve Tüberküloz Tespiti",
+        "Dec 2026": "Ara 2026"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -906,7 +953,15 @@
         "I designed and trained CNN models in PyTorch for brain tumor classification and segmentation, curated and preprocessed 2,867 MRI images, and later rebuilt the evaluation so that no test image had a near-identical copy in the training set. The final model reached 96.1% accuracy and grew into the Basira project and a conference paper.": "صمّمتُ ودرّبتُ نماذج CNN باستخدام PyTorch لتصنيف أورام الدماغ وتحديدها، ونظّمتُ 2,867 صورة رنين وعالجتُها مسبقاً، ثم أعدتُ بناء التقييم بحيث لا يكون لأي صورة اختبار نسخة شبه مطابقة في مجموعة التدريب. بلغ النموذج النهائي دقة 96.1% وتطوّر إلى مشروع بصيرة وورقة مؤتمر.",
         "Found that many public test images have near-identical copies in the training data, and built a duplicate-free evaluation with pHash and pixel correlation.": "اكتشفتُ أن كثيراً من صور الاختبار المفتوحة لها نسخ شبه مطابقة في بيانات التدريب، وبنيتُ تقييماً خالياً من التكرار باستخدام pHash وارتباط البكسلات.",
         "Of the reader's 19 errors, 12 are labelling errors in the dataset by my reading of the images; the labels were not corrected and the reported number was not changed": "من أخطاء القارئ الـ19، هناك 12 خطأ في تسميات مجموعة البيانات بحسب فحصي للصور؛ ولم تُصحَّح التسميات ولم يُغيَّر الرقم المُعلن",
-        "View project": "فتح المشروع"
+        "View project": "فتح المشروع",
+        "Two papers presented at ICCAR 2026": "تقديم ورقتين بحثيتين في مؤتمر ICCAR 2026",
+        "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers will be published in the conference proceedings.": "قُدِّمت ورقتانا البحثيتان حول اكتشاف أورام الدماغ في صور الرنين المغناطيسي (Basira) واكتشاف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر (Sadr)، اللتان كتبناهما مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك، في المؤتمر الدولي التاسع للبحوث الأكاديمية المعاصرة (ICCAR 2026) في قونية يومي 10 و11 ديسمبر 2026. وستُنشر الأوراق كاملةً في كتاب وقائع المؤتمر.",
+        "Publication": "نشر",
+        "Certificate: Basira paper": "شهادة: ورقة Basira",
+        "Certificate: Sadr paper": "شهادة: ورقة Sadr",
+        "Brain Tumor Classification and Segmentation from MRI Images with Deep Learning": "تصنيف أورام الدماغ وتجزئتها من صور الرنين المغناطيسي باستخدام التعلم العميق",
+        "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning": "اكتشاف كوفيد-19 والالتهاب الرئوي والسل من صور الأشعة السينية للصدر باستخدام التعلم العميق",
+        "Dec 2026": "ديسمبر 2026"
       }
     }
   }

@@ -675,10 +675,17 @@
 
     $('#aboutKicker').textContent = s.aboutKicker || '';
     $('#aboutTitle').textContent = s.aboutTitle || 'About';
-    $('#aboutCopy').innerHTML = String(p.summary || '')
+    // the About section has its own text; the hero keeps the short summary
+    $('#aboutCopy').innerHTML = String(p.about || p.summary || '')
       .split(/\n{2,}/)
       .map((par) => `<p>${esc(par)}</p>`)
       .join('');
+    const facts = $('#aboutFacts');
+    if (facts) {
+      const list = (p.aboutFacts || []).filter(Boolean);
+      facts.innerHTML = list.map((f) => `<li>${esc(f)}</li>`).join('');
+      facts.hidden = !list.length;
+    }
 
     $('#langList').innerHTML = (c.languages || [])
       .map((l) => `<li><span>${esc(l.name)}</span><em>${esc(l.level)}</em></li>`)
@@ -692,7 +699,8 @@
     const contactHTML = contactItems
       .map((i) => `<li><a href="${esc(i.href)}">${icon(i.icon, 16)}<span>${esc(i.text)}</span></a></li>`)
       .join('');
-    $('#contactQuick').innerHTML = contactHTML;
+    const quick = $('#contactQuick');
+    if (quick) quick.innerHTML = contactHTML;
     $('#contactBig').innerHTML = contactHTML;
 
     $('#skillsKicker').textContent = s.skillsKicker || '';

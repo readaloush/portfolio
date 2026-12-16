@@ -414,7 +414,9 @@
         </div>
         <div class="grid" style="margin-top:14px">
           ${text('Tagline under the title', 'profile.tagline')}
-          ${area('Summary / about text', 'profile.summary', 6)}
+          ${area('Short summary (top of the page)', 'profile.summary', 4)}
+          ${area('About section text (leave an empty line between paragraphs; the first one is shown large)', 'profile.about', 8)}
+          ${lines('About section facts (one per line, e.g. Konya, Türkiye)', 'profile.aboutFacts')}
         </div>
       </section>
 

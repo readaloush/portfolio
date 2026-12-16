@@ -160,16 +160,18 @@
     }
 
     function drawProp(p, R) {
-      const s = p.s * R * 0.085;
+      const s = p.s * R * 0.11;
       ctx.save();
       ctx.lineJoin = 'round';
       switch (p.k) {
         case 'tree':
-          ctx.fillStyle = COL.trunk; ctx.fillRect(-s * 0.1, -s * 0.9, s * 0.2, s * 0.9);
+          ctx.fillStyle = COL.trunk; ctx.fillRect(-s * 0.09, -s * 0.75, s * 0.18, s * 0.8);
           ctx.fillStyle = COL.leaf;
-          ctx.beginPath(); ctx.moveTo(-s * 0.55, -s * 0.7); ctx.lineTo(0, -s * 2); ctx.lineTo(s * 0.55, -s * 0.7); ctx.closePath(); ctx.fill();
-          ctx.fillStyle = COL.land; ctx.globalAlpha = 0.5;
-          ctx.beginPath(); ctx.moveTo(0, -s * 0.7); ctx.lineTo(0, -s * 2); ctx.lineTo(s * 0.55, -s * 0.7); ctx.closePath(); ctx.fill();
+          ctx.beginPath(); ctx.arc(0, -s * 1.15, s * 0.5, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(-s * 0.28, -s * 0.85, s * 0.34, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(s * 0.3, -s * 0.88, s * 0.32, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#ffffff'; ctx.globalAlpha = 0.18;
+          ctx.beginPath(); ctx.arc(-s * 0.15, -s * 1.3, s * 0.2, 0, Math.PI * 2); ctx.fill();
           break;
         case 'house':
           ctx.fillStyle = COL.wall; ctx.fillRect(-s * 0.6, -s * 0.9, s * 1.2, s * 0.9);
@@ -248,8 +250,9 @@
     function draw() {
       ctx.clearRect(0, 0, W, H);
       const light = document.documentElement.dataset.theme === 'light';
-      const R = Math.min(W * 0.36, H * 0.34);
-      const cx = W / 2, cy = H * 0.62;
+      // the glow reaches 1.6 R and the clouds 1.45 R: keep both inside the canvas so no straight edge shows
+      const R = Math.min(W * 0.29, H * 0.27);
+      const cx = W / 2, cy = H * 0.55;
 
       for (const s of stars) {
         ctx.globalAlpha = (light ? 0.25 : 0.5) * (0.5 + 0.5 * Math.sin(m.time * 1.5 + s.t));
@@ -263,9 +266,11 @@
         COL.land = A.accent; COL.joint = A.accent;
         const mix = (h, w, t) => { const n = parseInt(h.replace('#', ''), 16); const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v + (w - v) * t)); return `rgb(${c.join(',')})`; };
         COL.land2 = mix(A.accent, 0, 0.18); COL.rim = mix(A.accent, 255, 0.3);
+        COL.hi = mix(A.accent, 255, 0.45); COL.edge = mix(A.accent, 0, 0.55); COL.sea = mix(A.accent, 0, 0.35);
+        COL.leaf = mix(A.accent, 0, 0.42); COL.trunk = mix(A.accent, 0, 0.7);
       }
-      const halo = ctx.createRadialGradient(cx, cy, R * 0.9, cx, cy, R * 1.55);
-      halo.addColorStop(0, `rgba(${A.rgb},.35)`);
+      const halo = ctx.createRadialGradient(cx, cy, R * 0.9, cx, cy, R * 1.6);
+      halo.addColorStop(0, `rgba(${A.rgb},.28)`);
       halo.addColorStop(1, `rgba(${A.rgb},0)`);
       ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(cx, cy, R * 1.6, 0, Math.PI * 2); ctx.fill();
 
@@ -273,13 +278,13 @@
       ctx.translate(cx, cy);
       ctx.rotate(m.angle);
       const g = ctx.createRadialGradient(-R * 0.35, -R * 0.4, R * 0.1, 0, 0, R);
-      g.addColorStop(0, '#1fb89a'); g.addColorStop(0.7, COL.land); g.addColorStop(1, '#0c5a4b');
+      g.addColorStop(0, COL.hi || COL.land); g.addColorStop(0.65, COL.land); g.addColorStop(1, COL.edge || COL.land2);
       ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = COL.sea;
       for (let i = 0; i < 5; i++) {
         const a = i * 1.3 + 0.4, rr = R * (0.35 + (i % 3) * 0.17);
-        ctx.globalAlpha = 0.55;
-        ctx.beginPath(); ctx.ellipse(Math.cos(a) * rr, Math.sin(a) * rr, R * 0.16, R * 0.09, a, 0, Math.PI * 2); ctx.fill();
+        ctx.globalAlpha = 0.35;
+        ctx.beginPath(); ctx.ellipse(Math.cos(a) * rr, Math.sin(a) * rr, R * 0.2, R * 0.11, a, 0, Math.PI * 2); ctx.fill();
       }
       ctx.globalAlpha = 1;
       for (const p of props) {
@@ -292,7 +297,7 @@
       shade.addColorStop(0.6, 'rgba(0,0,0,0)');
       shade.addColorStop(1, 'rgba(0,0,0,.45)');
       ctx.fillStyle = shade; ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = 'rgba(154,120,255,.55)'; ctx.lineWidth = 1.5;
+      ctx.strokeStyle = `rgba(${A.rgb},.55)`; ctx.lineWidth = 1.5;
       ctx.beginPath(); ctx.arc(cx, cy, R + 0.5, 0, Math.PI * 2); ctx.stroke();
 
       for (const c of clouds) {

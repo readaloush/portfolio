@@ -22,7 +22,8 @@
       Jan: 'يناير', Feb: 'فبراير', Mar: 'مارس', Apr: 'أبريل', Jun: 'يونيو', Jul: 'يوليو', Aug: 'أغسطس', Sep: 'سبتمبر', Sept: 'سبتمبر', Oct: 'أكتوبر', Nov: 'نوفمبر', Dec: 'ديسمبر',
       Present: 'الآن', present: 'الآن', Now: 'الآن', NOW: 'الآن', now: 'الآن', months: 'أشهر', month: 'شهر', years: 'سنوات', year: 'سنة', weeks: 'أسابيع', week: 'أسبوع', people: 'أشخاص', person: 'شخص' }
   };
-  const DATE_WORD = /\b(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|Present|present|Now|NOW|now|months?|years?|weeks?|people|person)\b\.?/gi;
+  // letter-aware edges: a plain \b treats Turkish letters as non-word, so 'Mayıs' matched 'May' again and became 'Mayısıs'
+  const DATE_WORD = /(?<![\p{L}\p{N}])(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|Present|present|Now|NOW|now|months?|years?|weeks?|people|person)(?![\p{L}\p{N}])\.?/giu;
   const LOOKS_DATE = /^[\s\d.,·–—\-/:]*(?:(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|Present|present|Now|NOW|now|months?|years?|weeks?|people|person)\.?[\s\d.,·–—\-/:]*)+$/i;
 
   function localDate(s, lang) {

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-16T09:17:10.469Z",
+  "savedAt": "2026-12-16T09:19:49.509Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -466,6 +466,49 @@
         ]
       },
       {
+        "title": "Sadr: COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays",
+        "period": "Nov 2026 – Dec 2026",
+        "image": "/assets/uploads/sadr-card-0a8686a6.jpg",
+        "tags": [
+          "ICCAR 2026",
+          "PyTorch",
+          "ResNet-18",
+          "Grad-CAM",
+          "Pruning",
+          "ONNX Runtime",
+          "Medical Imaging"
+        ],
+        "repo": "https://github.com/readaloush/sadr",
+        "report": "",
+        "link": "https://readaloush.github.io/sadr/",
+        "bullets": [
+          "Sorts chest X-rays into COVID-19, normal, pneumonia and tuberculosis with ResNet-18: 92.0% accuracy on 771 unseen test images, with every tuberculosis case found.",
+          "Heat maps and a second model trained with the lungs hidden show how much of each decision comes from the lung region.",
+          "Pruning and 8-bit quantization make the model 42 times smaller (1.0 MB); it still reaches 89.0% and classifies an image in the browser in under 5 ms."
+        ],
+        "summary": "A four-class chest X-ray classifier that shows where it looks and runs in the browser as a 1 MB model.",
+        "role": "Computer vision developer",
+        "status": "Completed",
+        "duration": "1 month",
+        "problem": "Chest X-rays are cheap and common, but reading each one takes a specialist time. The aim was a four-class classifier that also shows where it looks, small enough to run in a browser or on an embedded device.",
+        "approach": "I trained a ResNet-18 from ImageNet weights on 7,135 public chest X-rays and kept the 771 test images for a single final score. Heat maps show the evidence behind each decision, and a second model trained with the central lung area blacked out measures what the lungs add. The model was then pruned by 70% of its filters, fine-tuned, quantized to 8-bit and exported to ONNX for the browser.",
+        "challenges": [
+          {
+            "problem": "A high score does not by itself show that the model looks at the lungs.",
+            "solution": "Trained a second model with the lung area hidden and drew heat maps, so the contribution of the lungs is measured: 7.4 points of accuracy."
+          },
+          {
+            "problem": "The full model is 42.6 MB, too large for a quick web page or a small device.",
+            "solution": "Removed 70% of the filters by structured pruning and stored the weights as 8-bit integers: 1.0 MB for a 3-point accuracy cost."
+          }
+        ],
+        "results": [
+          "92.0% accuracy on 771 unseen test images; every tuberculosis case found",
+          "1.0 MB model, 42 times smaller, at 89.0% accuracy",
+          "Under 5 ms per image in the browser"
+        ]
+      },
+      {
         "title": "Foldable-Wing Autonomous Drone",
         "period": "Aug 2025 – Jan 2026",
         "image": "/assets/uploads/whatsapp-image-2026-09-02-at-11-25-36-9850b4c9.jpg",
@@ -853,7 +896,23 @@
         "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning": "Derin Öğrenme ile Göğüs Röntgeni Görüntülerinden COVID-19, Pnömoni ve Tüberküloz Tespiti",
         "Dec 2026": "Ara 2026",
         "ICCAR 2026: Brain Tumor MRI Paper": "ICCAR 2026: Beyin Tümörü MR Bildirisi",
-        "ICCAR 2026: Chest X-Ray Paper": "ICCAR 2026: Göğüs Röntgeni Bildirisi"
+        "ICCAR 2026: Chest X-Ray Paper": "ICCAR 2026: Göğüs Röntgeni Bildirisi",
+        "Sadr: COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "Sadr: Göğüs Röntgenlerinden COVID-19, Pnömoni ve Tüberküloz Tespiti",
+        "Nov 2026 – Dec 2026": "Kas 2026 – Ara 2026",
+        "Sorts chest X-rays into COVID-19, normal, pneumonia and tuberculosis with ResNet-18: 92.0% accuracy on 771 unseen test images, with every tuberculosis case found.": "Göğüs röntgenlerini ResNet-18 ile COVID-19, normal, pnömoni ve tüberküloz olarak ayırır: eğitimde görülmemiş 771 test görüntüsünde %92,0 doğruluk; tüberküloz vakalarının tamamı bulundu.",
+        "Heat maps and a second model trained with the lungs hidden show how much of each decision comes from the lung region.": "Isı haritaları ve akciğerleri gizlenerek eğitilen ikinci bir model, her kararın ne kadarının akciğer bölgesinden geldiğini gösterir.",
+        "Pruning and 8-bit quantization make the model 42 times smaller (1.0 MB); it still reaches 89.0% and classifies an image in the browser in under 5 ms.": "Budama ve 8 bitlik nicemleme modeli 42 kat küçültür (1,0 MB); model yine %89,0 doğruluğa ulaşır ve tarayıcıda bir görüntüyü 5 ms'den kısa sürede sınıflandırır.",
+        "A four-class chest X-ray classifier that shows where it looks and runs in the browser as a 1 MB model.": "Nereye baktığını gösteren ve tarayıcıda 1 MB'lık bir model olarak çalışan dört sınıflı göğüs röntgeni sınıflandırıcısı.",
+        "1 month": "1 ay",
+        "Chest X-rays are cheap and common, but reading each one takes a specialist time. The aim was a four-class classifier that also shows where it looks, small enough to run in a browser or on an embedded device.": "Göğüs röntgeni ucuz ve yaygındır, ama her birini okumak bir uzmanın zamanını alır. Amaç, nereye baktığını da gösteren ve tarayıcıda ya da gömülü bir cihazda çalışacak kadar küçük, dört sınıflı bir sınıflandırıcıydı.",
+        "I trained a ResNet-18 from ImageNet weights on 7,135 public chest X-rays and kept the 771 test images for a single final score. Heat maps show the evidence behind each decision, and a second model trained with the central lung area blacked out measures what the lungs add. The model was then pruned by 70% of its filters, fine-tuned, quantized to 8-bit and exported to ONNX for the browser.": "ImageNet ağırlıklarından başlayan bir ResNet-18'i herkese açık 7.135 göğüs röntgeniyle eğittim ve 771 test görüntüsünü tek bir son ölçüm için ayırdım. Isı haritaları her kararın dayanağını gösteriyor; ortadaki akciğer alanı karartılarak eğitilen ikinci bir model de akciğerlerin katkısını ölçüyor. Ardından modelin filtrelerinin %70'i budandı, model yeniden eğitildi, 8 bite nicemlendi ve tarayıcı için ONNX'e aktarıldı.",
+        "A high score does not by itself show that the model looks at the lungs.": "Yüksek bir skor, tek başına modelin akciğerlere baktığını göstermez.",
+        "Trained a second model with the lung area hidden and drew heat maps, so the contribution of the lungs is measured: 7.4 points of accuracy.": "Akciğer alanı gizlenerek ikinci bir model eğittim ve ısı haritaları çizdim; böylece akciğerlerin katkısı ölçüldü: 7,4 puanlık doğruluk.",
+        "The full model is 42.6 MB, too large for a quick web page or a small device.": "Tam model 42,6 MB; hızlı bir web sayfası ya da küçük bir cihaz için fazla büyük.",
+        "Removed 70% of the filters by structured pruning and stored the weights as 8-bit integers: 1.0 MB for a 3-point accuracy cost.": "Yapısal budamayla filtrelerin %70'ini çıkardım ve ağırlıkları 8 bitlik tam sayılar olarak sakladım: 3 puanlık doğruluk kaybıyla 1,0 MB.",
+        "92.0% accuracy on 771 unseen test images; every tuberculosis case found": "Eğitimde görülmemiş 771 test görüntüsünde %92,0 doğruluk; tüberküloz vakalarının tamamı bulundu",
+        "1.0 MB model, 42 times smaller, at 89.0% accuracy": "42 kat küçük, 1,0 MB'lık model, %89,0 doğruluk",
+        "Under 5 ms per image in the browser": "Tarayıcıda görüntü başına 5 ms'den kısa süre"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -965,7 +1024,23 @@
         "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning": "اكتشاف كوفيد-19 والالتهاب الرئوي والسل من صور الأشعة السينية للصدر باستخدام التعلم العميق",
         "Dec 2026": "ديسمبر 2026",
         "ICCAR 2026: Brain Tumor MRI Paper": "ICCAR 2026: ورقة أورام الدماغ بالرنين المغناطيسي",
-        "ICCAR 2026: Chest X-Ray Paper": "ICCAR 2026: ورقة الأشعة السينية للصدر"
+        "ICCAR 2026: Chest X-Ray Paper": "ICCAR 2026: ورقة الأشعة السينية للصدر",
+        "Sadr: COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "Sadr: اكتشاف كوفيد-19 والالتهاب الرئوي والسل من صور الأشعة السينية للصدر",
+        "Nov 2026 – Dec 2026": "نوفمبر 2026 – ديسمبر 2026",
+        "Sorts chest X-rays into COVID-19, normal, pneumonia and tuberculosis with ResNet-18: 92.0% accuracy on 771 unseen test images, with every tuberculosis case found.": "يصنّف صور الأشعة السينية للصدر إلى كوفيد-19 وطبيعي والتهاب رئوي وسل باستخدام ResNet-18: دقة 92.0% على 771 صورة اختبار لم تُستخدم في التدريب، مع اكتشاف جميع حالات السل.",
+        "Heat maps and a second model trained with the lungs hidden show how much of each decision comes from the lung region.": "تُظهر خرائط الحرارة ونموذجٌ ثانٍ دُرِّب مع إخفاء الرئتين مقدار ما يأتي من كل قرار من منطقة الرئة.",
+        "Pruning and 8-bit quantization make the model 42 times smaller (1.0 MB); it still reaches 89.0% and classifies an image in the browser in under 5 ms.": "التقليم والتكميم بـ8 بت يصغّران النموذج 42 مرة (1.0 ميغابايت)؛ ومع ذلك يبلغ دقة 89.0% ويصنّف الصورة في المتصفح في أقل من 5 ميلي ثانية.",
+        "A four-class chest X-ray classifier that shows where it looks and runs in the browser as a 1 MB model.": "مصنّف لصور الأشعة السينية للصدر بأربع فئات يُظهر أين ينظر، ويعمل في المتصفح كنموذج حجمه 1 ميغابايت.",
+        "1 month": "شهر واحد",
+        "Chest X-rays are cheap and common, but reading each one takes a specialist time. The aim was a four-class classifier that also shows where it looks, small enough to run in a browser or on an embedded device.": "صور الأشعة السينية للصدر رخيصة وشائعة، لكن قراءة كل واحدة منها تأخذ وقت المختص. كان الهدف مصنّفًا بأربع فئات يُظهر أيضًا أين ينظر، وصغيرًا بما يكفي ليعمل في المتصفح أو على جهاز مدمج.",
+        "I trained a ResNet-18 from ImageNet weights on 7,135 public chest X-rays and kept the 771 test images for a single final score. Heat maps show the evidence behind each decision, and a second model trained with the central lung area blacked out measures what the lungs add. The model was then pruned by 70% of its filters, fine-tuned, quantized to 8-bit and exported to ONNX for the browser.": "درّبتُ ResNet-18 انطلاقًا من أوزان ImageNet على 7,135 صورة أشعة سينية متاحة للعموم، واحتفظتُ بصور الاختبار الـ771 لقياس نهائي واحد. تُظهر خرائط الحرارة الأدلة وراء كل قرار، ويقيس نموذجٌ ثانٍ دُرِّب مع حجب منطقة الرئة الوسطى ما تضيفه الرئتان. ثم قُلِّم 70% من مرشّحات النموذج، وأُعيد تدريبه، وكُمِّم إلى 8 بت، وصُدِّر إلى ONNX للمتصفح.",
+        "A high score does not by itself show that the model looks at the lungs.": "الدرجة العالية وحدها لا تُثبت أن النموذج ينظر إلى الرئتين.",
+        "Trained a second model with the lung area hidden and drew heat maps, so the contribution of the lungs is measured: 7.4 points of accuracy.": "درّبتُ نموذجًا ثانيًا مع إخفاء منطقة الرئة ورسمتُ خرائط الحرارة، فقِيسَت مساهمة الرئتين: 7.4 نقاط من الدقة.",
+        "The full model is 42.6 MB, too large for a quick web page or a small device.": "النموذج الكامل 42.6 ميغابايت، وهو كبير جدًا لصفحة ويب سريعة أو لجهاز صغير.",
+        "Removed 70% of the filters by structured pruning and stored the weights as 8-bit integers: 1.0 MB for a 3-point accuracy cost.": "أزلتُ 70% من المرشّحات بالتقليم البنيوي وخزّنتُ الأوزان كأعداد صحيحة بـ8 بت: 1.0 ميغابايت مقابل خسارة 3 نقاط من الدقة.",
+        "92.0% accuracy on 771 unseen test images; every tuberculosis case found": "دقة 92.0% على 771 صورة اختبار لم تُرَ من قبل؛ اكتُشفت جميع حالات السل",
+        "1.0 MB model, 42 times smaller, at 89.0% accuracy": "نموذج بحجم 1.0 ميغابايت، أصغر 42 مرة، بدقة 89.0%",
+        "Under 5 ms per image in the browser": "أقل من 5 ميلي ثانية لكل صورة في المتصفح"
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-16T09:19:49.509Z",
+  "savedAt": "2026-12-16T09:30:00.479Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -21,7 +21,14 @@
       "cvUrl": "/assets/uploads/read-alallos-cv-6-622fe724.pdf",
       "calendarUrl": "https://calendar.app.google/oGEBijhJ1Nf4xxVb8",
       "calendarNote": "Pick a slot that works for you — the calendar shows my real availability, no forms, no waiting for a reply.",
-      "showAvailability": false
+      "showAvailability": false,
+      "about": "I build AI that runs where it is used: on a Raspberry Pi beside a conveyor, in the firmware of a smoke detector, or right in your browser.\n\nI'm an embedded software engineer at İmax Elektronik in Konya, working on the firmware, PCB and mobile app of a smoke detector. Alongside the job I'm doing a master's in Computer Engineering at Selçuk University, with a thesis on speech recognition for Gulf Arabic.\n\nMy projects lean toward medical imaging and the Arabic language: brain tumor MRI analysis, chest X-ray diagnosis, photo search and legal question answering in Arabic. Two of them were presented as papers at ICCAR 2026. I like models small enough to run on the device itself.",
+      "aboutFacts": [
+        "Konya, Türkiye",
+        "3 languages",
+        "8 projects",
+        "2 papers at ICCAR 2026"
+      ]
     },
     "stats": [
       {
@@ -912,7 +919,11 @@
         "Removed 70% of the filters by structured pruning and stored the weights as 8-bit integers: 1.0 MB for a 3-point accuracy cost.": "Yapısal budamayla filtrelerin %70'ini çıkardım ve ağırlıkları 8 bitlik tam sayılar olarak sakladım: 3 puanlık doğruluk kaybıyla 1,0 MB.",
         "92.0% accuracy on 771 unseen test images; every tuberculosis case found": "Eğitimde görülmemiş 771 test görüntüsünde %92,0 doğruluk; tüberküloz vakalarının tamamı bulundu",
         "1.0 MB model, 42 times smaller, at 89.0% accuracy": "42 kat küçük, 1,0 MB'lık model, %89,0 doğruluk",
-        "Under 5 ms per image in the browser": "Tarayıcıda görüntü başına 5 ms'den kısa süre"
+        "Under 5 ms per image in the browser": "Tarayıcıda görüntü başına 5 ms'den kısa süre",
+        "I build AI that runs where it is used: on a Raspberry Pi beside a conveyor, in the firmware of a smoke detector, or right in your browser. I'm an embedded software engineer at İmax Elektronik in Konya, working on the firmware, PCB and mobile app of a smoke detector. Alongside the job I'm doing a master's in Computer Engineering at Selçuk University, with a thesis on speech recognition for Gulf Arabic. My projects lean toward medical imaging and the Arabic language: brain tumor MRI analysis, chest X-ray diagnosis, photo search and legal question answering in Arabic. Two of them were presented as papers at ICCAR 2026. I like models small enough to run on the device itself.": "Kullanıldığı yerde çalışan yapay zekâ geliştiriyorum: bir konveyörün yanındaki Raspberry Pi'de, bir duman dedektörünün yazılımında ya da doğrudan tarayıcınızda.\n\nKonya'da İmax Elektronik'te gömülü yazılım mühendisi olarak bir duman dedektörünün yazılımı, devre kartı ve mobil uygulaması üzerinde çalışıyorum. İşin yanında Selçuk Üniversitesi'nde Bilgisayar Mühendisliği yüksek lisansı yapıyorum; tezim Körfez Arapçası için konuşma tanıma üzerine.\n\nProjelerim tıbbi görüntüleme ve Arapça üzerine yoğunlaşıyor: MR görüntülerinde beyin tümörü analizi, göğüs röntgeninden tanı, Arapça fotoğraf arama ve hukuki soru yanıtlama. Bunlardan ikisi ICCAR 2026'da bildiri olarak sunuldu. Modellerin doğrudan cihazın üzerinde çalışacak kadar küçük olmasını seviyorum.",
+        "3 languages": "3 dil",
+        "8 projects": "8 proje",
+        "2 papers at ICCAR 2026": "ICCAR 2026'da 2 bildiri"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1040,7 +1051,12 @@
         "Removed 70% of the filters by structured pruning and stored the weights as 8-bit integers: 1.0 MB for a 3-point accuracy cost.": "أزلتُ 70% من المرشّحات بالتقليم البنيوي وخزّنتُ الأوزان كأعداد صحيحة بـ8 بت: 1.0 ميغابايت مقابل خسارة 3 نقاط من الدقة.",
         "92.0% accuracy on 771 unseen test images; every tuberculosis case found": "دقة 92.0% على 771 صورة اختبار لم تُرَ من قبل؛ اكتُشفت جميع حالات السل",
         "1.0 MB model, 42 times smaller, at 89.0% accuracy": "نموذج بحجم 1.0 ميغابايت، أصغر 42 مرة، بدقة 89.0%",
-        "Under 5 ms per image in the browser": "أقل من 5 ميلي ثانية لكل صورة في المتصفح"
+        "Under 5 ms per image in the browser": "أقل من 5 ميلي ثانية لكل صورة في المتصفح",
+        "I build AI that runs where it is used: on a Raspberry Pi beside a conveyor, in the firmware of a smoke detector, or right in your browser. I'm an embedded software engineer at İmax Elektronik in Konya, working on the firmware, PCB and mobile app of a smoke detector. Alongside the job I'm doing a master's in Computer Engineering at Selçuk University, with a thesis on speech recognition for Gulf Arabic. My projects lean toward medical imaging and the Arabic language: brain tumor MRI analysis, chest X-ray diagnosis, photo search and legal question answering in Arabic. Two of them were presented as papers at ICCAR 2026. I like models small enough to run on the device itself.": "أطوّر ذكاءً اصطناعيًا يعمل حيث يُستخدم: على Raspberry Pi بجانب خط نقل، أو في البرنامج الثابت لكاشف دخان، أو مباشرةً في متصفحك.\n\nأعمل مهندس برمجيات مدمجة في شركة İmax Elektronik في قونية، على البرنامج الثابت واللوحة الإلكترونية وتطبيق الجوال لكاشف دخان. وإلى جانب عملي أدرس الماجستير في هندسة الحاسوب بجامعة سلجوق، وأطروحتي عن التعرّف على الكلام باللهجة الخليجية.\n\nتميل مشاريعي إلى التصوير الطبي واللغة العربية: تحليل أورام الدماغ في صور الرنين المغناطيسي، وتشخيص صور الأشعة السينية للصدر، والبحث عن الصور والإجابة عن الأسئلة القانونية بالعربية. وقد قُدِّم اثنان منها كورقتين بحثيتين في مؤتمر ICCAR 2026. أحبّ النماذج الصغيرة بما يكفي لتعمل على الجهاز نفسه.",
+        "Konya, Türkiye": "قونية، تركيا",
+        "3 languages": "3 لغات",
+        "8 projects": "8 مشاريع",
+        "2 papers at ICCAR 2026": "ورقتان في ICCAR 2026"
       }
     }
   }

@@ -878,21 +878,21 @@ body.sh-on .logo-band { display: none; }
   62% { transform: scaleX(1); opacity: 1; transform-origin: right center; }
   100% { transform: scaleX(0); opacity: 1; transform-origin: right center; }
 }
-#news.news-enter .section-title { animation: newsTitle .9s .25s cubic-bezier(.22,1,.36,1) both; }
+#news.news-enter .section-title { animation: newsTitle .7s .05s cubic-bezier(.22,1,.36,1) both; }
 @keyframes newsTitle {
   from { clip-path: inset(0 100% 0 0); transform: translateX(-12px); }
   to { clip-path: inset(0 0 0 0); transform: none; }
 }
 #news.news-enter .news-card {
-  animation: newsDrop .8s cubic-bezier(.22,1.2,.36,1) both;
-  animation-delay: calc(.45s + var(--ni, 0) * .11s);
+  animation: newsDrop .6s cubic-bezier(.22,1.2,.36,1) both;
+  animation-delay: calc(.08s + var(--ni, 0) * .06s);
 }
 @keyframes newsDrop {
   0% { opacity: 0; transform: translateY(-34px) rotate(-1.6deg); clip-path: inset(0 0 100% 0 round 14px); }
   60% { opacity: 1; clip-path: inset(0 0 0 0 round 14px); }
   100% { opacity: 1; transform: none; clip-path: inset(0 0 0 0 round 14px); }
 }
-#news.news-enter .news-shot img { animation: newsShot 1.1s both; animation-delay: calc(.6s + var(--ni, 0) * .11s); }
+#news.news-enter .news-shot img { animation: newsShot .8s both; animation-delay: calc(.15s + var(--ni, 0) * .06s); }
 @keyframes newsShot { from { filter: blur(10px) saturate(0); transform: scale(1.15); } to { filter: none; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   #news.news-enter .section-head::after, #news.news-enter .news-card,

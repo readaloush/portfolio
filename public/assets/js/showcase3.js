@@ -969,10 +969,12 @@ void main(){
       void sec.offsetWidth;
       sec.classList.add('news-enter');
       clearTimeout(play.t);
-      play.t = setTimeout(() => sec.classList.remove('news-enter'), 2600);
+      play.t = setTimeout(() => sec.classList.remove('news-enter'), 1800);
     }
     document.addEventListener('view:changed', (e) => {
-      if (((e.detail && e.detail.view) || '') === '#news') setTimeout(play, 380);
+      // start at once, in the same frame the section appears; a delay here made the
+      // cards show, vanish and drop in again, which read as the page reloading
+      if (((e.detail && e.detail.view) || '') === '#news') play();
     });
     return { play };
   })();

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-16T09:15:56.869Z",
+  "savedAt": "2026-12-16T09:16:27.575Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -61,15 +61,15 @@
         "date": "2026-12-11",
         "tag": "Publication",
         "link": "",
-        "image": "/assets/uploads/iccar2026-basira-certificate-cf9d4fd0.jpg",
+        "image": "/assets/uploads/iccar2026-basira-certificate-0518ae2b.jpg",
         "files": [
           {
             "label": "Certificate: Basira paper",
-            "url": "/assets/uploads/iccar2026-basira-certificate-da8c0c29.pdf"
+            "url": "/assets/uploads/iccar2026-basira-certificate-c5646405.pdf"
           },
           {
             "label": "Certificate: Sadr paper",
-            "url": "/assets/uploads/iccar2026-sadr-certificate-a5b887a2.pdf"
+            "url": "/assets/uploads/iccar2026-sadr-certificate-75ad7317.pdf"
           }
         ],
         "pinned": false,
@@ -730,16 +730,16 @@
         "issuer": "ICCAR 2026, All Sciences Academy",
         "date": "Dec 2026",
         "url": "",
-        "image": "/assets/uploads/iccar2026-basira-certificate-cf9d4fd0.jpg",
-        "pdf": "/assets/uploads/iccar2026-basira-certificate-da8c0c29.pdf"
+        "image": "/assets/uploads/iccar2026-basira-certificate-0518ae2b.jpg",
+        "pdf": "/assets/uploads/iccar2026-basira-certificate-c5646405.pdf"
       },
       {
         "title": "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning",
         "issuer": "ICCAR 2026, All Sciences Academy",
         "date": "Dec 2026",
         "url": "",
-        "image": "/assets/uploads/iccar2026-sadr-certificate-fd154b20.jpg",
-        "pdf": "/assets/uploads/iccar2026-sadr-certificate-a5b887a2.pdf"
+        "image": "/assets/uploads/iccar2026-sadr-certificate-97470b12.jpg",
+        "pdf": "/assets/uploads/iccar2026-sadr-certificate-75ad7317.pdf"
       }
     ],
     "translations": {

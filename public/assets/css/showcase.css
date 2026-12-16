@@ -1791,3 +1791,7 @@ html[data-palette="forest"][data-theme="light"] #cursorGlow.on { opacity: 1; }
 .pj-advisor a:hover { color: var(--accent); }
 .pj-advisor i { font-style: normal; opacity: .5; }
 .case-meta dd a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Arabic needs more room between lines for its marks */
+html[lang="ar"] .about-copy p:first-child { line-height: 1.75; }
+html[lang="ar"] .about-copy p + p { line-height: 1.95; }

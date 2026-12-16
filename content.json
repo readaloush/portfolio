@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-16T09:16:27.575Z",
+  "savedAt": "2026-12-16T09:17:10.469Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -726,7 +726,7 @@
     },
     "certificates": [
       {
-        "title": "Brain Tumor Classification and Segmentation from MRI Images with Deep Learning",
+        "title": "ICCAR 2026: Brain Tumor MRI Paper",
         "issuer": "ICCAR 2026, All Sciences Academy",
         "date": "Dec 2026",
         "url": "",
@@ -734,7 +734,7 @@
         "pdf": "/assets/uploads/iccar2026-basira-certificate-c5646405.pdf"
       },
       {
-        "title": "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning",
+        "title": "ICCAR 2026: Chest X-Ray Paper",
         "issuer": "ICCAR 2026, All Sciences Academy",
         "date": "Dec 2026",
         "url": "",
@@ -851,7 +851,9 @@
         "Certificate: Sadr paper": "Sertifika: Sadr bildirisi",
         "Brain Tumor Classification and Segmentation from MRI Images with Deep Learning": "Derin Öğrenme ile MR Görüntülerinden Beyin Tümörü Sınıflandırma ve Bölütleme",
         "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning": "Derin Öğrenme ile Göğüs Röntgeni Görüntülerinden COVID-19, Pnömoni ve Tüberküloz Tespiti",
-        "Dec 2026": "Ara 2026"
+        "Dec 2026": "Ara 2026",
+        "ICCAR 2026: Brain Tumor MRI Paper": "ICCAR 2026: Beyin Tümörü MR Bildirisi",
+        "ICCAR 2026: Chest X-Ray Paper": "ICCAR 2026: Göğüs Röntgeni Bildirisi"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -961,7 +963,9 @@
         "Certificate: Sadr paper": "شهادة: ورقة Sadr",
         "Brain Tumor Classification and Segmentation from MRI Images with Deep Learning": "تصنيف أورام الدماغ وتجزئتها من صور الرنين المغناطيسي باستخدام التعلم العميق",
         "Detection of COVID-19, Pneumonia and Tuberculosis from Chest X-Ray Images with Deep Learning": "اكتشاف كوفيد-19 والالتهاب الرئوي والسل من صور الأشعة السينية للصدر باستخدام التعلم العميق",
-        "Dec 2026": "ديسمبر 2026"
+        "Dec 2026": "ديسمبر 2026",
+        "ICCAR 2026: Brain Tumor MRI Paper": "ICCAR 2026: ورقة أورام الدماغ بالرنين المغناطيسي",
+        "ICCAR 2026: Chest X-Ray Paper": "ICCAR 2026: ورقة الأشعة السينية للصدر"
       }
     }
   }

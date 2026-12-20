@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-20T14:36:22.721Z",
+  "savedAt": "2026-12-20T16:46:44.420Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -83,6 +83,23 @@
         "published": true
       },
       {
+        "id": "a-2026-12-18-icfar",
+        "title": "Third paper presented at ICFAR 2026",
+        "body": "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.",
+        "date": "2026-12-18",
+        "tag": "Publication",
+        "link": "https://www.icfarconf.com/",
+        "image": "/assets/uploads/icfar2026-bahth-certificate-013d51ea.jpg",
+        "files": [
+          {
+            "label": "Certificate: Bahth paper",
+            "url": "/assets/uploads/icfar2026-bahth-certificate-6ab31aa9.pdf"
+          }
+        ],
+        "pinned": false,
+        "published": true
+      },
+      {
         "id": "a-2026-12-11-iccar",
         "title": "Two papers presented at ICCAR 2026",
         "body": "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers were then published in the journal IJANSER.",
@@ -104,49 +121,13 @@
         "published": true
       },
       {
-        "id": "a-2026-09-01",
-        "title": "Master's programme has started",
-        "body": "I have begun the Computer Engineering master's programme at Selçuk University. The research direction is edge inference for autonomous systems — the same thread as the drone and the sorting line, but with the compute budget taken seriously.",
-        "date": "2026-08-10",
-        "tag": "Milestone",
-        "link": "",
-        "image": "/assets/uploads/ekran-resmi-2026-09-01-16-12-58-7c84deac.png",
-        "files": [],
-        "pinned": true,
-        "published": true
-      },
-      {
-        "id": "a-2026-09-02",
-        "title": "Computer Programming programme has started",
-        "body": "I have begun the Computer Programming programme at Istanbul University. The focus is on software development and embedded systems — the same thread as the IoT gateways and the automated sorting line, but with core programming principles taken seriously.",
-        "date": "2026-09-02",
-        "tag": "Milestone",
-        "link": "",
-        "image": "/assets/uploads/i-stanbul-u-niversitesi-logo-c97b33c0.png",
-        "files": [],
-        "pinned": false,
-        "published": true
-      },
-      {
-        "id": "a-2026-05-20",
-        "title": "Waste sorting system finished at 97.69%",
-        "body": "The internship project is complete. Five waste streams, classified in real time on a Raspberry Pi, wired into the conveyor through a ROS2 bridge. The write-up is in the projects section.",
-        "date": "2026-05-20",
+        "id": "a-2026-11-15",
+        "title": "Sanad: Saudi law questions, answered from the statute in Arabic",
+        "body": "I have published Sanad, a question-answering system for Saudi law in Arabic. It finds the statute article, answers from it with a citation, and says when the law is not there. Fine-tuning ALLaM-7B with QLoRA raised correct citations from 27% to 93% on the test set. The main finding is about evaluation: every gain measured on LLM-written benchmark questions failed to carry over to the questions people actually ask. The demo, the code and a 7-page report are online.",
+        "date": "2026-11-15",
         "tag": "Project",
         "link": "#projects",
-        "image": "",
-        "files": [],
-        "pinned": false,
-        "published": true
-      },
-      {
-        "id": "a-2026-09-02-2",
-        "title": "Mechatronics Engineering programme completed",
-        "body": "I have graduated from the Mechatronics Engineering programme. The focus was on the integration of mechanics, electronics, and software — the same thread as the automated sorting line and the multi-channel IoT gateways, but culminating in a formal engineering foundation.",
-        "date": "2026-05-22",
-        "tag": "",
-        "link": "",
-        "image": "/assets/uploads/ekran-resmi-2026-09-02-10-26-47-d30a3e6d.png",
+        "image": "/assets/uploads/sanad-demo-96967911.jpg",
         "files": [],
         "pinned": false,
         "published": true
@@ -164,13 +145,49 @@
         "published": true
       },
       {
-        "id": "a-2026-11-15",
-        "title": "Sanad: Saudi law questions, answered from the statute in Arabic",
-        "body": "I have published Sanad, a question-answering system for Saudi law in Arabic. It finds the statute article, answers from it with a citation, and says when the law is not there. Fine-tuning ALLaM-7B with QLoRA raised correct citations from 27% to 93% on the test set. The main finding is about evaluation: every gain measured on LLM-written benchmark questions failed to carry over to the questions people actually ask. The demo, the code and a 7-page report are online.",
-        "date": "2026-11-15",
+        "id": "a-2026-09-02",
+        "title": "Computer Programming programme has started",
+        "body": "I have begun the Computer Programming programme at Istanbul University. The focus is on software development and embedded systems — the same thread as the IoT gateways and the automated sorting line, but with core programming principles taken seriously.",
+        "date": "2026-09-02",
+        "tag": "Milestone",
+        "link": "",
+        "image": "/assets/uploads/i-stanbul-u-niversitesi-logo-c97b33c0.png",
+        "files": [],
+        "pinned": false,
+        "published": true
+      },
+      {
+        "id": "a-2026-09-01",
+        "title": "Master's programme has started",
+        "body": "I have begun the Computer Engineering master's programme at Selçuk University. The research direction is edge inference for autonomous systems — the same thread as the drone and the sorting line, but with the compute budget taken seriously.",
+        "date": "2026-08-10",
+        "tag": "Milestone",
+        "link": "",
+        "image": "/assets/uploads/ekran-resmi-2026-09-01-16-12-58-7c84deac.png",
+        "files": [],
+        "pinned": true,
+        "published": true
+      },
+      {
+        "id": "a-2026-09-02-2",
+        "title": "Mechatronics Engineering programme completed",
+        "body": "I have graduated from the Mechatronics Engineering programme. The focus was on the integration of mechanics, electronics, and software — the same thread as the automated sorting line and the multi-channel IoT gateways, but culminating in a formal engineering foundation.",
+        "date": "2026-05-22",
+        "tag": "",
+        "link": "",
+        "image": "/assets/uploads/ekran-resmi-2026-09-02-10-26-47-d30a3e6d.png",
+        "files": [],
+        "pinned": false,
+        "published": true
+      },
+      {
+        "id": "a-2026-05-20",
+        "title": "Waste sorting system finished at 97.69%",
+        "body": "The internship project is complete. Five waste streams, classified in real time on a Raspberry Pi, wired into the conveyor through a ROS2 bridge. The write-up is in the projects section.",
+        "date": "2026-05-20",
         "tag": "Project",
         "link": "#projects",
-        "image": "/assets/uploads/sanad-demo-96967911.jpg",
+        "image": "",
         "files": [],
         "pinned": false,
         "published": true
@@ -622,6 +639,7 @@
         "image": "/assets/uploads/bahth-1-demo-english-dd865000.jpg",
         "tags": [
           "PyTorch",
+          "ICFAR 2026",
           "CLIP",
           "ONNX Runtime",
           "FastAPI",
@@ -951,7 +969,10 @@
         "Two journal articles published in IJANSER": "IJANSER dergisinde iki makale yayımlandı",
         "Our work on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), first presented at ICCAR 2026, is now published as two full articles in the International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER), Vol. 10, No. 12, 2026 (ISSN 2980-0811), with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük.": "MR görüntülerinde beyin tümörü tespiti (Basira) ve göğüs röntgenlerinde COVID-19, pnömoni ve tüberküloz tespiti (Sadr) üzerine ICCAR 2026'da sunduğumuz çalışmalar, Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte, International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER) dergisinin 2026 yılı 10. cilt 12. sayısında (ISSN 2980-0811) iki tam makale olarak yayımlandı.",
         "Article: Basira (pp. 349-354)": "Makale: Basira (s. 349-354)",
-        "Article: Sadr (pp. 355-358)": "Makale: Sadr (s. 355-358)"
+        "Article: Sadr (pp. 355-358)": "Makale: Sadr (s. 355-358)",
+        "Third paper presented at ICFAR 2026": "Üçüncü bildiri ICFAR 2026'da sunuldu",
+        "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "Arapça, Türkçe veya İngilizce yazılan metinle fotoğraf arama üzerine hazırladığımız bildiri (Bahth), Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte, 17-18 Aralık 2026'da Konya'da düzenlenen 9. Uluslararası Akademik Araştırmalarda Sınırlar Konferansı'nda (ICFAR 2026) sözlü olarak sunuldu.",
+        "Certificate: Bahth paper": "Sertifika: Bahth bildirisi"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1089,7 +1110,10 @@
         "Two journal articles published in IJANSER": "نشر مقالتين في مجلة IJANSER",
         "Our work on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), first presented at ICCAR 2026, is now published as two full articles in the International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER), Vol. 10, No. 12, 2026 (ISSN 2980-0811), with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük.": "نُشر عملانا حول اكتشاف أورام الدماغ في صور الرنين المغناطيسي (Basira) واكتشاف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر (Sadr)، اللذان قُدِّما أولًا في مؤتمر ICCAR 2026، كمقالتين كاملتين في المجلة الدولية لأبحاث العلوم الطبيعية والهندسة المتقدمة (IJANSER)، المجلد 10، العدد 12، 2026 (ISSN 2980-0811)، بالاشتراك مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك.",
         "Article: Basira (pp. 349-354)": "مقالة: Basira (ص 349-354)",
-        "Article: Sadr (pp. 355-358)": "مقالة: Sadr (ص 355-358)"
+        "Article: Sadr (pp. 355-358)": "مقالة: Sadr (ص 355-358)",
+        "Third paper presented at ICFAR 2026": "تقديم الورقة الثالثة في مؤتمر ICFAR 2026",
+        "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "قُدِّمت ورقتنا حول البحث عن الصور بنص مكتوب بالعربية أو التركية أو الإنجليزية (بحث)، بالاشتراك مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك، عرضًا شفهيًا في المؤتمر الدولي التاسع لآفاق البحث الأكاديمي (ICFAR 2026) الذي عُقد في قونيا يومي 17 و18 ديسمبر 2026.",
+        "Certificate: Bahth paper": "الشهادة: ورقة بحث"
       }
     }
   }

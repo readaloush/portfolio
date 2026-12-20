@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-20T16:46:44.420Z",
+  "savedAt": "2026-12-20T16:48:17.650Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -817,6 +817,14 @@
     },
     "certificates": [
       {
+        "title": "ICFAR 2026: Text-to-Image Search Paper",
+        "issuer": "ICFAR 2026, All Sciences Academy",
+        "date": "Dec 2026",
+        "url": "",
+        "image": "/assets/uploads/icfar2026-bahth-certificate-013d51ea.jpg",
+        "pdf": "/assets/uploads/icfar2026-bahth-certificate-6ab31aa9.pdf"
+      },
+      {
         "title": "ICCAR 2026: Brain Tumor MRI Paper",
         "issuer": "ICCAR 2026, All Sciences Academy",
         "date": "Dec 2026",
@@ -972,7 +980,8 @@
         "Article: Sadr (pp. 355-358)": "Makale: Sadr (s. 355-358)",
         "Third paper presented at ICFAR 2026": "Üçüncü bildiri ICFAR 2026'da sunuldu",
         "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "Arapça, Türkçe veya İngilizce yazılan metinle fotoğraf arama üzerine hazırladığımız bildiri (Bahth), Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte, 17-18 Aralık 2026'da Konya'da düzenlenen 9. Uluslararası Akademik Araştırmalarda Sınırlar Konferansı'nda (ICFAR 2026) sözlü olarak sunuldu.",
-        "Certificate: Bahth paper": "Sertifika: Bahth bildirisi"
+        "Certificate: Bahth paper": "Sertifika: Bahth bildirisi",
+        "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: Metinle Görsel Arama Bildirisi"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1113,7 +1122,8 @@
         "Article: Sadr (pp. 355-358)": "مقالة: Sadr (ص 355-358)",
         "Third paper presented at ICFAR 2026": "تقديم الورقة الثالثة في مؤتمر ICFAR 2026",
         "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "قُدِّمت ورقتنا حول البحث عن الصور بنص مكتوب بالعربية أو التركية أو الإنجليزية (بحث)، بالاشتراك مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك، عرضًا شفهيًا في المؤتمر الدولي التاسع لآفاق البحث الأكاديمي (ICFAR 2026) الذي عُقد في قونيا يومي 17 و18 ديسمبر 2026.",
-        "Certificate: Bahth paper": "الشهادة: ورقة بحث"
+        "Certificate: Bahth paper": "الشهادة: ورقة بحث",
+        "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: ورقة البحث عن الصور بالنص"
       }
     }
   }

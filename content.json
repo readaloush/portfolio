@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-16T09:30:00.479Z",
+  "savedAt": "2026-12-20T14:36:22.721Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -62,9 +62,30 @@
     ],
     "announcements": [
       {
+        "id": "a-2026-12-20-ijanser",
+        "title": "Two journal articles published in IJANSER",
+        "body": "Our work on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), first presented at ICCAR 2026, is now published as two full articles in the International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER), Vol. 10, No. 12, 2026 (ISSN 2980-0811), with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük.",
+        "date": "2026-12-20",
+        "tag": "Publication",
+        "link": "https://as-proceeding.com/index.php/ijanser/article/view/3370",
+        "image": "/assets/uploads/iccar2026-basira-certificate-0518ae2b.jpg",
+        "files": [
+          {
+            "label": "Article: Basira (pp. 349-354)",
+            "url": "https://as-proceeding.com/index.php/ijanser/article/view/3370"
+          },
+          {
+            "label": "Article: Sadr (pp. 355-358)",
+            "url": "https://as-proceeding.com/index.php/ijanser/article/view/3371"
+          }
+        ],
+        "pinned": false,
+        "published": true
+      },
+      {
         "id": "a-2026-12-11-iccar",
         "title": "Two papers presented at ICCAR 2026",
-        "body": "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers will be published in the conference proceedings.",
+        "body": "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers were then published in the journal IJANSER.",
         "date": "2026-12-11",
         "tag": "Publication",
         "link": "",
@@ -436,6 +457,7 @@
         "image": "/assets/uploads/mri-tumor-marked-d049375d.png",
         "tags": [
           "ICCAR 2026",
+          "IJANSER 2026",
           "PyTorch",
           "EfficientNetV2",
           "U-Net",
@@ -443,7 +465,7 @@
           "Medical Imaging"
         ],
         "repo": "https://github.com/readaloush/basira",
-        "report": "",
+        "report": "https://as-proceeding.com/index.php/ijanser/article/view/3370/3195",
         "link": "https://readaloush.github.io/basira/",
         "bullets": [
           "Classifies brain MRI slices into glioma, meningioma, pituitary tumor and no tumor, and outlines the tumor with a U-Net.",
@@ -478,6 +500,7 @@
         "image": "/assets/uploads/sadr-card-0a8686a6.jpg",
         "tags": [
           "ICCAR 2026",
+          "IJANSER 2026",
           "PyTorch",
           "ResNet-18",
           "Grad-CAM",
@@ -486,7 +509,7 @@
           "Medical Imaging"
         ],
         "repo": "https://github.com/readaloush/sadr",
-        "report": "",
+        "report": "https://as-proceeding.com/index.php/ijanser/article/view/3371/3196",
         "link": "https://readaloush.github.io/sadr/",
         "bullets": [
           "Sorts chest X-rays into COVID-19, normal, pneumonia and tuberculosis with ResNet-18: 92.0% accuracy on 771 unseen test images, with every tuberculosis case found.",
@@ -923,7 +946,12 @@
         "I build AI that runs where it is used: on a Raspberry Pi beside a conveyor, in the firmware of a smoke detector, or right in your browser. I'm an embedded software engineer at İmax Elektronik in Konya, working on the firmware, PCB and mobile app of a smoke detector. Alongside the job I'm doing a master's in Computer Engineering at Selçuk University, with a thesis on speech recognition for Gulf Arabic. My projects lean toward medical imaging and the Arabic language: brain tumor MRI analysis, chest X-ray diagnosis, photo search and legal question answering in Arabic. Two of them were presented as papers at ICCAR 2026. I like models small enough to run on the device itself.": "Kullanıldığı yerde çalışan yapay zekâ geliştiriyorum: bir konveyörün yanındaki Raspberry Pi'de, bir duman dedektörünün yazılımında ya da doğrudan tarayıcınızda.\n\nKonya'da İmax Elektronik'te gömülü yazılım mühendisi olarak bir duman dedektörünün yazılımı, devre kartı ve mobil uygulaması üzerinde çalışıyorum. İşin yanında Selçuk Üniversitesi'nde Bilgisayar Mühendisliği yüksek lisansı yapıyorum; tezim Körfez Arapçası için konuşma tanıma üzerine.\n\nProjelerim tıbbi görüntüleme ve Arapça üzerine yoğunlaşıyor: MR görüntülerinde beyin tümörü analizi, göğüs röntgeninden tanı, Arapça fotoğraf arama ve hukuki soru yanıtlama. Bunlardan ikisi ICCAR 2026'da bildiri olarak sunuldu. Modellerin doğrudan cihazın üzerinde çalışacak kadar küçük olmasını seviyorum.",
         "3 languages": "3 dil",
         "8 projects": "8 proje",
-        "2 papers at ICCAR 2026": "ICCAR 2026'da 2 bildiri"
+        "2 papers at ICCAR 2026": "ICCAR 2026'da 2 bildiri",
+        "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers were then published in the journal IJANSER.": "Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte yazdığımız, MR görüntülerinde beyin tümörü tespiti (Basira) ve göğüs röntgenlerinde COVID-19, pnömoni ve tüberküloz tespiti (Sadr) konulu bildirilerimiz, 10-11 Aralık 2026'da Konya'da düzenlenen 9. Uluslararası Çağdaş Akademik Araştırmalar Konferansı'nda (ICCAR 2026) sunuldu. Tam metinler daha sonra IJANSER dergisinde yayımlandı.",
+        "Two journal articles published in IJANSER": "IJANSER dergisinde iki makale yayımlandı",
+        "Our work on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), first presented at ICCAR 2026, is now published as two full articles in the International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER), Vol. 10, No. 12, 2026 (ISSN 2980-0811), with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük.": "MR görüntülerinde beyin tümörü tespiti (Basira) ve göğüs röntgenlerinde COVID-19, pnömoni ve tüberküloz tespiti (Sadr) üzerine ICCAR 2026'da sunduğumuz çalışmalar, Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte, International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER) dergisinin 2026 yılı 10. cilt 12. sayısında (ISSN 2980-0811) iki tam makale olarak yayımlandı.",
+        "Article: Basira (pp. 349-354)": "Makale: Basira (s. 349-354)",
+        "Article: Sadr (pp. 355-358)": "Makale: Sadr (s. 355-358)"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1056,7 +1084,12 @@
         "Konya, Türkiye": "قونية، تركيا",
         "3 languages": "3 لغات",
         "8 projects": "8 مشاريع",
-        "2 papers at ICCAR 2026": "ورقتان في ICCAR 2026"
+        "2 papers at ICCAR 2026": "ورقتان في ICCAR 2026",
+        "Our papers on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, were presented at the 9th International Conference on Contemporary Academic Research (ICCAR 2026) in Konya on 10-11 December 2026. The full papers were then published in the journal IJANSER.": "قُدِّمت ورقتانا البحثيتان حول اكتشاف أورام الدماغ في صور الرنين المغناطيسي (Basira) واكتشاف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر (Sadr)، اللتان كتبناهما مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك، في المؤتمر الدولي التاسع للبحوث الأكاديمية المعاصرة (ICCAR 2026) في قونية يومي 10 و11 ديسمبر 2026. ثم نُشرت الأوراق كاملةً في مجلة IJANSER.",
+        "Two journal articles published in IJANSER": "نشر مقالتين في مجلة IJANSER",
+        "Our work on brain tumor detection in MRI images (Basira) and on detecting COVID-19, pneumonia and tuberculosis in chest X-rays (Sadr), first presented at ICCAR 2026, is now published as two full articles in the International Journal of Advanced Natural Sciences and Engineering Researches (IJANSER), Vol. 10, No. 12, 2026 (ISSN 2980-0811), with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük.": "نُشر عملانا حول اكتشاف أورام الدماغ في صور الرنين المغناطيسي (Basira) واكتشاف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر (Sadr)، اللذان قُدِّما أولًا في مؤتمر ICCAR 2026، كمقالتين كاملتين في المجلة الدولية لأبحاث العلوم الطبيعية والهندسة المتقدمة (IJANSER)، المجلد 10، العدد 12، 2026 (ISSN 2980-0811)، بالاشتراك مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك.",
+        "Article: Basira (pp. 349-354)": "مقالة: Basira (ص 349-354)",
+        "Article: Sadr (pp. 355-358)": "مقالة: Sadr (ص 355-358)"
       }
     }
   }

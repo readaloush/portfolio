@@ -1893,3 +1893,8 @@ html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) 
 .fw-links a { font-size: 15px; font-weight: 600; color: var(--accent-ink, var(--accent)); text-decoration: none; }
 .fw-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) { .featured-grid { grid-template-columns: 1fr; } }
+
+/* the front page ends with the selected work; the menu already lists every page */
+#pressIndex { display: none !important; }
+/* on phones the view switch takes too much room; the site stays in its normal view there */
+@media (max-width: 900px) { .mode-tabs, #modeTabs, .mode-tabs.in-menu { display: none !important; } }

@@ -226,7 +226,7 @@
     if (active) return;
     if (root.dataset.mode && root.dataset.mode !== 'modern') { root.classList.remove('rp-pre'); return; }
     current = viewName();
-    if (seenViews().includes(current)) { root.classList.remove('rp-pre'); return; }
+    if (current !== 'home' || seenViews().includes(current)) { root.classList.remove('rp-pre'); return; }
     layers = candidates();
     // the page renders its content a moment after the intro or a page switch; wait for it
     if (layers.length < 4) { if (++tries < 20) setTimeout(start, 400); else root.classList.remove('rp-pre'); return; }
@@ -262,7 +262,7 @@
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && active && !over) skip(); });
   document.addEventListener('view:changed', () => {
     if (active && !over) skip();
-    if ((!root.dataset.mode || root.dataset.mode === 'modern') && !seenViews().includes(viewName())) root.classList.add('rp-pre');
+    if ((!root.dataset.mode || root.dataset.mode === 'modern') && viewName() === 'home' && !seenViews().includes('home')) root.classList.add('rp-pre');
     // a new page: let it render, then write it
     const later = () => { if (active) return setTimeout(later, 300); tries = 0; setTimeout(start, 450); };
     setTimeout(later, 50);

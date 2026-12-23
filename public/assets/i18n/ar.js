@@ -1,5 +1,8 @@
 (function (root) {
   var dict = {
+"Selected work": "أعمال مختارة",
+"Live demo": "عرض مباشر",
+"Article": "المقال",
 "Advisor": "المشرف",
 "Advisors": "المشرفون",
 "(Sample text) A conveyor that sees what is on it and sorts it, trained, compressed and running on a Raspberry Pi.": "(نص تجريبي) سير ناقل يرى ما عليه ويفرزه، مُدرَّب ومضغوط ويعمل على Raspberry Pi.",

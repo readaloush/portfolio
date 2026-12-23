@@ -105,8 +105,6 @@
         document.getElementById('soundBtn')?.click();
         return 'sound.js: terminated';
       } },
-    { pid: 104, cmd: 'arcade.js', note: 'snake, tetris, breakout',
-      kill: () => { window.ARCADE?.close?.(); return 'arcade.js: terminated'; } },
     { pid: 105, cmd: 'chat.js', note: 'the assistant',
       kill: () => {
         const p = document.getElementById('chatPanel');
@@ -352,16 +350,9 @@
     if (a) { a.click(); say('opening the calendar'); }
     else say('book: the calendar is not on this page', 'sh-err');
   });
-  define('play', 'play snake, tetris or breakout', (args) => {
-    const g = (args[0] || 'snake').toLowerCase();
-    if (!['snake', 'tetris', 'breakout'].includes(g)) return say(`play: no game called ${g}`, 'sh-err');
-    window.openArcade?.(g);
-    say('starting ' + g + ', esc to come back');
-  });
   define('mode', 'switch presentation', (args) => {
-    const m = { modern: 'modern', 
-                press: 'press', terminal: 'shell', shell: 'shell' }[(args[0] || '').toLowerCase()];
-    if (!m) return say('mode: modern | press | terminal', 'sh-err');
+    const m = { modern: 'modern', terminal: 'shell', shell: 'shell' }[(args[0] || '').toLowerCase()];
+    if (!m) return say('mode: modern | terminal', 'sh-err');
     document.querySelector(`.mode-tab[data-mode="${m}"]`)?.click();
   });
   define('theme', 'light or dark', () => {
@@ -452,7 +443,7 @@
     ['cat skills.json', 'the stack'], ['cat experience.log', 'where he worked'],
     ['ls projects', 'the projects'], ['cat education.md', 'degrees'], ['cat news.log', 'announcements'],
     ['whoami', 'in one line'], ['neofetch', 'the system'], ['cat contact.vcf', 'how to reach him'],
-    ['cv', 'open the CV'], ['book', 'book a meeting'], ['play snake', 'a game'],
+    ['cv', 'open the CV'], ['book', 'book a meeting'],
     ['theme', 'light / dark'], ['clear', 'wipe the screen'], ['exit', 'back to the site']
   ];
   const chips = root.querySelector('#shChips');

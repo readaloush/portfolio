@@ -1,5 +1,8 @@
 (function (root) {
   var dict = {
+"Selected work": "Seçili projeler",
+"Live demo": "Canlı demo",
+"Article": "Makale",
 "Advisor": "Danışman",
 "Advisors": "Danışmanlar",
 "(Sample text) A conveyor that sees what is on it and sorts it, trained, compressed and running on a Raspberry Pi.": "(Örnek metin) Üzerindekini gören ve ayıran bir konveyör, eğitildi, sıkıştırıldı ve bir Raspberry Pi üzerinde çalışıyor.",

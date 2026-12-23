@@ -35,7 +35,7 @@
 <script src="/assets/js/perf.js?v=1"></script>
 <link rel="stylesheet" href="/assets/css/style.css?v=10">
 <link rel="stylesheet" href="/assets/css/refine.css?v=17">
-<link rel="stylesheet" href="/assets/css/showcase.css?v=71">
+<link rel="stylesheet" href="/assets/css/showcase.css?v=72">
 <script>
 /* hide page text before the first paint when the agents are about to write it, so it does not flash */
 (function(){try{
@@ -43,7 +43,7 @@
   var m=localStorage.getItem('rp_mode');if(m&&m!=='modern')return;
   var v=(location.pathname.replace(/\/+$/,'')||'/home').slice(1)||'home';
   var seen=JSON.parse(sessionStorage.getItem('rp_agents_views')||'[]');
-  if(seen.indexOf(v)>-1)return;
+  if(v!=='home'||seen.indexOf(v)>-1)return;
   document.documentElement.classList.add('rp-pre');
   setTimeout(function(){document.documentElement.classList.remove('rp-pre');},12000);
 }catch(e){}})();
@@ -165,6 +165,7 @@
     </div>
 
     <ul class="stats" id="statList"></ul>
+    <section class="featured" id="featuredWork" aria-labelledby="featuredTitle"></section>
   </section>
 
   <section id="news" class="section">
@@ -258,7 +259,7 @@
 <footer id="footer">
   <div class="footer-sig" id="footerSignature" aria-hidden="true"></div>
   <p id="footerNote"></p>
-  <p class="footer-small">© <span id="year"></span> Read Aloush. All rights reserved. Unauthorized use of any content on this site is subject to legal action.</p>
+  <p class="footer-small">© <span id="year"></span> Read Aloush</p>
 </footer>
 
 <div class="news-pop" id="newsPop" hidden>
@@ -343,16 +344,16 @@
 <div class="blackout" id="blackout" aria-hidden="true"></div>
 
 <script src="/assets/js/wake.js?v=7"></script>
-<script src="/assets/js/sound.js?v=5"></script>
+<script src="/assets/js/sound.js?v=6"></script>
 <script src="/assets/js/signature.js?v=6"></script>
 <script src="/assets/js/loader.js?v=6"></script>
-<script src="/assets/js/app.js?v=18"></script>
+<script src="/assets/js/app.js?v=19"></script>
 <script src="/assets/js/chat.js?v=6"></script>
 <script src="/assets/js/showcase.js?v=7"></script>
 <script src="/assets/js/showcase2.js?v=9"></script>
 <script src="/assets/js/showcase3.js?v=18"></script>
 <script src="/assets/js/case.js?v=7"></script>
-<script src="/assets/js/extras.js?v=24d"></script>
-<script src="/assets/js/agents.js?v=4"></script>
+<script src="/assets/js/extras.js?v=25"></script>
+<script src="/assets/js/agents.js?v=5"></script>
 </body>
 </html>

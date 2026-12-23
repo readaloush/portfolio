@@ -6,13 +6,8 @@
   let master = null;
   let space = null;
 
-  let enabled = (() => {
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved !== null) return saved === '1';
-    } catch {  }
-    return !reduced;
-  })();
+  // interface sounds are off: the switch was taken out of the bar
+  let enabled = false;
 
   const MASTER_VOLUME = 0.2;
 

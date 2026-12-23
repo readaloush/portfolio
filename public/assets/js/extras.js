@@ -172,7 +172,7 @@
 
 (() => {
   const KEY = 'rp_mode';
-  const MODES = ['modern', 'index', 'keys', 'press', 'shell'];
+  const MODES = ['modern', 'shell'];
   const LABEL = { modern: 'Modern', index: 'Index', keys: 'Keys', press: 'Press', shell: 'Terminal' };
   const ICON = {
     modern: '<path d="M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 21h8M12 17v4"/>',
@@ -419,9 +419,7 @@
       return `<a href="#${k}" data-index-for="${k}"><b>00</b>` +
              `<em>${title}</em><i>${SECTION_NOTES[k]}</i></a>`;
     }).join('');
-    index.innerHTML = '<p class="press-index-label">In this issue</p>' + rows +
-      '<a href="#arcade" data-arcade><b>00</b><em>Arcade</em>' +
-      '<i>snake, tetris, breakout, while you decide.</i></a>';
+    index.innerHTML = '<p class="press-index-label">In this issue</p>' + rows;
     index.addEventListener('click', (e) => {
       const a = e.target.closest('[data-arcade]');
       if (!a) return;
@@ -505,7 +503,7 @@
       else if (!document.getElementById('shellScript')) {
         const sc = document.createElement('script');
         sc.id = 'shellScript';
-        sc.src = '/assets/js/terminal.js?v=3';
+        sc.src = '/assets/js/terminal.js?v=4';
         sc.addEventListener('load', () => {
           if (document.documentElement.dataset.mode === 'shell') window.TERMINAL?.mount();
         });
@@ -611,14 +609,16 @@
   if (document.getElementById('cmdkScript')) return;
   const s = document.createElement('script');
   s.id = 'cmdkScript';
-  s.src = '/assets/js/palette.js?v=5';
+  s.src = '/assets/js/palette.js?v=6';
   s.defer = true;
   document.head.appendChild(s);
 })();
 
 (() => {
   let asked = false;
-  window.openArcade = (name) => {
+  // the arcade is switched off; kept here in case it comes back
+  window.openArcade = () => {};
+  const openArcadeOff = (name) => {
     if (window.ARCADE) { window.ARCADE.show(name); return; }
     if (asked) return;
     asked = true;

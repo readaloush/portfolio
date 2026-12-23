@@ -1868,3 +1868,28 @@ html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) 
 
 /* anything that opens a case page shows the hand cursor, text inside included */
 [data-case], [data-case] * { cursor: pointer; }
+
+
+/* fewer controls: no announcement bell, sound or graphics switch in the bar */
+#bellBtn, #soundBtn, #perfTab { display: none !important; }
+
+
+/* Selected work on the front page */
+.featured { margin-top: clamp(48px, 7vw, 88px); }
+.featured-title { font-size: clamp(1.6rem, 2.6vw, 2.2rem) !important; margin: 0 0 20px; }
+.featured-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.fw-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface, transparent); }
+.fw-shot { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #111; }
+.fw-shot img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.fw-card:hover .fw-shot img { transform: scale(1.03); }
+.fw-body { padding: 16px 18px 18px; display: grid; gap: 8px; }
+.fw-body h3 { font-size: 21px !important; margin: 0; }
+.fw-body h3 a { color: var(--text); text-decoration: none; }
+.fw-body h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.fw-what { margin: 0; font-size: 15px; line-height: 1.5; color: color-mix(in srgb, var(--text) 72%, transparent); }
+.fw-pubs { margin: 2px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.fw-pubs span { font-size: 12.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--text); }
+.fw-links { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 16px; }
+.fw-links a { font-size: 15px; font-weight: 600; color: var(--accent-ink, var(--accent)); text-decoration: none; }
+.fw-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) { .featured-grid { grid-template-columns: 1fr; } }

@@ -681,6 +681,36 @@
       )
       .join('');
 
+    // three projects on the front page, so the work is one glance away
+    const fw = $('#featuredWork');
+    if (fw) {
+      const want = (c.featured && c.featured.length ? c.featured : ['Basira', 'Sadr', 'Bahth']);
+      const list = c.projects || [];
+      const picks = want
+        .map((w) => list.findIndex((p) => String(p.title || '').toLowerCase().startsWith(String(w).toLowerCase())))
+        .filter((i) => i > -1);
+      const short = (t) => String(t || '').split(':')[0].trim();
+      const what = (t) => { const i = String(t || '').indexOf(':'); return i > -1 ? String(t).slice(i + 1).trim() : ''; };
+      const pubs = (p) => (p.tags || []).filter((x) => /^(IJANSER|ICFAR|ICCAR)/.test(x));
+      fw.innerHTML = picks.length ? `<h2 class="featured-title" id="featuredTitle">Selected work</h2>
+        <div class="featured-grid">${picks.map((i) => {
+          const p = list[i];
+          return `<article class="fw-card">
+            ${p.image ? `<a class="fw-shot" href="#projects" data-case="projects:${i}" tabindex="-1" aria-hidden="true"><img src="${esc(p.image)}" alt="" loading="lazy"></a>` : ''}
+            <div class="fw-body">
+              <h3><a href="#projects" data-case="projects:${i}">${esc(short(p.title))}</a></h3>
+              <p class="fw-what">${esc(what(p.title))}</p>
+              ${pubs(p).length ? `<p class="fw-pubs">${pubs(p).map((x) => `<span>${esc(x)}</span>`).join('')}</p>` : ''}
+              <p class="fw-links">
+                ${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">Live demo</a>` : ''}
+                ${p.repo ? `<a href="${esc(p.repo)}" target="_blank" rel="noopener">Code</a>` : ''}
+                ${p.report ? `<a href="${esc(p.report)}" target="_blank" rel="noopener">Article</a>` : ''}
+              </p>
+            </div>
+          </article>`;
+        }).join('')}</div>` : '';
+    }
+
     $('#newsKicker').textContent = s.newsKicker || '';
     $('#newsTitle').textContent = s.newsTitle || 'Announcements';
     renderNews(c.announcements);

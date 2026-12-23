@@ -71,7 +71,7 @@
         <span class="ix-c tl" aria-hidden="true"><i class="ix-square"></i></span>
         <nav class="ix-c tr" aria-label="Contact">${socials.map((s) =>
           `<a href="${esc(s.url)}"${/^https?:/.test(s.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(s.label)}</a>`).join('<span aria-hidden="true"> | </span>')}</nav>
-        <span class="ix-c bl">37.8746° N, 32.4932° E · ${esc(p.location || 'Konya, Türkiye')}</span>
+        <span class="ix-c bl">${esc(p.location || '')}</span>
         <time class="ix-c br" id="ixTime"></time>
       </aside>`;
     document.body.appendChild(root);
@@ -179,7 +179,7 @@
     if (!el) return;
     const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Istanbul', hour: 'numeric', minute: '2-digit', hour12: true }).formatToParts(new Date());
     const g = (t) => parts.find((x) => x.type === t)?.value || '';
-    el.innerHTML = `${g('hour')}<span class="ix-blink">:</span>${g('minute')} ${g('dayPeriod')} · Konya`;
+    el.innerHTML = `${g('hour')}<span class="ix-blink">:</span>${g('minute')} ${g('dayPeriod')}`;
     el.setAttribute('datetime', new Date().toISOString());
     clearTimeout(clockT);
     clockT = setTimeout(tick, 60000 - (Date.now() % 60000) + 50);

@@ -520,7 +520,7 @@
       else if (!document.getElementById('indexScript')) {
         const sc = document.createElement('script');
         sc.id = 'indexScript';
-        sc.src = '/assets/js/index-mode.js?v=3';
+        sc.src = '/assets/js/index-mode.js?v=4';
         sc.addEventListener('load', () => {
           if (document.documentElement.dataset.mode === 'index') window.INDEXMODE?.mount();
         });

@@ -1,18 +1,15 @@
 {
-  "savedAt": "2026-12-23T19:12:19.392Z",
+  "savedAt": "2026-12-23T19:19:43.094Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
       "shortName": "Read Aloush",
-      "title": "AI & Robotics Engineer",
+      "title": "AI & Embedded Systems Engineer",
       "roles": [
-        "AI & Robotics Engineer",
-        "Computer Vision Specialist",
-        "Embedded AI Developer",
-        "Autonomous Systems Builder"
+        "I build AI that runs on real hardware."
       ],
       "tagline": "Computer Vision · Embedded AI · Autonomous Systems",
-      "summary": "AI & Robotics Engineer and Computer Engineering Master's student with proven experience in computer vision, embedded AI, and autonomous systems. Demonstrated success in deploying high-accuracy deep learning models (>97%) on edge devices such as the Raspberry Pi, and engineering TÜBİTAK-funded autonomous drone projects. Adept at bridging the gap between advanced software architectures (ROS2, TensorFlow, PyTorch) and industrial automation systems.",
+      "summary": "Embedded software and AI engineer at İmax Elektronik, and a Computer Engineering master's student at Selçuk University. I build computer vision and deep learning systems that run on small devices and in the browser, from STM32 firmware to medical imaging models published in IJANSER.",
       "photo": "/assets/uploads/whatsapp-image-2026-09-01-at-16-05-36-b512cf07.jpg",
       "location": "Konya, Türkiye",
       "email": "dev@readaloush.com",
@@ -20,7 +17,7 @@
       "availability": "Open to AI / Robotics roles",
       "cvUrl": "/assets/uploads/read-alallos-cv-ai-14faf115.pdf",
       "calendarUrl": "https://calendar.app.google/oGEBijhJ1Nf4xxVb8",
-      "calendarNote": "Pick a slot that works for you — the calendar shows my real availability, no forms, no waiting for a reply.",
+      "calendarNote": "Pick a slot that works for you, the calendar shows my real availability, no forms, no waiting for a reply.",
       "showAvailability": false,
       "about": "I build AI that runs where it is used: on a Raspberry Pi beside a conveyor, in the firmware of a smoke detector, or right in your browser.\n\nI'm an embedded software engineer at İmax Elektronik in Konya, working on the firmware, PCB and mobile app of a smoke detector. Alongside the job I'm doing a master's in Computer Engineering at Selçuk University, with a thesis on speech recognition for Gulf Arabic.\n\nMy projects lean toward medical imaging and the Arabic language: brain tumor MRI analysis, chest X-ray diagnosis, photo search and legal question answering in Arabic. Two of them were presented as papers at ICCAR 2026. I like models small enough to run on the device itself.",
       "aboutFacts": [
@@ -147,7 +144,7 @@
       {
         "id": "a-2026-09-02",
         "title": "Computer Programming programme has started",
-        "body": "I have begun the Computer Programming programme at Istanbul University. The focus is on software development and embedded systems — the same thread as the IoT gateways and the automated sorting line, but with core programming principles taken seriously.",
+        "body": "I have begun the Computer Programming programme at Istanbul University. The focus is on software development and embedded systems, the same thread as the IoT gateways and the automated sorting line, but with core programming principles taken seriously.",
         "date": "2026-09-02",
         "tag": "Milestone",
         "link": "",
@@ -159,7 +156,7 @@
       {
         "id": "a-2026-09-01",
         "title": "Master's programme has started",
-        "body": "I have begun the Computer Engineering master's programme at Selçuk University. The research direction is edge inference for autonomous systems — the same thread as the drone and the sorting line, but with the compute budget taken seriously.",
+        "body": "I have begun the Computer Engineering master's programme at Selçuk University. The research direction is edge inference for autonomous systems, the same thread as the drone and the sorting line, but with the compute budget taken seriously.",
         "date": "2026-08-10",
         "tag": "Milestone",
         "link": "",
@@ -171,7 +168,7 @@
       {
         "id": "a-2026-09-02-2",
         "title": "Mechatronics Engineering programme completed",
-        "body": "I have graduated from the Mechatronics Engineering programme. The focus was on the integration of mechanics, electronics, and software — the same thread as the automated sorting line and the multi-channel IoT gateways, but culminating in a formal engineering foundation.",
+        "body": "I have graduated from the Mechatronics Engineering programme. The focus was on the integration of mechanics, electronics, and software, the same thread as the automated sorting line and the multi-channel IoT gateways, but culminating in a formal engineering foundation.",
         "date": "2026-05-22",
         "tag": "",
         "link": "",
@@ -298,7 +295,7 @@
             "level": 80
           },
           {
-            "name": "PLC — Siemens TIA Portal",
+            "name": "PLC, Siemens TIA Portal",
             "level": 70
           },
           {
@@ -450,7 +447,7 @@
         "role": "Lead developer",
         "status": "Completed",
         "duration": "4 months",
-        "problem": "Sorting mixed recyclable waste by hand is slow and inconsistent. The goal was a system that recognises each item on a moving conveyor and tells the line where it belongs — on low-cost hardware that can sit right next to the belt.",
+        "problem": "Sorting mixed recyclable waste by hand is slow and inconsistent. The goal was a system that recognises each item on a moving conveyor and tells the line where it belongs, on low-cost hardware that can sit right next to the belt.",
         "approach": "I trained custom CNN models on a dataset of more than 12,000 images covering five waste categories, then optimised them to run on a Raspberry Pi. A ROS2 bridge streams each prediction to the conveyor control units in real time, so the camera and the machine work as one system.",
         "challenges": [
           {
@@ -573,7 +570,7 @@
           "Applied machine learning algorithms to parse telemetry data and predict local environmental pollution patterns.",
           "Awarded research funding as principal developer under the TÜBİTAK 2209-A Undergraduate Research Project program."
         ],
-        "summary": "A foldable-wing autonomous UAV carrying a multi-sensor payload to track air quality — funded by TÜBİTAK 2209-A.",
+        "summary": "A foldable-wing autonomous UAV carrying a multi-sensor payload to track air quality, funded by TÜBİTAK 2209-A.",
         "role": "Principal developer",
         "status": "Funded · TÜBİTAK 2209-A",
         "duration": "6 months",
@@ -805,7 +802,7 @@
       "contactKicker": "Book a slot, not a contact form"
     },
     "meta": {
-      "siteTitle": " Read Aloush — AI & Robotics Engineer",
+      "siteTitle": "Read Aloush | AI & Embedded Systems Engineer",
       "metaDescription": "Portfolio of Read Aloush, AI & Robotics Engineer specialising in computer vision, embedded AI and autonomous systems.",
       "footerNote": "Designed, coded and signed by Read Aloush.",
       "accent": "#00e5ff",
@@ -981,7 +978,11 @@
         "Third paper presented at ICFAR 2026": "Üçüncü bildiri ICFAR 2026'da sunuldu",
         "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "Arapça, Türkçe veya İngilizce yazılan metinle fotoğraf arama üzerine hazırladığımız bildiri (Bahth), Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte, 17-18 Aralık 2026'da Konya'da düzenlenen 9. Uluslararası Akademik Araştırmalarda Sınırlar Konferansı'nda (ICFAR 2026) sözlü olarak sunuldu.",
         "Certificate: Bahth paper": "Sertifika: Bahth bildirisi",
-        "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: Metinle Görsel Arama Bildirisi"
+        "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: Metinle Görsel Arama Bildirisi",
+        "I build AI that runs on real hardware.": "Gerçek donanımda çalışan yapay zekâ geliştiriyorum.",
+        "Embedded software and AI engineer at İmax Elektronik, and a Computer Engineering master's student at Selçuk University. I build computer vision and deep learning systems that run on small devices and in the browser, from STM32 firmware to medical imaging models published in IJANSER.": "İmax Elektronik'te gömülü yazılım ve yapay zekâ mühendisiyim, Selçuk Üniversitesi'nde Bilgisayar Mühendisliği yüksek lisans öğrencisiyim. STM32 yazılımından IJANSER'de yayımlanan tıbbi görüntü modellerine kadar, küçük cihazlarda ve tarayıcıda çalışan bilgisayarlı görü ve derin öğrenme sistemleri geliştiriyorum.",
+        "Read Aloush | AI & Embedded Systems Engineer": "Read Aloush | Yapay Zekâ ve Gömülü Sistemler Mühendisi",
+        "AI & Embedded Systems Engineer": "Yapay Zekâ ve Gömülü Sistemler Mühendisi"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1123,7 +1124,11 @@
         "Third paper presented at ICFAR 2026": "تقديم الورقة الثالثة في مؤتمر ICFAR 2026",
         "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "قُدِّمت ورقتنا حول البحث عن الصور بنص مكتوب بالعربية أو التركية أو الإنجليزية (بحث)، بالاشتراك مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك، عرضًا شفهيًا في المؤتمر الدولي التاسع لآفاق البحث الأكاديمي (ICFAR 2026) الذي عُقد في قونيا يومي 17 و18 ديسمبر 2026.",
         "Certificate: Bahth paper": "الشهادة: ورقة بحث",
-        "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: ورقة البحث عن الصور بالنص"
+        "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: ورقة البحث عن الصور بالنص",
+        "I build AI that runs on real hardware.": "أبني ذكاءً اصطناعيًا يعمل على عتاد حقيقي.",
+        "Embedded software and AI engineer at İmax Elektronik, and a Computer Engineering master's student at Selçuk University. I build computer vision and deep learning systems that run on small devices and in the browser, from STM32 firmware to medical imaging models published in IJANSER.": "مهندس برمجيات مدمجة وذكاء اصطناعي في شركة İmax Elektronik، وطالب ماجستير في هندسة الحاسوب بجامعة سلجوق. أبني أنظمة رؤية حاسوبية وتعلّم عميق تعمل على الأجهزة الصغيرة وداخل المتصفح، من برمجيات STM32 إلى نماذج التصوير الطبي المنشورة في مجلة IJANSER.",
+        "Read Aloush | AI & Embedded Systems Engineer": "Read Aloush | مهندس الذكاء الاصطناعي والأنظمة المدمجة",
+        "AI & Embedded Systems Engineer": "مهندس الذكاء الاصطناعي والأنظمة المدمجة"
       }
     }
   }

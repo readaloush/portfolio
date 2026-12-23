@@ -371,7 +371,7 @@
       try { history.pushState({ view: wanted }, '', urlFor(wanted)); } catch {  }
     }
     const base = document.documentElement.dataset.baseTitle || BASE_TITLE;
-    document.title = wanted ? `${viewName(wanted)} — ${base}` : base;
+    document.title = wanted ? `${viewName(wanted)} | ${base}` : base;
     scrollTo(0, 0);
 
     if (document.documentElement.dataset.mode === 'paper') flip(false);
@@ -406,7 +406,7 @@
     head.className = 'press-head';
     head.innerHTML =
       `<span>VOL. I</span><span>NO. 1</span><span>${month} ${now.getFullYear()}</span>` +
-      '<span class="press-title">READ ALOUSH — AN ENGINEERING QUARTERLY</span>';
+      '<span class="press-title">READ ALOUSH: AN ENGINEERING QUARTERLY</span>';
     document.body.insertBefore(head, document.body.firstChild);
 
     const index = document.createElement('nav');

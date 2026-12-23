@@ -13,7 +13,7 @@
     notice = document.createElement('div');
     notice.id = 'wakeNotice';
     notice.innerHTML =
-      '<span class="wake-dot"></span>Waking the server up — this takes a moment on the free plan.';
+      '<span class="wake-dot"></span>Waking the server up, this takes a moment on the free plan.';
     Object.assign(notice.style, {
       position: 'fixed', left: '50%', bottom: '28px', transform: 'translateX(-50%)',
       zIndex: '1000000', padding: '11px 20px', borderRadius: '999px',

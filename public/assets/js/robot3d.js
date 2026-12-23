@@ -1,5 +1,5 @@
 /* ==================================================================
-   THE ROBOT — a real one, in three dimensions, that builds the page
+   THE ROBOT, a real one, in three dimensions, that builds the page
    ------------------------------------------------------------------
    The heavy half of neural mode.
 
@@ -10,7 +10,7 @@
 
    Act two: it greets you, then stands to the right of the page and
    works. As you scroll it builds the scene for whatever you are
-   reading — pieces fly out of its chest and assemble in front of it:
+   reading, pieces fly out of its chest and assemble in front of it:
    a conveyor with a sorting arm for the internships, a drone with
    four turning rotors for the TÜBİTAK project, a scanned brain for
    the degrees. It walks, it turns, it points at what it made.
@@ -229,13 +229,13 @@
   }
 
   /* ==================================================================
-     THE FIGURE — a real model, not something assembled out of spheres
+     THE FIGURE, a real model, not something assembled out of spheres
 
      Everything before this was primitives glued together in code, and
      that approach has a ceiling: a sculpted, rigged, animated model is
      simply a different kind of object. This one is Quaternius's robot,
      released CC0 and shipped with three.js, carrying fourteen baked
-     animations — idle, walking, running, jumping, waving, yes, no,
+     animations, idle, walking, running, jumping, waving, yes, no,
      thumbs up. It moves like something that was animated, because it
      was, by an animator.
 
@@ -847,7 +847,7 @@
         ]);
         boot(gltf);
       } catch (err) {
-        // A blocked CDN, a slow network, a browser without WebGL — any
+        // A blocked CDN, a slow network, a browser without WebGL, any
         // of them costs the visitor an effect, never the site.
         API.started = false;
         fallback();
@@ -942,7 +942,7 @@
            Grey   #5f5e55   saturation 0.05   lightness 0.35
            Black  #0b0b0b
 
-       — and "Main", the body, sits at lightness 0.31, just under the
+      , and "Main", the body, sits at lightness 0.31, just under the
        0.34 threshold that was meant to catch it. So the whole body
        fell through to the branch for small lit details and was painted
        in the site's red. That is why it came out salmon.
@@ -1170,7 +1170,7 @@
       /* There used to be an `if (document.hidden) return` here, to save
          power in a background tab. It had to go. Browsers already stop
          calling requestAnimationFrame in a genuinely hidden tab, so the
-         check bought nothing — but in any context where the frame clock
+         check bought nothing, but in any context where the frame clock
          keeps running while document.hidden reports true (embedded
          views, some automation, some window managers) it froze the
          whole scene: black canvas, read-out stuck on epoch 000, no
@@ -1428,8 +1428,8 @@
     if (reduced) setTimeout(finish, 600);
 
     /* Last line of defence. If the scene has not advanced past training
-       within twenty seconds — for any reason at all, including ones not
-       thought of here — step aside and give the visitor the site. An
+       within twenty seconds, for any reason at all, including ones not
+       thought of here, step aside and give the visitor the site. An
        effect that fails should cost an effect, never the page. */
     setTimeout(() => {
       if (phase === 'train' || phase === 'build') {

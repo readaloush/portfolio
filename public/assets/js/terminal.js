@@ -28,7 +28,7 @@
       </form>
     </div>
     <aside class="sh-help" aria-label="Commands you can try">
-      <p class="sh-help-title">Try a command — click it or type it</p>
+      <p class="sh-help-title">Try a command, click it or type it</p>
       <div class="sh-chips" id="shChips"></div>
       <p class="sh-help-foot">Tab completes · ↑ ↓ history · <b>exit</b> goes back to the site</p>
     </aside>`;
@@ -98,7 +98,7 @@
   };
 
   const JOBS = [
-    { pid: 101, cmd: 'signature.js', note: 'draws the mark', kill: () => 'signature.js: cannot kill — it is the whole point' },
+    { pid: 101, cmd: 'signature.js', note: 'draws the mark', kill: () => 'signature.js: cannot kill, it is the whole point' },
     { pid: 102, cmd: 'sound.js', note: 'synthesised interface audio',
       kill: () => {
         if (window.SFX && window.SFX.enabled === false) return 'sound.js: already stopped';
@@ -195,7 +195,7 @@
     }
     if (f === 'experience.log') {
       (c.experience || []).forEach((x) => {
-        say(`[${x.period}] ${x.role} — ${x.company}`);
+        say(`[${x.period}] ${x.role}, ${x.company}`);
         (x.bullets || []).forEach((b) => wrap('    ' + b));
         blank();
       });
@@ -220,7 +220,7 @@
       say('END:VCARD');
       return;
     }
-    if (f === 'cv.pdf') return say('cat: cv.pdf: binary file — try `cv` to open it', 'sh-err');
+    if (f === 'cv.pdf') return say('cat: cv.pdf: binary file, try `cv` to open it', 'sh-err');
 
     const name = f.replace(/^projects\//, '').replace(/^~\/projects\//, '');
     const pr = projectBySlug(name);
@@ -267,7 +267,7 @@
 
   define('whoami', 'who is this', () => {
     const p = content.profile || {};
-    say(`${p.name} — ${p.title}`);
+    say(`${p.name}, ${p.title}`);
     say(`${p.location} · ${p.availability || ''}`);
   });
 
@@ -356,7 +356,7 @@
     const g = (args[0] || 'snake').toLowerCase();
     if (!['snake', 'tetris', 'breakout'].includes(g)) return say(`play: no game called ${g}`, 'sh-err');
     window.openArcade?.(g);
-    say('starting ' + g + ' — esc to come back');
+    say('starting ' + g + ', esc to come back');
   });
   define('mode', 'switch presentation', (args) => {
     const m = { modern: 'modern', 
@@ -375,7 +375,7 @@
   });
   define('echo', 'say it back', (args) => say(args.join(' ')));
   define('date', 'today', () => say(new Date().toString()));
-  define('uname', 'the system', () => say('portfolio-sh 1.0 (read@aloush) — no dependencies, no build step'));
+  define('uname', 'the system', () => say('portfolio-sh 1.0 (read@aloush), no dependencies, no build step'));
   define('sudo', 'no', (args) => {
     say(`read is not in the sudoers file. This incident will be reported.`, 'sh-err');
     if (args.length) say('(it was not reported.)', 'sh-dim');
@@ -401,7 +401,7 @@
     const [name, ...args] = trimmed.split(/\s+/);
     const cmd = CMD[name];
     if (!cmd) {
-      say(`${name}: command not found — try \`help\``, 'sh-err');
+      say(`${name}: command not found, try \`help\``, 'sh-err');
       return;
     }
     await load();
@@ -471,7 +471,7 @@
     await load();
     const p = content.profile || {};
     out.innerHTML = '';
-    await type('portfolio-sh 1.0 — no dependencies, no build step', 9);
+    await type('portfolio-sh 1.0, no dependencies, no build step', 9);
     await type(`last login: ${new Date().toDateString()} on ttys001`, 9);
     blank();
     await type(`${p.name || ''} · ${p.title || ''}`, 14);

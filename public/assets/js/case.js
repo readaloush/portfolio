@@ -171,8 +171,8 @@
       else if (push && replace) history.replaceState({ case: openKey }, '', url);
     } catch {  }
     const t = shape(kind, list[i]).title;
-    const base = document.documentElement.dataset.baseTitle || document.title.replace(/^.* — /, '');
-    document.title = `${t} — ${base}`;
+    const base = document.documentElement.dataset.baseTitle || document.title.replace(/^.*, /, '');
+    document.title = `${t}, ${base}`;
     $('.case-title', root)?.focus?.();
     root.focus({ preventScroll: true });
     document.dispatchEvent(new CustomEvent('case:open', { detail: { kind, i } }));

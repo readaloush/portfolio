@@ -25,7 +25,7 @@
   function commands() {
     const list = [
       { g: 'go', label: ':top', hint: 'back to the top', keys: 'home basa yukari start', run: () => goTo('#top') },
-      { g: 'go', label: ':news', hint: 'announcements — what is new', keys: 'duyuru duyurular haber news guncel', run: () => goTo('#news') },
+      { g: 'go', label: ':news', hint: 'announcements, what is new', keys: 'duyuru duyurular haber news guncel', run: () => goTo('#news') },
       { g: 'go', label: ':about', hint: 'who is behind the signature', keys: 'hakkimda kim about', run: () => goTo('#about') },
       { g: 'go', label: ':skills', hint: 'languages, frameworks, hardware', keys: 'yetenekler beceri skills', run: () => goTo('#skills') },
       { g: 'go', label: ':experience', hint: 'internships and roles', keys: 'deneyim is tecrube staj work', run: () => goTo('#experience') },
@@ -37,7 +37,7 @@
 
       { g: 'mode', label: ':modern', hint: 'the site as built', keys: 'modern normal varsayilan', run: () => mode('modern') },
       { g: 'mode', label: ':press', hint: 'the site as a printed quarterly', keys: 'dergi gazete press editorial matbaa', run: () => mode('press') },
-      { g: 'mode', label: ':terminal', hint: 'the site as a shell — ls, cat, git log', keys: 'terminal shell konsol komut satiri', run: () => mode('shell') },
+      { g: 'mode', label: ':terminal', hint: 'the site as a shell, ls, cat, git log', keys: 'terminal shell konsol komut satiri', run: () => mode('shell') },
 
       { g: 'set', label: ':theme', hint: 'flip the light switch', keys: 'tema isik dark light koyu acik', run: () => press('#themeSwitch') },
       { g: 'set', label: ':sound', hint: 'sound on or off', keys: 'ses sessiz mute audio', run: () => press('#soundBtn') },

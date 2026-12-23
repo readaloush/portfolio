@@ -211,14 +211,14 @@
     if (typeof base !== 'string' || !nrm(base)) return '';
     const o = originOf(base);
     const cut = (x) => (x.length > 140 ? x.slice(0, 140) + '…' : x);
-    if (L() === 'en') return o && o !== 'en' ? `<small class="src-hint warn">Written in ${esc(LANG_NAMES[o])} — type the English here and the ${esc(LANG_NAMES[o])} stays as its translation</small>` : '';
-    if (o === L()) return `<small class="src-hint warn">No English yet — the site shows this text in every language until you add it</small>`;
+    if (L() === 'en') return o && o !== 'en' ? `<small class="src-hint warn">Written in ${esc(LANG_NAMES[o])}, type the English here and the ${esc(LANG_NAMES[o])} stays as its translation</small>` : '';
+    if (o === L()) return `<small class="src-hint warn">No English yet, the site shows this text in every language until you add it</small>`;
     return `<small class="src-hint"><b>EN</b> ${esc(cut(nrm(base)))}</small>`;
   }
   const phFor = (path, ph) => {
     if (L() === 'en' || !isTr(path)) return ph;
     const base = nrm(get(path));
-    return base ? `Not translated — the English is shown: ${base}` : ph;
+    return base ? `Not translated, the English is shown: ${base}` : ph;
   };
 
   const text = (label, path, ph = '') =>
@@ -269,8 +269,8 @@
   const caseFields = (base, kind) => {
     const ch = get(`${base}.challenges`) || [];
     return `<details class="case-fields"${get(`${base}.problem`) || ch.length ? ' open' : ''}>
-      <summary>Detail page — opens when the ${kind} is clicked</summary>
-      ${text('Slug — the address (optional)', `${base}.slug`, kind === 'project' ? 'waste-sorting  →  /projects/waste-sorting' : 'imax  →  /experience/imax')}
+      <summary>Detail page, opens when the ${kind} is clicked</summary>
+      ${text('Slug, the address (optional)', `${base}.slug`, kind === 'project' ? 'waste-sorting  →  /projects/waste-sorting' : 'imax  →  /experience/imax')}
       ${text('One-line summary', `${base}.summary`, 'What it is, in one sentence')}
       <div class="grid two">
         ${text('Status', `${base}.status`, 'Shipped · Ongoing · Research')}
@@ -289,7 +289,7 @@
         </div>`).join('')}</div>
       ${addBtn(`${base}.challenges`, 'Add challenge', 'challenge')}
       ${lines('Results (one per line)', `${base}.results`)}
-      ${area('Reflection — what I would do differently', `${base}.reflection`, 3)}
+      ${area('Reflection, what I would do differently', `${base}.reflection`, 3)}
     </details>`;
   };
 
@@ -322,7 +322,7 @@
 
   const attachments = (arrPath) => {
     const arr = get(arrPath) || [];
-    return `<label>Attachments — reports, spreadsheets, slides, links</label>
+    return `<label>Attachments, reports, spreadsheets, slides, links</label>
       <div class="lines">
         ${arr.map((f, i) => `<div class="attach-row">
           <input type="text" data-path="${arrPath}.${i}.label" value="${esc(f.label || '')}" placeholder="What it is called">
@@ -337,11 +337,11 @@
 
   const advisors = (arrPath) => {
     const arr = get(arrPath) || [];
-    return `<label>Advisor — who supervised this project (optional)</label>
+    return `<label>Advisor, who supervised this project (optional)</label>
       <div class="lines">
         ${arr.map((a, i) => `<div class="attach-row advisor-row">
           <input type="text" data-path="${arrPath}.${i}.name" value="${esc(shown(`${arrPath}.${i}.name`) ?? '')}" placeholder="${esc(phFor(`${arrPath}.${i}.name`, 'Prof. Dr. Ali Yaşar'))}"${dirAttr(`${arrPath}.${i}.name`)}>
-          <input type="text" data-path="${arrPath}.${i}.url" value="${esc(a.url || '')}" placeholder="Link opened when the name is clicked — https://…">
+          <input type="text" data-path="${arrPath}.${i}.url" value="${esc(a.url || '')}" placeholder="Link opened when the name is clicked, https://…">
           ${a.url ? `<a class="btn ghost tiny" href="${esc(a.url)}" target="_blank" rel="noopener">Open</a>` : ''}
           <button class="icon-btn del" data-del="${arrPath}" data-i="${i}" title="Delete">✕</button>
         </div>`).join('')}
@@ -377,7 +377,7 @@
     certificates: () => `
       <section class="panel">
         <h2>Certificates</h2>
-        <p class="desc">Shown as a wheel you turn. Just add the picture of the certificate — that is all it needs. Every certificate gets a "View" button that opens the picture full size (or the verify link / PDF if you add one). The text fields are optional.</p>
+        <p class="desc">Shown as a wheel you turn. Just add the picture of the certificate, that is all it needs. Every certificate gets a "View" button that opens the picture full size (or the verify link / PDF if you add one). The text fields are optional.</p>
         ${(state.certificates || [])
           .map(
             (c, i) => `<div class="item">
@@ -440,7 +440,7 @@
           The link must contain <code>/appointments/schedules/</code>. A <code>?cid=</code> link is a
           "subscribe to my calendar" link and will not work.<br><br>
           <b>Option missing?</b> It is hidden on school and work accounts. Switch to your personal
-          Gmail account, or just use <b>Calendly</b> or <b>Cal.com</b> — both are free and both work here.
+          Gmail account, or just use <b>Calendly</b> or <b>Cal.com</b>, both are free and both work here.
         </div>
         <div class="grid" style="margin-top:14px">
           ${text('Booking page URL', 'profile.calendarUrl', 'https://calendar.google.com/calendar/appointments/schedules/… or https://calendly.com/…')}
@@ -513,7 +513,7 @@
     socials: () => `
       <section class="panel">
         <h2>Social links</h2>
-        <p class="desc">Instagram, Facebook, TikTok, LinkedIn, GitHub, X, YouTube, email — paste your real URLs here.</p>
+        <p class="desc">Instagram, Facebook, TikTok, LinkedIn, GitHub, X, YouTube, email, paste your real URLs here.</p>
         ${(state.socials || [])
           .map(
             (s, i) => `<div class="item">
@@ -581,7 +581,7 @@
       <section class="panel">
         <h2>Experience</h2>
         <p class="desc">Shown as a timeline that slides sideways as the visitor scrolls, oldest on the left. Newest first here.</p>
-        ${image('Picture at the start of the timeline (optional — your profile photo is used otherwise)', 'sections.experienceImage')}
+        ${image('Picture at the start of the timeline (optional, your profile photo is used otherwise)', 'sections.experienceImage')}
         ${(state.experience || [])
           .map(
             (x, i) => `<div class="item">
@@ -618,10 +618,10 @@
               ${advisors(`projects.${i}.advisors`)}
               ${csv('Tags (comma separated)', `projects.${i}.tags`)}
               <div class="grid two">
-                ${text('Code — GitHub repository', `projects.${i}.repo`, 'https://github.com/readaloush/...')}
+                ${text('Code, GitHub repository', `projects.${i}.repo`, 'https://github.com/readaloush/...')}
                 ${text('Demo or write-up (optional)', `projects.${i}.link`, 'https://...')}
               </div>
-              ${file('Report — PDF', `projects.${i}.report`)}
+              ${file('Report, PDF', `projects.${i}.report`)}
               ${lines('Bullet points', `projects.${i}.bullets`)}
               ${caseFields(`projects.${i}`, 'project')}
             </div>`
@@ -643,7 +643,7 @@
                 ${text('Period', `education.${i}.period`)}
               </div>
               ${area('Note', `education.${i}.note`, 3)}
-              ${image('Picture — a logo or photo (optional, shown on the card in the glass lens)', `education.${i}.image`)}
+              ${image('Picture, a logo or photo (optional, shown on the card in the glass lens)', `education.${i}.image`)}
             </div>`
           )
           .join('')}
@@ -655,22 +655,22 @@
         <h2>Section titles</h2>
         <p class="desc">Rename any heading on the site.</p>
         <div class="grid two">
-          ${text('Announcements — small line', 'sections.newsKicker')}
-          ${text('Announcements — title', 'sections.newsTitle')}
-          ${text('About — small line', 'sections.aboutKicker')}
-          ${text('About — title', 'sections.aboutTitle')}
-          ${text('Skills — small line', 'sections.skillsKicker')}
-          ${text('Skills — title', 'sections.skillsTitle')}
-          ${text('Experience — small line', 'sections.experienceKicker')}
-          ${text('Experience — title', 'sections.experienceTitle')}
-          ${text('Projects — small line', 'sections.projectsKicker')}
-          ${text('Projects — title', 'sections.projectsTitle')}
-          ${text('Certificates — small line', 'sections.certificatesKicker')}
-          ${text('Certificates — title', 'sections.certificatesTitle')}
-          ${text('Education — small line', 'sections.educationKicker')}
-          ${text('Education — title', 'sections.educationTitle')}
-          ${text('Contact — small line', 'sections.contactKicker')}
-          ${text('Contact — title', 'sections.contactTitle')}
+          ${text('Announcements, small line', 'sections.newsKicker')}
+          ${text('Announcements, title', 'sections.newsTitle')}
+          ${text('About, small line', 'sections.aboutKicker')}
+          ${text('About, title', 'sections.aboutTitle')}
+          ${text('Skills, small line', 'sections.skillsKicker')}
+          ${text('Skills, title', 'sections.skillsTitle')}
+          ${text('Experience, small line', 'sections.experienceKicker')}
+          ${text('Experience, title', 'sections.experienceTitle')}
+          ${text('Projects, small line', 'sections.projectsKicker')}
+          ${text('Projects, title', 'sections.projectsTitle')}
+          ${text('Certificates, small line', 'sections.certificatesKicker')}
+          ${text('Certificates, title', 'sections.certificatesTitle')}
+          ${text('Education, small line', 'sections.educationKicker')}
+          ${text('Education, title', 'sections.educationTitle')}
+          ${text('Contact, small line', 'sections.contactKicker')}
+          ${text('Contact, title', 'sections.contactTitle')}
         </div>
       </section>`,
 
@@ -686,7 +686,7 @@
           ${area('Meta description', 'meta.metaDescription', 3)}
         </div>
         <div class="grid" style="margin-top:14px">
-          <label>Other spellings of your name — comma separated
+          <label>Other spellings of your name, comma separated
             <input type="text" data-path="meta.alternateNames" data-csv="1" value="${esc((get('meta.alternateNames') || []).join(', '))}" placeholder="Read ALALLOŞ, Read Alallos">
           </label>
           <p class="desc">Search engines and AI assistants (ChatGPT, Claude, Perplexity) use these to know that a thesis signed "Read ALALLOŞ" and this site are the same person. The site also publishes a plain summary for them at <a href="/llms.txt" target="_blank" rel="noopener">/llms.txt</a>.</p>
@@ -711,8 +711,8 @@
         (!trMissing || (!has(x) && needs(x.text))) && (!q || x.text.toLowerCase().includes(q) || String(mine[x.text] || seed[x.text] || '').toLowerCase().includes(q)));
       return `<section class="panel">
         <h2>Translations</h2>
-        <p class="desc">The site speaks English, Türkçe and العربية. Each line below is a piece of the site in English — your content first, then the menus and buttons — with its translation beside it.
-          A grey translation is the one the site came with — type over it to change it. An empty box means the English is shown.</p>
+        <p class="desc">The site speaks English, Türkçe and العربية. Each line below is a piece of the site in English, your content first, then the menus and buttons, with its translation beside it.
+          A grey translation is the one the site came with, type over it to change it. An empty box means the English is shown.</p>
         <div class="tr-bar">
           <div class="tr-langs" role="group" aria-label="Language">
             <button class="btn tiny ${L === 'tr' ? 'primary' : 'ghost'}" data-trlang="tr">Türkçe</button>
@@ -729,7 +729,7 @@
             return `<div class="tr-row${own || base || !needs(x.text) ? '' : ' missing'}">
               <div class="tr-src"><span>${esc(x.text)}</span><small>${esc(x.where)}</small></div>
               <textarea rows="${x.text.length > 120 ? 4 : x.text.length > 50 ? 2 : 1}" data-tr="${i}" dir="${L === 'ar' ? 'rtl' : 'ltr'}" lang="${L}"
-                placeholder="${esc(base || (needs(x.text) ? 'Not translated — the English is shown' : 'Same as English (a name) — type only if it should change'))}">${esc(own)}</textarea>
+                placeholder="${esc(base || (needs(x.text) ? 'Not translated, the English is shown' : 'Same as English (a name), type only if it should change'))}">${esc(own)}</textarea>
             </div>`;
           }).join('') || '<p class="desc">Nothing matches.</p>'}
         </div>

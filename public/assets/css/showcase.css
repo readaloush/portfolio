@@ -1795,3 +1795,34 @@ html[data-palette="forest"][data-theme="light"] #cursorGlow.on { opacity: 1; }
 /* Arabic needs more room between lines for its marks */
 html[lang="ar"] .about-copy p:first-child { line-height: 1.75; }
 html[lang="ar"] .about-copy p + p { line-height: 1.95; }
+
+
+/* Type: IBM Plex Sans for text and headings, IBM Plex Sans Arabic for Arabic.
+   Press, paper and shell views keep their own looks. */
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) {
+  --text-font: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --hand: 'IBM Plex Sans', system-ui, sans-serif;
+}
+html[lang="ar"]:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) {
+  --text-font: 'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif;
+  --hand: 'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif;
+}
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) body { font-size-adjust: none; }
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) :is(.hero-name, .section-title, h1, h2, h3,
+  .badge-name, .jt-title, .ss-head, .ww-label, .ww-front b,
+  .pj h3, .jt-detail h3, .press-index em, .card h3, .news-card h3, .modal-card h3):not(.ph-name) {
+  font-weight: 600 !important;
+  font-size-adjust: none !important;
+  letter-spacing: -0.015em !important;
+  font-style: normal !important;
+}
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .section-title { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-height: 1.1; }
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .press-index em { font-size: clamp(1.15rem, 1.8vw, 1.45rem); font-style: normal; }
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .hero-role {
+  font-style: normal !important; font-weight: 500; font-size: clamp(1.2rem, 1.9vw, 1.55rem);
+  letter-spacing: -0.01em !important; color: var(--text);
+}
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .hero-summary { line-height: 1.7; }
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .stats b { font-weight: 600; letter-spacing: -0.02em !important; }
+#typedRole.static + .caret, .caret[hidden] { display: none; }
+html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .ph-tagline { font-family: var(--text-font) !important; font-weight: 400; letter-spacing: .01em; }

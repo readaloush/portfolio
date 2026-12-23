@@ -101,13 +101,13 @@
         <p class="kb-chips kb-social">${(c.socials || []).map((s) => `<a href="${esc(s.url)}"${ext(s.url)}>${esc(s.label)}</a>`).join('')}</p>`;
       case 'cv': return `<p class="kb-k">CV</p>
         <h2 class="kb-h">Curriculum vitae</h2>
-        <p class="kb-p">${esc(p.name || '')} — ${esc(p.title || '')}</p>
+        <p class="kb-p">${esc(p.name || '')}, ${esc(p.title || '')}</p>
         ${p.cvUrl ? `<p class="kb-p"><a class="kb-btn" href="${esc(p.cvUrl)}" target="_blank" rel="noopener">Open the CV →</a></p>` : '<p class="kb-dim">Not uploaded yet.</p>'}`;
       default: return `
         <p class="kb-k">Hello</p>
         <h2 class="kb-h">${esc(p.name || '')}</h2>
         <p class="kb-role">${esc(p.tagline || p.title || '')}</p>
-        <p class="kb-p kb-hint">Press a key — click it, tap it, or type its letter.
+        <p class="kb-p kb-hint">Press a key, click it, tap it, or type its letter.
           <span>Space</span> opens a random project, <span>Esc</span> comes back here.</p>`;
     }
   }
@@ -146,7 +146,7 @@
     root.hidden = true;
     root.setAttribute('aria-label', 'Keyboard portfolio');
     root.innerHTML = `
-      <h1 class="sr-only">${esc(p.name || 'Portfolio')} — keyboard</h1>
+      <h1 class="sr-only">${esc(p.name || 'Portfolio')}, keyboard</h1>
       <div class="kb-wrap">
         <div class="kb-screen" aria-live="polite">
           <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span class="kb-typed"></span><b class="kb-caret"></b></div>

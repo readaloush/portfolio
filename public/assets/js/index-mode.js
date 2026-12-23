@@ -51,14 +51,14 @@
     root.setAttribute('aria-label', 'Index of work');
     root.innerHTML = `
       <div class="ix-bg" aria-hidden="true"></div>
-      <h1 class="sr-only">${esc(p.name || 'Portfolio')} — index of work</h1>
+      <h1 class="sr-only">${esc(p.name || 'Portfolio')}: index of work</h1>
       <div class="ix-head" aria-hidden="true">
         <span>${T('Work')}</span><span>${T('With')}</span><span>${T('Kind')}</span><span>${T('Notes')}</span><span>${T('Year')}</span>
       </div>
       <ul class="ix-list" role="list">
         ${items.map((it, i) => `
           <li class="ix-row" data-i="${i}" style="--i:${i}">
-            <a href="${esc(it.case && window.CASE ? window.CASE.url(it.case[0], it.case[1]) : (it.href || '/' + it.view.slice(1)))}" class="ix-link" aria-label="${esc(it.title)} — ${esc(it.kind.toLowerCase())}${it.year ? ', ' + esc(it.year) : ''}">
+            <a href="${esc(it.case && window.CASE ? window.CASE.url(it.case[0], it.case[1]) : (it.href || '/' + it.view.slice(1)))}" class="ix-link" aria-label="${esc(it.title)}, ${esc(it.kind.toLowerCase())}${it.year ? ', ' + esc(it.year) : ''}">
               <span class="ix-d ix-title" data-t="${esc(it.title)}">${esc(it.title)}</span>
               <span class="ix-d ix-org" data-t="${esc(it.org || '')}">${esc(it.org || '')}</span>
               <span class="ix-d ix-kind" data-t="${esc(it.kind)}">${esc(it.kind)}</span>

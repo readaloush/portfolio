@@ -43,7 +43,7 @@
     if (!ys.length) return '';
     const lo = Math.min(...ys);
     const hi = present ? 'Present' : Math.max(...ys);
-    return lo === hi ? String(lo) : `${lo} — ${hi}`;
+    return lo === hi ? String(lo) : `${lo} - ${hi}`;
   };
 
   function buildTimeline(c) {
@@ -56,7 +56,7 @@
     const img = s.experienceImage || p.photo || '';
     const itemHTML = (x, i) => {
       const side = i % 2 ? 'bottom' : 'top';
-      return `<div class="jt-item ${side}" data-i="${i}" data-case="experience:${items.length - 1 - i}" role="link" tabindex="0" aria-label="${esc(String(x.role || '').trim())} at ${esc(x.company || '')} — read more" style="--i:${i}">
+      return `<div class="jt-item ${side}" data-i="${i}" data-case="experience:${items.length - 1 - i}" role="link" tabindex="0" aria-label="${esc(String(x.role || '').trim())} at ${esc(x.company || '')}, read more" style="--i:${i}">
         <div class="jt-stem"><i class="jt-node"></i><span class="jt-stick"></span></div>
         <div class="jt-copy">
           <h4 class="jt-when"><span class="jt-mask"><span>${esc(x.period)}</span></span></h4>

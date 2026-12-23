@@ -136,6 +136,14 @@
 
   function typeLoop(el, list) {
     if (!list.length) return;
+    // one line: show it as a fixed headline, no typing and no caret
+    if (list.length === 1) {
+      el.textContent = list[0];
+      el.classList.add('static');
+      const caret = el.nextElementSibling;
+      if (caret && caret.classList.contains('caret')) caret.hidden = true;
+      return;
+    }
     let i = 0, j = 0, deleting = false;
     (function tick() {
       const word = list[i % list.length];
@@ -571,8 +579,8 @@
       const auto = !window.PERF.pinned;
       btn.innerHTML = `<i></i><span>${auto ? 'Auto' : LABEL[t]}</span>`;
       btn.title = auto
-        ? `Graphics: measured automatically — currently ${LABEL[t]}. Click to choose one yourself.`
-        : `Graphics: ${LABEL[t]} — ${NOTE[t]} Click again to cycle; keep clicking to return to Auto.`;
+        ? `Graphics: measured automatically, currently ${LABEL[t]}. Click to choose one yourself.`
+        : `Graphics: ${LABEL[t]}. ${NOTE[t]} Click again to cycle; keep clicking to return to Auto.`;
     };
     paint();
     document.addEventListener('perf:changed', paint);
@@ -583,18 +591,18 @@
         const start = order.indexOf(window.PERF.tier);
         window.PERF.set(order[start < 0 ? 0 : start]);
         paint();
-        return toast(`Graphics: ${LABEL[window.PERF.tier]} — ${NOTE[window.PERF.tier]}`, 3600);
+        return toast(`Graphics: ${LABEL[window.PERF.tier]}. ${NOTE[window.PERF.tier]}`, 3600);
       }
       const i = order.indexOf(window.PERF.tier);
       if (i === order.length - 1) {
         window.PERF.auto();
         paint();
-        return toast('Graphics: back to automatic — measured on this machine.', 3600);
+        return toast('Graphics: back to automatic, measured on this machine.', 3600);
       }
       const next = order[i + 1];
       window.PERF.set(next);
       paint();
-      toast(`Graphics: ${LABEL[next]} — ${NOTE[next]}`, 3600);
+      toast(`Graphics: ${LABEL[next]}. ${NOTE[next]}`, 3600);
     });
 
     actions.insertBefore(btn, actions.firstChild);
@@ -630,7 +638,7 @@
       document.documentElement.dataset.baseTitle = base;
       const v = window.PRESS?.current?.();
       const t = v && document.querySelector(v + ' .section-title')?.textContent?.trim();
-      document.title = t ? `${t} — ${base}` : base;
+      document.title = t ? `${t} | ${base}` : base;
     }
     if (m.metaDescription) $('#metaDescription').setAttribute('content', m.metaDescription);
 

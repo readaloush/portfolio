@@ -59,7 +59,7 @@
 
   function explain(status) {
     if (status === 404)
-      return 'My side of the site is not running yet. The server needs to be restarted once — double-click BASLAT.command and reload this page.';
+      return 'My side of the site is not running yet. The server needs to be restarted once, double-click BASLAT.command and reload this page.';
     if (status === 429) return 'That was a lot of questions at once. Give me a few seconds.';
     if (status >= 500) return 'The server hit an error answering that. Try a different question.';
     return 'I could not get an answer for that one.';
@@ -86,7 +86,7 @@
       reply = await res.json().catch(() => ({}));
       if (!res.ok || !reply.text) reply = { text: explain(res.status), chips: [] };
     } catch {
-      reply = { text: 'I cannot reach the server — it looks like it stopped running.', chips: [] };
+      reply = { text: 'I cannot reach the server, it looks like it stopped running.', chips: [] };
     }
 
     const wait = Math.max(0, 420 - (Date.now() - started));
@@ -121,7 +121,7 @@
         }, 500);
       } catch {
         dots.remove();
-        bubble('bot', 'I cannot reach the server — it looks like it stopped running.');
+        bubble('bot', 'I cannot reach the server, it looks like it stopped running.');
       }
     }
   }

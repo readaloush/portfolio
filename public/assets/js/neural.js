@@ -2,15 +2,15 @@
    NEURAL MODE
    ------------------------------------------------------------------
    A third presentation of the site. After the signature has finished
-   drawing, a network trains in front of you — real epochs, a loss
-   that falls, an accuracy that climbs — and then the very nodes that
+   drawing, a network trains in front of you, real epochs, a loss
+   that falls, an accuracy that climbs, and then the very nodes that
    were training migrate into the shape of a robot, which greets you
    and asks you to scroll. The robot never leaves: it stays behind the
    whole site afterwards, faint, watching the cursor.
 
    One canvas does all of it. The same array of points is the network
    in the first act and the robot in the second, which is the whole
-   trick — nothing is created or destroyed, the points simply move.
+   trick, nothing is created or destroyed, the points simply move.
 
    Loaded on demand by extras.js; it does nothing unless neural mode
    is actually selected.
@@ -107,7 +107,7 @@
     const n = shape.length;
 
     // The training formation: the same points, arranged as layers.
-    // Sharing one array is the point — the robot is not drawn over the
+    // Sharing one array is the point, the robot is not drawn over the
     // network, it *is* the network after it has moved.
     const spread = [0.14, 0.21, 0.24, 0.23, 0.18];
     const layers = [];

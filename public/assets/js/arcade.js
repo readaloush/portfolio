@@ -198,7 +198,7 @@
     dead = true;
     const isBest = saveBest(current.id, score);
     elBest.textContent = String(bests[current.id] || 0);
-    elOverText.textContent = isBest ? `New best — ${score}` : (msg || `Game over — ${score}`);
+    elOverText.textContent = isBest ? `New best: ${score}` : (msg || `Game over: ${score}`);
     elOver.hidden = false;
     beep(180, 0.3, 0.05, 'sawtooth');
   }
@@ -556,7 +556,7 @@
           break;
         }
       }
-      if (g.bricks.every((br) => br.hp <= 0)) api.gameOver('Cleared — ' + api.score());
+      if (g.bricks.every((br) => br.hp <= 0)) api.gameOver('Cleared: ' + api.score());
     };
 
     g.draw = (c, col) => {

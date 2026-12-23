@@ -24,7 +24,7 @@ function aboutHTML(c) {
 
 function skillsHTML(c) {
   return (c.skills || []).map((g) => `<div class="skill-card"><h3>${esc(g.category)}</h3><ul>${
-    li((g.items || []).map((i) => `${i.name} — ${i.level}%`))
+    li((g.items || []).map((i) => `${i.name}: ${i.level}%`))
   }</ul></div>`).join('');
 }
 
@@ -52,7 +52,7 @@ function certificatesHTML(c) {
   const list = (c.certificates || []).filter((x) => x && (x.title || x.image || x.pdf || x.url))
     .map((x, i) => ({ ...x, title: x.title || `Certificate ${i + 1}` }));
   if (!list.length) return '';
-  return `<ul>${list.map((x) => `<li>${esc(x.title)}${x.issuer ? ' — ' + esc(x.issuer) : ''}${x.date ? ' · ' + esc(x.date) : ''}</li>`).join('')}</ul>`;
+  return `<ul>${list.map((x) => `<li>${esc(x.title)}${x.issuer ? ', ' + esc(x.issuer) : ''}${x.date ? ' · ' + esc(x.date) : ''}</li>`).join('')}</ul>`;
 }
 
 function educationHTML(c) {
@@ -141,11 +141,11 @@ function caseFor(content, view) {
   if (kind === 'experience') {
     const it = (c.experience || []).filter((x) => x && (x.role || x.company))
       .find((x) => slugify(x.slug || `${x.company || ''} ${String(x.role || '').trim()}`) === slug);
-    return it ? { title: `${String(it.role || '').trim()} — ${it.company || ''}`, text: it.summary || (it.bullets || [])[0] || '', image: it.image } : null;
+    return it ? { title: `${String(it.role || '').trim()}, ${it.company || ''}`, text: it.summary || (it.bullets || [])[0] || '', image: it.image } : null;
   }
   if (kind === 'education') {
     const it = (c.education || []).filter((x) => x && x.degree).find((x) => slugify(x.slug || `${x.degree || ''} ${x.school || ''}`) === slug);
-    return it ? { title: `${it.degree} — ${it.school || ''}`, text: it.summary || it.note || '', image: it.image } : null;
+    return it ? { title: `${it.degree}, ${it.school || ''}`, text: it.summary || it.note || '', image: it.image } : null;
   }
   return null;
 }
@@ -181,7 +181,7 @@ function render(html, content, origin, view = '') {
   html = fill(html, 'wheel', certificatesHTML(c));
   html = fill(html, 'eduGrid', educationHTML(c));
   html = fill(html, 'newsGrid', newsHTML(c));
-  html = fill(html, 'langList', li((c.languages || []).map((l) => `${l.name} — ${l.level}`)));
+  html = fill(html, 'langList', li((c.languages || []).map((l) => `${l.name}: ${l.level}`)));
 
   if (m.siteTitle) html = html.replace(/<title>[^<]*<\/title>/i, `<title>${esc(String(m.siteTitle).trim())}</title>`);
   if (m.metaDescription) {
@@ -190,7 +190,7 @@ function render(html, content, origin, view = '') {
   }
 
   const who = p.name || '';
-  const title = m.siteTitle ? String(m.siteTitle).trim() : (who && p.title ? `${who} — ${p.title}` : '');
+  const title = m.siteTitle ? String(m.siteTitle).trim() : (who && p.title ? `${who} | ${p.title}` : '');
   const meta = (attr, key, val) => {
     if (!val) return;
     const re = new RegExp(`(<meta ${attr}="${key}" content=")[^"]*(")`, 'i');
@@ -204,7 +204,7 @@ function render(html, content, origin, view = '') {
 
   const cs = caseFor(c, view);
   if (cs) {
-    const t = `${cs.title} — ${who || 'Portfolio'}`;
+    const t = `${cs.title} | ${who || 'Portfolio'}`;
     html = html.replace(/<title>[^<]*<\/title>/i, `<title>${esc(t)}</title>`);
     meta('property', 'og:title', t);
     meta('name', 'twitter:title', t);

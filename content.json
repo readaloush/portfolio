@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-23T19:41:42.173Z",
+  "savedAt": "2026-12-23T20:06:26.746Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -206,43 +206,28 @@
     "socials": [
       {
         "label": "GitHub",
-        "icon": "github",
-        "url": "https://github.com/readaloush"
+        "url": "https://github.com/readaloush",
+        "icon": "github"
       },
       {
         "label": "LinkedIn",
-        "icon": "linkedin",
-        "url": "https://linkedin.com/in/readaloush"
+        "url": "https://www.linkedin.com/in/readaloush",
+        "icon": "linkedin"
       },
       {
-        "label": "Instagram",
-        "icon": "instagram",
-        "url": "https://instagram.com/readaloush"
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=cqMGlOsAAAAJ",
+        "icon": "scholar"
       },
       {
-        "label": "Facebook",
-        "icon": "facebook",
-        "url": "https://facebook.com/readaloush"
-      },
-      {
-        "label": "TikTok",
-        "icon": "tiktok",
-        "url": "https://tiktok.com/@_.pm"
-      },
-      {
-        "label": "X",
-        "icon": "x",
-        "url": "https://x.com/readaloush"
-      },
-      {
-        "label": "YouTube",
-        "icon": "youtube",
-        "url": "https://youtube.com/@readaloush"
+        "label": "ORCID",
+        "url": "https://orcid.org/0009-0006-3568-271X",
+        "icon": "orcid"
       },
       {
         "label": "Email",
-        "icon": "mail",
-        "url": "mailto:dev@readaloush.com"
+        "url": "mailto:dev@readaloush.com",
+        "icon": "mail"
       }
     ],
     "skills": [
@@ -1013,7 +998,11 @@
         "Waste sorting line": "Atık ayrıştırma hattı",
         "Sorts waste in real time on a Raspberry Pi with 97.69% accuracy.": "Raspberry Pi üzerinde gerçek zamanlı ayrıştırma, %97,69 doğruluk.",
         "Autonomous drone": "Otonom İHA",
-        "Principal developer on a TÜBİTAK 2209-A funded research project.": "TÜBİTAK 2209-A destekli araştırma projesinde baş geliştirici."
+        "Principal developer on a TÜBİTAK 2209-A funded research project.": "TÜBİTAK 2209-A destekli araştırma projesinde baş geliştirici.",
+        "Brain Tumor Classification and Segmentation from MRI": "MR görüntülerinden beyin tümörü sınıflandırma ve bölütleme",
+        "COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "Göğüs röntgenlerinden COVID-19, zatürre ve tüberküloz tespiti",
+        "Photo Search in Arabic, Turkish and English": "Arapça, Türkçe ve İngilizce fotoğraf arama",
+        "Email": "E-posta"
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1176,7 +1165,11 @@
         "Waste sorting line": "خط فرز النفايات",
         "Sorts waste in real time on a Raspberry Pi with 97.69% accuracy.": "يفرز النفايات في الوقت الحقيقي على Raspberry Pi بدقة 97.69%.",
         "Autonomous drone": "طائرة مسيّرة ذاتية",
-        "Principal developer on a TÜBİTAK 2209-A funded research project.": "المطوّر الرئيسي في مشروع بحثي مدعوم من TÜBİTAK 2209-A."
+        "Principal developer on a TÜBİTAK 2209-A funded research project.": "المطوّر الرئيسي في مشروع بحثي مدعوم من TÜBİTAK 2209-A.",
+        "Brain Tumor Classification and Segmentation from MRI": "تصنيف أورام الدماغ وتحديد حدودها في صور الرنين المغناطيسي",
+        "COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "كشف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر",
+        "Photo Search in Arabic, Turkish and English": "البحث عن الصور بالعربية والتركية والإنجليزية",
+        "Email": "البريد الإلكتروني"
       }
     }
   }

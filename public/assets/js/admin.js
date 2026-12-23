@@ -605,7 +605,7 @@
     projects: () => `
       <section class="panel">
         <h2>Projects</h2>
-        <p class="desc">A photo, the code, and the report. The repository is the one a recruiter actually clicks \u2014 fill it in.</p>
+        <p class="desc">A photo, the code, and the report. The repository is the one a recruiter actually clicks, so fill it in.</p>
         ${(state.projects || [])
           .map(
             (p, i) => `<div class="item">

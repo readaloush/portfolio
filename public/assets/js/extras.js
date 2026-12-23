@@ -421,7 +421,7 @@
     }).join('');
     index.innerHTML = '<p class="press-index-label">In this issue</p>' + rows +
       '<a href="#arcade" data-arcade><b>00</b><em>Arcade</em>' +
-      '<i>snake, tetris, breakout \u2014 while you decide.</i></a>';
+      '<i>snake, tetris, breakout, while you decide.</i></a>';
     index.addEventListener('click', (e) => {
       const a = e.target.closest('[data-arcade]');
       if (!a) return;

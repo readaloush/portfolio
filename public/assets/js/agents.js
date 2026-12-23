@@ -5,7 +5,7 @@
   const KEY = 'rp_agents_views';
   const root = document.documentElement;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (still) return;
+  if (still) { root.classList.remove('rp-pre'); return; }
   const viewName = () => (location.pathname.replace(/\/+$/, '') || '/home').slice(1) || 'home';
   const seenViews = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };
   const markSeen = (v) => { try { const a = seenViews(); if (!a.includes(v)) a.push(v); sessionStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} };
@@ -56,7 +56,7 @@
   function visible(el) {
     if (!el.getClientRects().length) return false;
     const cs = getComputedStyle(el);
-    return cs.visibility !== 'hidden' && cs.display !== 'none' && Number(cs.opacity) > 0.05;
+    return cs.visibility !== 'hidden' && cs.display !== 'none';
   }
 
   function candidates() {
@@ -224,12 +224,12 @@
   let tries = 0, active = false, current = '', styled = false;
   function start() {
     if (active) return;
-    if (root.dataset.mode && root.dataset.mode !== 'modern') return;
+    if (root.dataset.mode && root.dataset.mode !== 'modern') { root.classList.remove('rp-pre'); return; }
     current = viewName();
-    if (seenViews().includes(current)) return;
+    if (seenViews().includes(current)) { root.classList.remove('rp-pre'); return; }
     layers = candidates();
     // the page renders its content a moment after the intro or a page switch; wait for it
-    if (layers.length < 4) { if (++tries < 20) setTimeout(start, 400); return; }
+    if (layers.length < 4) { if (++tries < 20) setTimeout(start, 400); else root.classList.remove('rp-pre'); return; }
     tries = 0; active = true; over = false; built = 0; words = 0; speed = 1; agents = []; queue = [];
     if (!styled) { const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); styled = true; }
     ov = document.createElement('div'); ov.id = 'rpOv'; ov.setAttribute('aria-hidden', 'true'); document.body.appendChild(ov);
@@ -241,6 +241,7 @@
 
     run++; const my = run;
     layers.forEach((x) => x.setAttribute('data-rp', ''));
+    root.classList.remove('rp-pre');
     for (let i = 0; i < AG; i++) {
       const el = document.createElement('div'); el.className = 'rp-ag'; el.innerHTML = arrow(COLORS[i % COLORS.length]); ov.appendChild(el);
       const a = { el, busy: false, x: 0, y: 0 }; agents.push(a);
@@ -261,6 +262,7 @@
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && active && !over) skip(); });
   document.addEventListener('view:changed', () => {
     if (active && !over) skip();
+    if ((!root.dataset.mode || root.dataset.mode === 'modern') && !seenViews().includes(viewName())) root.classList.add('rp-pre');
     // a new page: let it render, then write it
     const later = () => { if (active) return setTimeout(later, 300); tries = 0; setTimeout(start, 450); };
     setTimeout(later, 50);

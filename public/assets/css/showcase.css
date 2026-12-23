@@ -1865,3 +1865,6 @@ html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) 
 .stats.highlights .hl-what { font-size: 17px; font-weight: 600; color: var(--text); margin: 0; }
 .stats.highlights .hl-fact { font-size: 16px; line-height: 1.55; color: color-mix(in srgb, var(--text) 72%, transparent); margin: 0; }
 @media (max-width: 700px) { .stats.highlights li.hl-row { grid-template-columns: 1fr; } }
+
+/* anything that opens a case page shows the hand cursor, text inside included */
+[data-case], [data-case] * { cursor: pointer; }

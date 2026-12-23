@@ -2,12 +2,13 @@
    then types its text letter by letter. Runs once per browser session, in the
    Modern view only, and never when the visitor asks for reduced motion. */
 (function () {
-  const KEY = 'rp_agents_seen';
+  const KEY = 'rp_agents_views';
   const root = document.documentElement;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let seen = false;
-  try { seen = sessionStorage.getItem(KEY) === '1'; } catch (e) {}
-  if (still || seen) return;
+  if (still) return;
+  const viewName = () => (location.pathname.replace(/\/+$/, '') || '/home').slice(1) || 'home';
+  const seenViews = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };
+  const markSeen = (v) => { try { const a = seenViews(); if (!a.includes(v)) a.push(v); sessionStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} };
 
   const L = {
     en: { agents: 'agents', parts: 'parts', words: 'words written', done: (n, s) => `Written by <b>${n}</b> agents in <b>${s}</b> s`, skip: 'Skip', writing: 'writing' },
@@ -26,8 +27,8 @@
   #rpOv .rp-ag.gone{opacity:0}
   rp-h{opacity:0}
   rp-v.c{box-shadow:2px 0 0 #3fd4ff}
-  html.rp-building [data-rp]:not(.rp-on){opacity:0 !important}
-  html.rp-building [data-rp]{transition:opacity .4s}
+  [data-rp]:not(.rp-on){opacity:0 !important}
+  [data-rp]{transition:opacity .4s}
   #rpPill{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9001;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 14px;border-radius:999px;background:rgba(19,19,22,.94);color:#f3f0ea;border:1px solid #29292f;box-shadow:0 10px 30px rgba(0,0,0,.35);font:13px/1.2 var(--text-font, system-ui), sans-serif;white-space:nowrap;max-width:calc(100vw - 24px)}
   #rpPill .faces{display:flex}
   #rpPill .faces i{width:16px;height:16px;border-radius:50%;border:2px solid #131316;margin-left:-6px;background:#3fd4ff}
@@ -117,6 +118,7 @@
   }
 
   function count() {
+    if (!pill) return;
     const all = layers.length;
     built = layers.filter((x) => x.classList.contains('rp-on')).length - typing.size;
     const s = t();
@@ -125,18 +127,19 @@
   }
 
   function cleanup(delay) {
+    const o = ov, p = pill, ls = layers, i = io;
+    ov = null; pill = null; agents = []; queue = []; layers = []; io = null; active = false;
+    if (i) i.disconnect();
     setTimeout(() => {
-      root.classList.remove('rp-building');
-      layers.forEach((x) => { x.classList.remove('rp-on'); x.removeAttribute('data-rp'); });
-      if (ov) ov.remove();
-      if (pill) { pill.style.transition = 'opacity .5s'; pill.style.opacity = '0'; setTimeout(() => pill.remove(), 600); }
-      if (io) io.disconnect();
+      ls.forEach((x) => { x.classList.remove('rp-on'); x.removeAttribute('data-rp'); });
+      if (o) o.remove();
+      if (p) { p.style.transition = 'opacity .5s'; p.style.opacity = '0'; setTimeout(() => p.remove(), 600); }
     }, delay);
   }
 
   function finish() {
-    if (over) return; over = true; clearTimeout(timer);
-    try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+    if (over) return; over = true; run++; clearTimeout(timer); clearInterval(guard);
+    markSeen(current);
     agents.forEach((a) => a.el.classList.add('gone'));
     const s = Math.max(1, Math.round((performance.now() - t0) / 1000));
     pill.querySelector('.cnt').innerHTML = t().done(AG, s);
@@ -147,6 +150,8 @@
 
   function work(a, my) {
     if (my !== run) return;
+    const mid = scrollY + innerHeight / 2;
+    queue.sort((p, q) => Math.abs(rectOf(p).y - mid) - Math.abs(rectOf(q).y - mid));
     const el = queue.shift();
     if (!el) { a.busy = false; count(); if (built >= layers.length) finish(); return; }
     if (el.classList.contains('rp-on')) { work(a, my); return; }
@@ -190,6 +195,23 @@
     });
     timer = setTimeout(() => wander(my), 1000);
   }
+  let guard = 0;
+  function watch(my) {
+    const since = new Map();
+    guard = setInterval(() => {
+      if (my !== run) return clearInterval(guard);
+      const now = performance.now();
+      layers.forEach((el) => {
+        if (el.classList.contains('rp-on')) return;
+        const r = el.getBoundingClientRect();
+        const inView = r.bottom > 0 && r.top < innerHeight;
+        if (!inView) { since.delete(el); return; }
+        if (!since.has(el)) since.set(el, now);
+        else if (now - since.get(el) > 2500) { el.classList.add('rp-on'); queue = queue.filter((x) => x !== el); count(); }
+      });
+      if (layers.length && layers.every((x) => x.classList.contains('rp-on')) && !typing.size) finish();
+    }, 500);
+  }
   const kick = (my) => agents.forEach((a) => { if (!a.busy && queue.length) work(a, my); });
 
   function skip() {
@@ -199,13 +221,17 @@
     count(); finish();
   }
 
-  let tries = 0;
+  let tries = 0, active = false, current = '', styled = false;
   function start() {
+    if (active) return;
     if (root.dataset.mode && root.dataset.mode !== 'modern') return;
+    current = viewName();
+    if (seenViews().includes(current)) return;
     layers = candidates();
-    // the page renders its content a moment after the intro; wait for it
-    if (layers.length < 6) { if (++tries < 20) setTimeout(start, 400); return; }
-    const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    // the page renders its content a moment after the intro or a page switch; wait for it
+    if (layers.length < 4) { if (++tries < 20) setTimeout(start, 400); return; }
+    tries = 0; active = true; over = false; built = 0; words = 0; speed = 1; agents = []; queue = [];
+    if (!styled) { const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); styled = true; }
     ov = document.createElement('div'); ov.id = 'rpOv'; ov.setAttribute('aria-hidden', 'true'); document.body.appendChild(ov);
     pill = document.createElement('div'); pill.id = 'rpPill';
     pill.innerHTML = `<span class="faces" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="cnt" aria-live="polite"></span><span class="prog" aria-hidden="true"><i></i></span><button type="button" class="sp">1x</button><button type="button" class="sk">${esc(t().skip)}</button>`;
@@ -215,7 +241,6 @@
 
     run++; const my = run;
     layers.forEach((x) => x.setAttribute('data-rp', ''));
-    root.classList.add('rp-building');
     for (let i = 0; i < AG; i++) {
       const el = document.createElement('div'); el.className = 'rp-ag'; el.innerHTML = arrow(COLORS[i % COLORS.length]); ov.appendChild(el);
       const a = { el, busy: false, x: 0, y: 0 }; agents.push(a);
@@ -231,10 +256,15 @@
       });
     }, { threshold: 0.05 });
     layers.forEach((x) => io.observe(x));
-    wander(my);
-    document.addEventListener('view:changed', skip, { once: true });
-    addEventListener('keydown', (e) => { if (e.key === 'Escape' && !over) skip(); });
+    wander(my); watch(my);
   }
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && active && !over) skip(); });
+  document.addEventListener('view:changed', () => {
+    if (active && !over) skip();
+    // a new page: let it render, then write it
+    const later = () => { if (active) return setTimeout(later, 300); tries = 0; setTimeout(start, 450); };
+    setTimeout(later, 50);
+  });
 
   const go = () => setTimeout(start, 350);
   if (document.body.classList.contains('is-ready')) go();

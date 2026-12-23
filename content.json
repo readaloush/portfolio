@@ -1,12 +1,12 @@
 {
-  "savedAt": "2026-12-23T19:20:26.368Z",
+  "savedAt": "2026-12-23T19:27:19.173Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
       "shortName": "Read Aloush",
       "title": "AI & Embedded Systems Engineer",
       "roles": [
-        "I build AI that runs on real hardware."
+        "I bring ideas closer to reality."
       ],
       "tagline": "Computer Vision · Embedded AI · Autonomous Systems",
       "summary": "Embedded software and AI engineer at İmax Elektronik, and a Computer Engineering master's student at Selçuk University. I build computer vision and deep learning systems that run on small devices and in the browser, from STM32 firmware to medical imaging models published in IJANSER.",
@@ -979,10 +979,10 @@
         "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "Arapça, Türkçe veya İngilizce yazılan metinle fotoğraf arama üzerine hazırladığımız bildiri (Bahth), Doç. Dr. Ali Yaşar ve Doç. Dr. Adem Gölcük ile birlikte, 17-18 Aralık 2026'da Konya'da düzenlenen 9. Uluslararası Akademik Araştırmalarda Sınırlar Konferansı'nda (ICFAR 2026) sözlü olarak sunuldu.",
         "Certificate: Bahth paper": "Sertifika: Bahth bildirisi",
         "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: Metinle Görsel Arama Bildirisi",
-        "I build AI that runs on real hardware.": "Gerçek donanımda çalışan yapay zekâ geliştiriyorum.",
         "Embedded software and AI engineer at İmax Elektronik, and a Computer Engineering master's student at Selçuk University. I build computer vision and deep learning systems that run on small devices and in the browser, from STM32 firmware to medical imaging models published in IJANSER.": "İmax Elektronik'te gömülü yazılım ve yapay zekâ mühendisiyim, Selçuk Üniversitesi'nde Bilgisayar Mühendisliği yüksek lisans öğrencisiyim. STM32 yazılımından IJANSER'de yayımlanan tıbbi görüntü modellerine kadar, küçük cihazlarda ve tarayıcıda çalışan bilgisayarlı görü ve derin öğrenme sistemleri geliştiriyorum.",
         "Read Aloush | AI & Embedded Systems Engineer": "Read Aloush | Yapay Zekâ ve Gömülü Sistemler Mühendisi",
-        "AI & Embedded Systems Engineer": "Yapay Zekâ ve Gömülü Sistemler Mühendisi"
+        "AI & Embedded Systems Engineer": "Yapay Zekâ ve Gömülü Sistemler Mühendisi",
+        "I bring ideas closer to reality.": "Fikirleri gerçeğe yaklaştırıyorum."
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1125,10 +1125,10 @@
         "Our paper on searching photos with text written in Arabic, Turkish or English (Bahth), written with Assoc. Prof. Ali Yaşar and Assoc. Prof. Adem Gölcük, was presented orally at the 9th International Conference on Frontiers in Academic Research (ICFAR 2026), held in Konya on 17-18 December 2026.": "قُدِّمت ورقتنا حول البحث عن الصور بنص مكتوب بالعربية أو التركية أو الإنجليزية (بحث)، بالاشتراك مع الأستاذ المشارك علي ياشار والأستاذ المشارك آدم غولجوك، عرضًا شفهيًا في المؤتمر الدولي التاسع لآفاق البحث الأكاديمي (ICFAR 2026) الذي عُقد في قونيا يومي 17 و18 ديسمبر 2026.",
         "Certificate: Bahth paper": "الشهادة: ورقة بحث",
         "ICFAR 2026: Text-to-Image Search Paper": "ICFAR 2026: ورقة البحث عن الصور بالنص",
-        "I build AI that runs on real hardware.": "أبني ذكاءً اصطناعيًا يعمل على عتاد حقيقي.",
         "Embedded software and AI engineer at İmax Elektronik, and a Computer Engineering master's student at Selçuk University. I build computer vision and deep learning systems that run on small devices and in the browser, from STM32 firmware to medical imaging models published in IJANSER.": "مهندس برمجيات مدمجة وذكاء اصطناعي في شركة İmax Elektronik، وطالب ماجستير في هندسة الحاسوب بجامعة سلجوق. أبني أنظمة رؤية حاسوبية وتعلّم عميق تعمل على الأجهزة الصغيرة وداخل المتصفح، من برمجيات STM32 إلى نماذج التصوير الطبي المنشورة في مجلة IJANSER.",
         "Read Aloush | AI & Embedded Systems Engineer": "Read Aloush | مهندس الذكاء الاصطناعي والأنظمة المدمجة",
-        "AI & Embedded Systems Engineer": "مهندس الذكاء الاصطناعي والأنظمة المدمجة"
+        "AI & Embedded Systems Engineer": "مهندس الذكاء الاصطناعي والأنظمة المدمجة",
+        "I bring ideas closer to reality.": "أحوّل الأفكار إلى شيء أقرب إلى الواقع."
       }
     }
   }

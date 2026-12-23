@@ -668,12 +668,16 @@
     $('#socialList').innerHTML = socialHTML;
     $('#socialList2').innerHTML = socialHTML;
 
-    $('#statList').innerHTML = (c.stats || [])
-      .map(
-        (st) =>
-          `<li class="reveal"><b data-count="${esc(st.value)}" data-decimals="${esc(st.decimals || 0)}" data-suffix="${esc(
-            st.suffix || ''
-          )}">0</b><span>${esc(st.label)}</span><i>${esc(st.detail || '')}</i></li>`
+    const statsEl = $('#statList');
+    const plain = (c.stats || []).length && (c.stats || []).every((st) => st.value === '' || st.value == null);
+    statsEl.classList.toggle('highlights', !!plain);
+    statsEl.innerHTML = (c.stats || [])
+      .map((st) =>
+        plain
+          ? `<li class="reveal hl-row"><span class="hl-what">${esc(st.label)}</span><span class="hl-fact">${esc(st.detail || '')}</span></li>`
+          : `<li class="reveal"><b data-count="${esc(st.value)}" data-decimals="${esc(st.decimals || 0)}" data-suffix="${esc(
+              st.suffix || ''
+            )}">0</b><span>${esc(st.label)}</span><i>${esc(st.detail || '')}</i></li>`
       )
       .join('');
 

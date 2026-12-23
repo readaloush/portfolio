@@ -1852,3 +1852,16 @@ html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) 
   font-size: 15px; line-height: 1.2; color: var(--text); padding: 7px 12px;
   border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--surface, #fff) 55%, transparent);
 }
+
+
+/* Highlights: plain sentences instead of big-number cards */
+.stats.highlights { display: block; border-top: 1px solid var(--line); max-width: 900px; }
+.stats.highlights li.hl-row {
+  display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 8px 32px; align-items: baseline;
+  padding: 18px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
+  background: none; backdrop-filter: none; transform: none !important;
+}
+.stats.highlights li.hl-row:hover { background: none; border-color: var(--line); }
+.stats.highlights .hl-what { font-size: 17px; font-weight: 600; color: var(--text); margin: 0; }
+.stats.highlights .hl-fact { font-size: 16px; line-height: 1.55; color: color-mix(in srgb, var(--text) 72%, transparent); margin: 0; }
+@media (max-width: 700px) { .stats.highlights li.hl-row { grid-template-columns: 1fr; } }

@@ -2,7 +2,7 @@
 body { overflow-x: clip; }
 
 body {
-  font-family: 'Bodoni Moda', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--text-font);
   font-weight: 300;
   font-feature-settings: "ss01" 1, "cv11" 1;
   -webkit-font-smoothing: antialiased;
@@ -345,7 +345,7 @@ html[data-mode="press"] .badge-rig { display: none !important; }
 .ss-hint {
   position: absolute; left: 0; right: 0; bottom: 3vh; z-index: 20;
   display: flex; flex-direction: column; align-items: center; gap: 6px;
-  font: 500 11px/1 'Bodoni Moda', sans-serif; letter-spacing: .22em; text-transform: uppercase;
+  font: 500 11px/1 var(--text-font); letter-spacing: .22em; text-transform: uppercase;
   color: var(--muted); pointer-events: none;
 }
 .ss-hint svg { animation: ssBounce 1.4s ease-in-out infinite; }
@@ -494,7 +494,7 @@ h3, h4 { font-weight: 600; }
   position: absolute; left: 0; right: 0; bottom: 3.2vh; z-index: 30;
   display: flex; flex-direction: column; align-items: center; gap: 8px;
   pointer-events: none; text-align: center; padding: 0 16px;
-  font: 600 22px/1.1 'Bodoni Moda', cursive; color: var(--text);
+  font: 600 22px/1.1 var(--text-font); color: var(--text);
   transition: opacity .3s;
 }
 .scroll-cue span {
@@ -513,7 +513,7 @@ h3, h4 { font-weight: 600; }
 }
 @keyframes cueDot { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(10px); } }
 .scroll-cue-inline {
-  display: inline-block; font: 600 22px/1.2 'Bodoni Moda', cursive; color: var(--label);
+  display: inline-block; font: 600 22px/1.2 var(--text-font); color: var(--label);
 }
 .bento-hint { margin: -10px 0 18px; }
 @media (prefers-reduced-motion: reduce) { .scroll-cue i::after { animation: none; } }
@@ -557,11 +557,11 @@ html[data-mode="paper"] .badge-drop, html[data-mode="press"] .badge-drop { trans
   position: absolute; right: 4%; top: 6%; width: 150px; pointer-events: none;
   color: var(--label);
 }
-.planet-caption p { font: 600 24px/1.05 'Bodoni Moda', cursive; text-align: right; margin: 0; }
+.planet-caption p { font: 600 24px/1.05 var(--text-font); text-align: right; margin: 0; }
 .planet-caption svg { width: 130px; height: 120px; margin-top: -10px; margin-left: -30px; }
 .planet-pause {
   position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
-  font: 600 20px/1 'Bodoni Moda', cursive; color: var(--muted);
+  font: 600 20px/1 var(--text-font); color: var(--muted);
   padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface);
 }
 .planet-pause:hover { color: var(--text); border-color: var(--accent-ink, var(--accent)); }
@@ -595,7 +595,7 @@ html[data-mode="paper"] .badge-drop, html[data-mode="press"] .badge-drop { trans
   backdrop-filter: blur(6px);
 }
 html[data-theme="dark"] .bw-face { background: rgba(14,12,22,.72); }
-.bw-title { font: 700 30px/1 'Bodoni Moda', cursive !important; color: var(--text); }
+.bw-title { font: 700 30px/1 var(--text-font) !important; color: var(--text); }
 .bw-bars { list-style: none; display: grid; gap: 9px; margin-top: auto; }
 .bw-bars li { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: baseline; font-size: 13.5px; }
 .bw-bars em { font-style: normal; font-size-adjust: none; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--muted); }
@@ -603,7 +603,7 @@ html[data-theme="dark"] .bw-face { background: rgba(14,12,22,.72); }
 .bw-bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--accent); transition: width 1.2s cubic-bezier(.2,1,.3,1); }
 .bento.in .bw-bar i { width: var(--lv); }
 .bw-label { font: 500 11px/1 'JetBrains Mono', monospace; letter-spacing: .18em; text-transform: uppercase; color: var(--label); }
-.bw-big { font: 700 clamp(56px, 6vw, 84px)/.9 'Bodoni Moda', cursive; color: var(--text); margin-top: auto; }
+.bw-big { font: 700 clamp(56px, 6vw, 84px)/.9 var(--text-font); color: var(--text); margin-top: auto; }
 .bw-big small { font-size: .45em; color: var(--muted); margin-left: 4px; }
 .bw-sub { display: grid; gap: 2px; font-size: 13px; }
 .bw-sub b { font-weight: 500; }
@@ -615,7 +615,7 @@ html[data-theme="dark"] .bw-face { background: rgba(14,12,22,.72); }
 }
 .bw-langs { list-style: none; display: grid; gap: 10px; margin-top: auto; }
 .bw-langs li { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; border-bottom: 1px dashed var(--line); padding-bottom: 7px; }
-.bw-langs b { font: 700 24px/1 'Bodoni Moda', cursive; }
+.bw-langs b { font: 700 24px/1 var(--text-font); }
 .bw-langs span { color: var(--muted); font-size: 12.5px; }
 @media (prefers-reduced-motion: reduce) { .bw { animation: none; } }
 
@@ -628,7 +628,7 @@ html[data-theme="dark"] .bw-face { background: rgba(14,12,22,.72); }
 .lg-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .lg-title {
   position: absolute; left: 50%; top: 4%; transform: translateX(-50%); z-index: 5;
-  margin: 0; text-align: center; font: 700 clamp(26px, 3vw, 38px)/1 'Bodoni Moda', cursive;
+  margin: 0; text-align: center; font: 700 clamp(26px, 3vw, 38px)/1 var(--text-font);
   color: var(--text); pointer-events: none; white-space: nowrap; max-width: 92vw;
   overflow: hidden; text-overflow: ellipsis; transition: opacity .35s;
 }
@@ -640,7 +640,7 @@ html[data-theme="dark"] .bw-face { background: rgba(14,12,22,.72); }
 .lg-stage.focused .lg-count, .lg-stage.focused .lg-cue, .lg-stage.focused .lg-title { opacity: 0; }
 .lg-cursor {
   position: absolute; left: 0; top: 0; z-index: 20; pointer-events: none;
-  font: 700 22px/1 'Bodoni Moda', cursive; color: #fff; mix-blend-mode: difference;
+  font: 700 22px/1 var(--text-font); color: #fff; mix-blend-mode: difference;
   opacity: 0; transition: opacity .25s;
 }
 .lg-cursor.on { opacity: 1; }
@@ -652,12 +652,12 @@ html[data-theme="dark"] .bw-face { background: rgba(14,12,22,.72); }
   opacity: 0; transition: opacity .35s, transform .45s cubic-bezier(.2,1,.3,1);
 }
 .lg-detail.on { opacity: 1; transform: translate(-50%, 0); }
-.lg-detail h3 { font: 700 34px/1 'Bodoni Moda', cursive !important; margin: 6px 0 6px; }
+.lg-detail h3 { font: 700 34px/1 var(--text-font) !important; margin: 6px 0 6px; }
 .lg-period { font: 500 11px/1 'JetBrains Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: var(--label); }
 .lg-school { color: var(--muted); }
 .lg-note { margin-top: 10px; font-size: 14px; color: color-mix(in srgb, var(--text) 82%, transparent); }
 .lg-close {
-  position: absolute; right: 14px; top: 12px; font: 600 20px/1 'Bodoni Moda', cursive; color: var(--muted);
+  position: absolute; right: 14px; top: 12px; font: 600 20px/1 var(--text-font); color: var(--muted);
 }
 .lg-close:hover { color: var(--text); }
 .lg-hidden {
@@ -684,12 +684,12 @@ html[data-mode="paper"] .badge-drop, html[data-mode="press"] .badge-drop { visib
   position: fixed; top: 92px; left: 18px; z-index: 9200; margin: 0;
   display: inline-flex; align-items: center; gap: 8px;
   padding: 9px 18px 9px 14px; border-radius: 999px;
-  font: 700 22px/1 'Bodoni Moda', cursive; letter-spacing: 0; text-transform: none;
+  font: 700 22px/1 var(--text-font); letter-spacing: 0; text-transform: none;
   color: var(--on-accent, #fff); background: var(--accent);
   box-shadow: 0 2px 0 0 var(--accent-deep);
   transition: transform .2s, box-shadow .2s;
 }
-#pressBack.press-back span { font-family: 'Bodoni Moda', sans-serif; font-size: 16px; }
+#pressBack.press-back span { font-family: var(--text-font); font-size: 16px; }
 #pressBack.press-back:hover { color: var(--on-accent, #fff); transform: translateY(-1px); box-shadow: 0 3px 0 0 var(--accent-deep); }
 #pressBack.press-back:active { transform: translateY(1px); box-shadow: 0 1px 0 0 var(--accent-deep); }
 #pressBack.press-back:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
@@ -709,7 +709,7 @@ body.sh-on .sh .sh-screen { grid-column: 1; grid-row: 2; }
   padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg2);
   font-size-adjust: none; font-family: 'JetBrains Mono', monospace; font-size: 12px;
 }
-.sh-help-title { font: 700 22px/1.1 'Bodoni Moda', cursive; color: var(--accent-ink, var(--accent)); margin-bottom: 12px; }
+.sh-help-title { font: 700 22px/1.1 var(--text-font); color: var(--accent-ink, var(--accent)); margin-bottom: 12px; }
 .sh-chips { display: grid; gap: 6px; }
 .sh-chip {
   display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
@@ -734,7 +734,7 @@ body.sh-on .sh .sh-screen { grid-column: 1; grid-row: 2; }
 .arc-tabs { gap: 6px; }
 .arc-tab {
   padding: 8px 14px !important; border-radius: 999px !important;
-  font: 700 20px/1 'Bodoni Moda', cursive !important; letter-spacing: 0 !important; text-transform: none !important;
+  font: 700 20px/1 var(--text-font) !important; letter-spacing: 0 !important; text-transform: none !important;
   border: 1px solid var(--line) !important; color: var(--muted);
 }
 .arc-tab.on { background: var(--accent); color: var(--on-accent, #fff) !important; border-color: var(--accent-ink, var(--accent)) !important; box-shadow: 0 2px 0 0 var(--accent-deep); }
@@ -744,20 +744,20 @@ body.sh-on .sh .sh-screen { grid-column: 1; grid-row: 2; }
   background: color-mix(in srgb, var(--bg2) 88%, transparent); backdrop-filter: blur(4px); border-radius: 8px;
 }
 .arc-ready[hidden] { display: none; }
-.arc-ready-name { font: 700 58px/1 'Bodoni Moda', cursive; color: var(--text); }
+.arc-ready-name { font: 700 58px/1 var(--text-font); color: var(--text); }
 .arc-ready-how { max-width: 34ch; color: var(--muted); font-size: 14px; }
 .arc-ready-hint { color: var(--muted); font: 400 11px 'JetBrains Mono', monospace; letter-spacing: .06em; }
-.arc-btn.big { font: 700 26px/1 'Bodoni Moda', cursive; padding: 12px 30px; border-radius: 999px; box-shadow: 0 2px 0 0 var(--accent-deep); }
+.arc-btn.big { font: 700 26px/1 var(--text-font); padding: 12px 30px; border-radius: 999px; box-shadow: 0 2px 0 0 var(--accent-deep); }
 .arc-pad { display: flex; justify-content: center; gap: 8px; padding: 0 14px 12px; flex-wrap: wrap; }
 .arc-pad button {
   min-width: 52px; height: 44px; padding: 0 14px; border-radius: 12px;
   border: 1px solid var(--line); background: var(--surface); color: var(--text);
-  font: 600 18px/1 'Bodoni Moda', sans-serif; touch-action: none; user-select: none;
+  font: 600 18px/1 var(--text-font); touch-action: none; user-select: none;
 }
 .arc-pad button:active { background: var(--accent); color: var(--on-accent, #fff); border-color: var(--accent-ink, var(--accent)); }
 .arc-pause {
   margin-left: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line);
-  font: 700 17px/1 'Bodoni Moda', cursive; color: var(--text); letter-spacing: 0; text-transform: none;
+  font: 700 17px/1 var(--text-font); color: var(--text); letter-spacing: 0; text-transform: none;
 }
 .arc-pause:hover { border-color: var(--accent-ink, var(--accent)); }
 .mode-tabs, .mode-tab { white-space: nowrap; flex-wrap: nowrap; }
@@ -1044,7 +1044,7 @@ html[data-theme="light"] #heroName.ph-name { -webkit-text-stroke: 2px #0c0a14; p
 .ph-tagline {
   position: absolute; left: 50%; transform: translateX(-50%); bottom: clamp(64px, 12vh, 144px);
   width: min(100% - 32px, 760px); margin: 0; text-align: center;
-  font-family: 'Antic', var(--text-font) !important; font-style: normal !important; font-size-adjust: none !important;
+  font-family: var(--text-font) !important; font-style: normal !important; font-size-adjust: none !important;
   font-size: clamp(15px, 1.6vw, 22px); color: #737373; opacity: 1; letter-spacing: 0;
 }
 .ph-tagline:hover { color: var(--text); }

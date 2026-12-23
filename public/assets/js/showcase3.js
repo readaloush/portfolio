@@ -223,9 +223,9 @@
       const hint = $('#bentoHint');
       if (hint) {
         const touch = matchMedia('(pointer: coarse)').matches;
-        hint.innerHTML = touch
-          ? '<span class="scroll-cue-inline">Press and hold a card, then drag to rearrange</span>'
-          : '<span class="scroll-cue-inline">Drag the cards to rearrange them · Alt + arrows with a keyboard</span>';
+        void touch;
+        hint.innerHTML = '';
+        hint.hidden = true;
       }
       measure(true);
       new IntersectionObserver((es, o) => {

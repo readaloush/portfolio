@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-23T20:06:27.727Z",
+  "savedAt": "2026-12-23T20:15:12.528Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -801,7 +801,7 @@
     },
     "meta": {
       "siteTitle": "Read Aloush | AI & Embedded Systems Engineer",
-      "metaDescription": "Portfolio of Read Aloush, AI & Robotics Engineer specialising in computer vision, embedded AI and autonomous systems.",
+      "metaDescription": "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.",
       "footerNote": "Designed, coded and signed by Read Aloush.",
       "accent": "#00e5ff",
       "accent2": "#7c5cff",
@@ -1002,7 +1002,8 @@
         "Brain Tumor Classification and Segmentation from MRI": "MR görüntülerinden beyin tümörü sınıflandırma ve bölütleme",
         "COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "Göğüs röntgenlerinden COVID-19, zatürre ve tüberküloz tespiti",
         "Photo Search in Arabic, Turkish and English": "Arapça, Türkçe ve İngilizce fotoğraf arama",
-        "Email": "E-posta"
+        "Email": "E-posta",
+        "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.": "Read Aloush, yapay zekâ ve gömülü sistemler mühendisi. Küçük cihazlarda ve tarayıcıda çalışan bilgisayarlı görü ve derin öğrenme; IJANSER'de iki makale."
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1169,7 +1170,8 @@
         "Brain Tumor Classification and Segmentation from MRI": "تصنيف أورام الدماغ وتحديد حدودها في صور الرنين المغناطيسي",
         "COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "كشف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر",
         "Photo Search in Arabic, Turkish and English": "البحث عن الصور بالعربية والتركية والإنجليزية",
-        "Email": "البريد الإلكتروني"
+        "Email": "البريد الإلكتروني",
+        "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.": "Read Aloush، مهندس الذكاء الاصطناعي والأنظمة المدمجة. رؤية حاسوبية وتعلّم عميق يعملان على الأجهزة الصغيرة وداخل المتصفح، مع مقالتين في مجلة IJANSER."
       }
     }
   }

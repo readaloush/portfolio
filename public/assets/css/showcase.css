@@ -1826,3 +1826,21 @@ html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) 
 html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .stats b { font-weight: 600; letter-spacing: -0.02em !important; }
 #typedRole.static + .caret, .caret[hidden] { display: none; }
 html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) .ph-tagline { font-family: var(--text-font) !important; font-weight: 400; letter-spacing: .01em; }
+
+
+/* About: a plain "at a glance" column instead of the turning planet */
+.about-world { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); }
+.about-glance { position: sticky; top: 110px; display: grid; gap: 32px; }
+.glance-list { margin: 0; border-top: 1px solid var(--line); }
+.glance-row { display: grid; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.glance-row dt { font-size: 13px; color: var(--muted); letter-spacing: .01em; }
+.glance-row dd { margin: 0; font-size: 17px; line-height: 1.45; color: var(--text); font-weight: 500; }
+.glance-head { font-size: 13px !important; font-weight: 400 !important; color: var(--muted); margin: 0 0 6px; letter-spacing: .01em !important; }
+.glance-langs .lang-list { margin: 0; border-top: 1px solid var(--line); }
+.glance-langs .lang-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 900px) {
+  .about-world { grid-template-columns: 1fr; }
+  .about-glance { position: static; }
+}
+.glance-langs .lang-list li:last-child { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.glance-langs .lang-list li span { font-size: 16px; }

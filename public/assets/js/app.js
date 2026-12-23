@@ -688,6 +688,13 @@
       .split(/\n{2,}/)
       .map((par) => `<p>${esc(par)}</p>`)
       .join('');
+    const glance = $('#aboutGlance');
+    if (glance) {
+      glance.innerHTML = (p.aboutGlance || [])
+        .filter((g) => g && g.label && g.value)
+        .map((g) => `<div class="glance-row"><dt>${esc(g.label)}</dt><dd>${esc(g.value)}</dd></div>`)
+        .join('');
+    }
     const facts = $('#aboutFacts');
     if (facts) {
       const list = (p.aboutFacts || []).filter(Boolean);

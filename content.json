@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-23T20:15:12.528Z",
+  "savedAt": "2026-12-23T20:23:28.339Z",
   "content": {
     "profile": {
       "name": "Read Aloush",
@@ -758,6 +758,37 @@
             "solution": "The page keeps the strokes as vectors and redraws them at the size and stroke width the datasets use; both browser models are checked against real test images in headless Chrome."
           }
         ]
+      },
+      {
+        "title": "Nabd: Heartbeat Classification Tested on Unseen Patients",
+        "period": "Nov 2026",
+        "image": "/assets/uploads/nabd-ecg-42c6471d.jpg",
+        "tags": [
+          "PyTorch",
+          "1-D CNN",
+          "ONNX",
+          "ONNX Runtime Web",
+          "MIT-BIH"
+        ],
+        "repo": "https://github.com/readaloush/nabd",
+        "link": "https://readaloush.github.io/nabd/",
+        "report": "",
+        "summary": "A small 1-D CNN that labels every heartbeat in an ECG as normal, supraventricular, ventricular or fusion, tested on patients it has never seen and running in the browser.",
+        "bullets": [
+          "The same model scored two ways: 98.8% accuracy when beats are shuffled, 90.8% on new patients (MIT-BIH inter-patient split, 3 seeds).",
+          "Ventricular beats carry over to new patients: 93.0% sensitivity at 81.0% positive predictive value.",
+          "50,565 parameters and 600 KB as ONNX; the demo labels every beat of a 60-second strip in the browser."
+        ],
+        "role": "Machine learning developer",
+        "status": "Completed",
+        "problem": "Heartbeat classifiers on MIT-BIH often report 98 to 99% accuracy, but most split the beats at random, so the test beats come from patients the model has already seen. The aim was to measure how a model does on a new person.",
+        "approach": "Trained on 22 patients and tested once on 22 different patients. Each beat is compared with the median of the same patient's previous beats, together with six heart-rhythm timing features. Every design choice was made with patient-grouped cross-validation on the training patients only.",
+        "results": [
+          "90.8% accuracy on new patients",
+          "93.0% sensitivity for ventricular beats",
+          "600 KB model running in the browser"
+        ],
+        "reflection": "Supraventricular beats did not carry over: most of them come from one test patient whose typical beat is the abnormal one. I reported this instead of tuning the model on the test set."
       }
     ],
     "education": [
@@ -802,7 +833,7 @@
     "meta": {
       "siteTitle": "Read Aloush | AI & Embedded Systems Engineer",
       "metaDescription": "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.",
-      "footerNote": "Designed, coded and signed by Read Aloush.",
+      "footerNote": "I bring ideas closer to reality.",
       "accent": "#00e5ff",
       "accent2": "#7c5cff",
       "alternateNames": [
@@ -1003,7 +1034,20 @@
         "COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "Göğüs röntgenlerinden COVID-19, zatürre ve tüberküloz tespiti",
         "Photo Search in Arabic, Turkish and English": "Arapça, Türkçe ve İngilizce fotoğraf arama",
         "Email": "E-posta",
-        "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.": "Read Aloush, yapay zekâ ve gömülü sistemler mühendisi. Küçük cihazlarda ve tarayıcıda çalışan bilgisayarlı görü ve derin öğrenme; IJANSER'de iki makale."
+        "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.": "Read Aloush, yapay zekâ ve gömülü sistemler mühendisi. Küçük cihazlarda ve tarayıcıda çalışan bilgisayarlı görü ve derin öğrenme; IJANSER'de iki makale.",
+        "Nabd: Heartbeat Classification Tested on Unseen Patients": "Nabd: Hiç Görülmemiş Hastalarda Test Edilen Kalp Atışı Sınıflandırma",
+        "Heartbeat Classification Tested on Unseen Patients": "Hiç görülmemiş hastalarda test edilen kalp atışı sınıflandırma",
+        "A small 1-D CNN that labels every heartbeat in an ECG as normal, supraventricular, ventricular or fusion, tested on patients it has never seen and running in the browser.": "EKG'deki her kalp atışını normal, supraventriküler, ventriküler ya da füzyon olarak etiketleyen küçük bir 1-B CNN; hiç görmediği hastalarda test edildi ve tarayıcıda çalışıyor.",
+        "The same model scored two ways: 98.8% accuracy when beats are shuffled, 90.8% on new patients (MIT-BIH inter-patient split, 3 seeds).": "Aynı model iki şekilde ölçüldü: atışlar karıştırılınca %98,8, yeni hastalarda %90,8 doğruluk (MIT-BIH hastalar arası ayrım, 3 tekrar).",
+        "Ventricular beats carry over to new patients: 93.0% sensitivity at 81.0% positive predictive value.": "Ventriküler atışlar yeni hastalara taşınıyor: %81,0 pozitif kestirim değerinde %93,0 duyarlılık.",
+        "50,565 parameters and 600 KB as ONNX; the demo labels every beat of a 60-second strip in the browser.": "50.565 parametre ve ONNX olarak 600 KB; demo 60 saniyelik bir kaydın her atışını tarayıcıda etiketliyor.",
+        "Machine learning developer": "Makine öğrenmesi geliştiricisi",
+        "Heartbeat classifiers on MIT-BIH often report 98 to 99% accuracy, but most split the beats at random, so the test beats come from patients the model has already seen. The aim was to measure how a model does on a new person.": "MIT-BIH üzerindeki kalp atışı sınıflandırıcıları çoğu zaman %98 ile %99 doğruluk bildiriyor, ama çoğu atışları rastgele ayırıyor; yani test atışları modelin zaten gördüğü hastalardan geliyor. Amaç, modelin yeni bir kişide nasıl çalıştığını ölçmekti.",
+        "Trained on 22 patients and tested once on 22 different patients. Each beat is compared with the median of the same patient's previous beats, together with six heart-rhythm timing features. Every design choice was made with patient-grouped cross-validation on the training patients only.": "22 hastada eğitildi ve 22 farklı hastada bir kez test edildi. Her atış, aynı hastanın önceki atışlarının ortancasıyla ve altı kalp ritmi zamanlama özelliğiyle birlikte değerlendiriliyor. Tüm tasarım kararları yalnızca eğitim hastalarında, hastaya göre gruplanmış çapraz doğrulamayla verildi.",
+        "90.8% accuracy on new patients": "Yeni hastalarda %90,8 doğruluk",
+        "93.0% sensitivity for ventricular beats": "Ventriküler atışlarda %93,0 duyarlılık",
+        "600 KB model running in the browser": "Tarayıcıda çalışan 600 KB model",
+        "Supraventricular beats did not carry over: most of them come from one test patient whose typical beat is the abnormal one. I reported this instead of tuning the model on the test set.": "Supraventriküler atışlar yeni hastalara taşınmadı: çoğu, tipik atışı anormal olan tek bir test hastasından geliyor. Modeli test setine göre ayarlamak yerine bunu raporladım."
       },
       "ar": {
         "Master's Student in Computer Engineering": "طالب ماجستير في هندسة الحاسوب",
@@ -1171,7 +1215,20 @@
         "COVID-19, Pneumonia and Tuberculosis Detection from Chest X-Rays": "كشف كوفيد-19 والالتهاب الرئوي والسل في صور الأشعة السينية للصدر",
         "Photo Search in Arabic, Turkish and English": "البحث عن الصور بالعربية والتركية والإنجليزية",
         "Email": "البريد الإلكتروني",
-        "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.": "Read Aloush، مهندس الذكاء الاصطناعي والأنظمة المدمجة. رؤية حاسوبية وتعلّم عميق يعملان على الأجهزة الصغيرة وداخل المتصفح، مع مقالتين في مجلة IJANSER."
+        "Read Aloush, AI and embedded systems engineer. Computer vision and deep learning that run on small devices and in the browser, with two journal articles in IJANSER.": "Read Aloush، مهندس الذكاء الاصطناعي والأنظمة المدمجة. رؤية حاسوبية وتعلّم عميق يعملان على الأجهزة الصغيرة وداخل المتصفح، مع مقالتين في مجلة IJANSER.",
+        "Nabd: Heartbeat Classification Tested on Unseen Patients": "نبض: تصنيف نبضات القلب مختبَرًا على مرضى لم يرهم النموذج",
+        "Heartbeat Classification Tested on Unseen Patients": "تصنيف نبضات القلب مختبَرًا على مرضى لم يرهم النموذج",
+        "A small 1-D CNN that labels every heartbeat in an ECG as normal, supraventricular, ventricular or fusion, tested on patients it has never seen and running in the browser.": "شبكة عصبية التفافية أحادية البعد صغيرة تصنّف كل نبضة في تخطيط القلب إلى طبيعية أو فوق بطينية أو بطينية أو مندمجة، اختُبرت على مرضى لم ترهم من قبل وتعمل داخل المتصفح.",
+        "The same model scored two ways: 98.8% accuracy when beats are shuffled, 90.8% on new patients (MIT-BIH inter-patient split, 3 seeds).": "النموذج نفسه قيس بطريقتين: دقة 98.8% عند خلط النبضات، و90.8% على مرضى جدد (تقسيم MIT-BIH بين المرضى، 3 تكرارات).",
+        "Ventricular beats carry over to new patients: 93.0% sensitivity at 81.0% positive predictive value.": "النبضات البطينية تنتقل إلى المرضى الجدد: حساسية 93.0% بقيمة تنبؤية إيجابية 81.0%.",
+        "50,565 parameters and 600 KB as ONNX; the demo labels every beat of a 60-second strip in the browser.": "50,565 معاملًا و600 كيلوبايت بصيغة ONNX؛ العرض يصنّف كل نبضة في تسجيل مدته 60 ثانية داخل المتصفح.",
+        "Machine learning developer": "مطوّر تعلّم آلي",
+        "Heartbeat classifiers on MIT-BIH often report 98 to 99% accuracy, but most split the beats at random, so the test beats come from patients the model has already seen. The aim was to measure how a model does on a new person.": "تُبلغ مصنّفات نبضات القلب على MIT-BIH غالبًا عن دقة 98 إلى 99%، لكن معظمها يقسم النبضات عشوائيًا، فتأتي نبضات الاختبار من مرضى رآهم النموذج من قبل. كان الهدف قياس أداء النموذج على شخص جديد.",
+        "Trained on 22 patients and tested once on 22 different patients. Each beat is compared with the median of the same patient's previous beats, together with six heart-rhythm timing features. Every design choice was made with patient-grouped cross-validation on the training patients only.": "دُرّب على 22 مريضًا واختُبر مرة واحدة على 22 مريضًا مختلفين. تُقارن كل نبضة بوسيط النبضات السابقة للمريض نفسه، مع ست خصائص لتوقيت إيقاع القلب. اتُّخذت كل قرارات التصميم بالتحقق المتقاطع المجمّع حسب المريض على مرضى التدريب فقط.",
+        "90.8% accuracy on new patients": "دقة 90.8% على مرضى جدد",
+        "93.0% sensitivity for ventricular beats": "حساسية 93.0% للنبضات البطينية",
+        "600 KB model running in the browser": "نموذج بحجم 600 كيلوبايت يعمل في المتصفح",
+        "Supraventricular beats did not carry over: most of them come from one test patient whose typical beat is the abnormal one. I reported this instead of tuning the model on the test set.": "لم تنتقل النبضات فوق البطينية: معظمها من مريض اختبار واحد نبضته المعتادة هي غير الطبيعية. أبلغتُ عن ذلك بدل ضبط النموذج على مجموعة الاختبار."
       }
     }
   }

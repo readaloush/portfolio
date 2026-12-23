@@ -199,10 +199,12 @@
     count(); finish();
   }
 
+  let tries = 0;
   function start() {
     if (root.dataset.mode && root.dataset.mode !== 'modern') return;
     layers = candidates();
-    if (layers.length < 3) return;
+    // the page renders its content a moment after the intro; wait for it
+    if (layers.length < 6) { if (++tries < 20) setTimeout(start, 400); return; }
     const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     ov = document.createElement('div'); ov.id = 'rpOv'; ov.setAttribute('aria-hidden', 'true'); document.body.appendChild(ov);
     pill = document.createElement('div'); pill.id = 'rpPill';

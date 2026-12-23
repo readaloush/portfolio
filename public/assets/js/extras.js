@@ -505,7 +505,7 @@
       else if (!document.getElementById('shellScript')) {
         const sc = document.createElement('script');
         sc.id = 'shellScript';
-        sc.src = '/assets/js/terminal.js?v=2';
+        sc.src = '/assets/js/terminal.js?v=3';
         sc.addEventListener('load', () => {
           if (document.documentElement.dataset.mode === 'shell') window.TERMINAL?.mount();
         });

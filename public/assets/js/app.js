@@ -724,14 +724,11 @@
       .map(
         (g) => `<div class="card glow tilt skill-card reveal">
           <h3>${esc(g.category)}</h3>
-          ${(g.items || [])
+          <ul class="bw-tags">${(g.items || [])
             .map(
-              (it) => `<div class="skill-row">
-                <div class="top"><span>${esc(it.name)}</span><em>${esc(it.level)}%</em></div>
-                <div class="bar"><i data-level="${Number(it.level) || 0}"></i></div>
-              </div>`
+              (it) => `<li>${esc(it.name)}</li>`
             )
-            .join('')}
+            .join('')}</ul>
         </div>`
       )
       .join('');

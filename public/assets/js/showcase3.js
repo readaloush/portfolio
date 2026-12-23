@@ -162,9 +162,7 @@
     const widgetHTML = (w) => {
       if (w.kind === 'group') {
         return `<h3 class="bw-title">${esc(w.data.category)}</h3>
-          <ul class="bw-bars">${(w.data.items || []).map((it) => `<li>
-            <span class="bw-name">${esc(it.name)}</span><em>${esc(it.level)}%</em>
-            <span class="bw-bar"><i style="--lv:${clamp(Number(it.level) || 0, 0, 100)}%"></i></span></li>`).join('')}</ul>`;
+          <ul class="bw-tags">${(w.data.items || []).map((it) => `<li>${esc(it.name)}</li>`).join('')}</ul>`;
       }
       if (w.kind === 'top') {
         return `<p class="bw-label">Top skill · ${String(w.rank).padStart(2, '0')}</p>
@@ -187,7 +185,6 @@
 
       const widgets = [];
       groups.forEach((g, i) => widgets.push({ id: 'g' + i, kind: 'group', size: (g.items || []).length > 5 ? 'lg' : 'wide', data: g, label: g.category }));
-      tops.forEach((t, i) => widgets.push({ id: 't' + i, kind: 'top', size: 'sm', data: t, rank: i + 1, label: t.name + ' ' + t.level + '%' }));
       if (langs.length) widgets.push({ id: 'lang', kind: 'lang', size: 'sm', data: langs, label: 'Languages' });
 
       const g = widgets.filter((w) => w.kind === 'group'), s = widgets.filter((w) => w.kind !== 'group');

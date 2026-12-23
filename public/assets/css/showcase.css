@@ -1844,3 +1844,11 @@ html:not([data-mode="press"]):not([data-mode="paper"]):not([data-mode="shell"]) 
 }
 .glance-langs .lang-list li:last-child { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
 .glance-langs .lang-list li span { font-size: 16px; }
+
+
+/* Skills: names only, no self-rated percentages */
+.bw-tags { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.bw-tags li {
+  font-size: 15px; line-height: 1.2; color: var(--text); padding: 7px 12px;
+  border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--surface, #fff) 55%, transparent);
+}

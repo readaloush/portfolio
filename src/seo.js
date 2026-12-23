@@ -24,7 +24,7 @@ function aboutHTML(c) {
 
 function skillsHTML(c) {
   return (c.skills || []).map((g) => `<div class="skill-card"><h3>${esc(g.category)}</h3><ul>${
-    li((g.items || []).map((i) => `${i.name}: ${i.level}%`))
+    li((g.items || []).map((i) => i.name))
   }</ul></div>`).join('');
 }
 

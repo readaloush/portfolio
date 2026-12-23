@@ -187,7 +187,7 @@
       say('{');
       (c.skills || []).forEach((g) => {
         say(`  "${g.category}": [`);
-        (g.items || []).forEach((i) => say(`    { "name": "${i.name}", "level": ${i.level} },`));
+        (g.items || []).forEach((i) => say(`    "${i.name}",`));
         say('  ],');
       });
       say('}');

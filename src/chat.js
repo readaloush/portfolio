@@ -49,8 +49,8 @@ const SAY = {
     cvLine: 'His full CV is one click away.',
     openCv: 'Open the CV',
     openTo: 'He is open to opportunities.',
-    availability: (a, l) => `${a}\n\nHe is based in ${l}. The quickest way to talk is to book a slot on his calendar.`,
-    location: (l, langs) => `He is based in ${l}. Languages: ${langs}.`,
+    availability: (a, l) => `${a}\n\n${l ? `He is based in ${l}. ` : ''}The quickest way to talk is to book a slot on his calendar.`,
+    location: (l, langs) => `${l ? `He is based in ${l}. ` : ''}Languages: ${langs}.`,
     numbers: 'Some numbers from his work:',
     site: 'He built this site himself, from scratch — no framework, no template. The signature that draws itself is his own, the site speaks English, Turkish and Arabic, and I answer from a database of his CV rather than a language model, so I am fast, free to run, and I cannot make things up.',
     thanks: 'Anytime. If you want to talk to him directly, the booking calendar is the fastest route.',
@@ -81,8 +81,8 @@ const SAY = {
     cvLine: 'Tam CV\'si bir tık uzağında.',
     openCv: 'CV\'yi aç',
     openTo: 'Yeni fırsatlara açık.',
-    availability: (a, l) => `${a}\n\n${l} merkezli. Konuşmanın en hızlı yolu takviminden bir saat ayırmak.`,
-    location: (l, langs) => `${l} merkezli. Diller: ${langs}.`,
+    availability: (a, l) => `${a}\n\n${l ? `${l} merkezli. ` : ''}Konuşmanın en hızlı yolu takviminden bir saat ayırmak.`,
+    location: (l, langs) => `${l ? `${l} merkezli. ` : ''}Diller: ${langs}.`,
     numbers: 'Çalışmalarından birkaç rakam:',
     site: 'Bu siteyi kendisi, sıfırdan yaptı — framework yok, hazır şablon yok. Kendi kendini çizen imza onun imzası; site İngilizce, Türkçe ve Arapça konuşuyor. Ben de bir dil modeli değil, CV\'sinin veritabanından cevap veriyorum: hızlıyım, ücretsizim ve bir şey uyduramam.',
     thanks: 'Ne zaman istersen. Onunla doğrudan konuşmak istersen en hızlı yol randevu takvimi.',
@@ -113,8 +113,8 @@ const SAY = {
     cvLine: 'سيرته الذاتية الكاملة على بُعد نقرة.',
     openCv: 'افتح السيرة الذاتية',
     openTo: 'منفتح على الفرص الجديدة.',
-    availability: (a, l) => `${a}\n\nمقيم في ${l}. أسرع طريقة للتحدث معه هي حجز موعد في تقويمه.`,
-    location: (l, langs) => `مقيم في ${l}. اللغات: ${langs}.`,
+    availability: (a, l) => `${a}\n\n${l ? `مقيم في ${l}. ` : ''}أسرع طريقة للتحدث معه هي حجز موعد في تقويمه.`,
+    location: (l, langs) => `${l ? `مقيم في ${l}. ` : ''}اللغات: ${langs}.`,
     numbers: 'بعض الأرقام من أعماله:',
     site: 'بنى هذا الموقع بنفسه من الصفر — بلا إطار عمل ولا قالب جاهز. التوقيع الذي يرسم نفسه هو توقيعه، والموقع يتحدث الإنجليزية والتركية والعربية. وأنا أجيب من قاعدة بيانات سيرته الذاتية لا من نموذج لغوي، لذلك أنا سريع ومجاني ولا أستطيع اختلاق المعلومات.',
     thanks: 'في أي وقت. إن أردت التحدث معه مباشرة فتقويم الحجز هو الطريق الأسرع.',
@@ -229,12 +229,12 @@ const INTENTS = [
         })
       );
       if (hit.length) {
-        return { text: hit.map((h) => `**${h.name}** — ${h.level}/100 · ${h.group}`).join('\n'), chips: [S.chips.allSkills, S.chips.hisProjects] };
+        return { text: hit.map((h) => `**${h.name}** · ${h.group}`).join('\n'), chips: [S.chips.allSkills, S.chips.hisProjects] };
       }
       return {
         text: `${listOf(
           c.skills,
-          (g) => `**${g.category}**\n${(g.items || []).map((i) => `• ${i.name} (${i.level}/100)`).join('\n')}`
+          (g) => `**${g.category}**\n${(g.items || []).map((i) => `• ${i.name}`).join('\n')}`
         )}\n\n${S.languages}: ${(c.languages || []).map((l) => `${l.name} — ${l.level}`).join(', ')}`,
         chips: [S.chips.hisProjects, S.chips.hisExperience]
       };
